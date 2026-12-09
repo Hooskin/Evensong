@@ -2,11 +2,12 @@ title: Evensong
 description: De monde en monde, un même refrain.
 theme: just-the-docs
 
-url: https://Hooskin.github.io
+url: https://hooskin.github.io
+baseurl: /Evensong
 
 lang: fr
 
-color_scheme: light
+color_scheme: evensong
 
 search_enabled: true
 

@@ -4,20 +4,20 @@ layout: default
 nav_order: 1
 ---
 
-{% assign evensong_logo = site.static_files | where: "path", "/assets/images/evensong-logo.webp" | first %}
-{% if evensong_logo %}
-<img src="{{ '/assets/images/evensong-logo.webp' | relative_url }}" alt="Evensong" width="1200" height="651" style="width: 100%; max-width: 600px; height: auto; display: block; margin: 0 auto 1.5rem;">
-{% endif %}
+<img src="{{ '/assets/images/evensong-logo.webp' | relative_url }}" alt="Evensong" width="1200" height="651" class="evensong-logo">
 
-# Mon jeu de rôle
+# Evensong
 
-Bienvenue sur le site officiel de mon jeu de rôle.
+*De monde en monde, un même refrain.*
 
-## Présentation
+Evensong est un jeu de rôle médiéval-fantastique dont les actions sont résolues par des slots. Ce site rassemble les règles en cours de conception.
 
-Présentation de l'univers et du système de jeu.
+> **Règles en développement.** Les conventions expérimentales sont signalées ; elles pourront évoluer après les essais.
 
-## Documentation
+## Commencer à jouer
 
-Retrouvez ici l'ensemble des règles nécessaires
-pour jouer et créer vos aventures.
+- [Principes du jeu]({{ '/docs/principes/' | relative_url }}) — comprendre les jets et la concentration.
+- [Créer un personnage]({{ '/docs/personnage/' | relative_url }}) — attributs et création.
+- [Ressources et repos]({{ '/docs/personnage/ressources/' | relative_url }}) — PV, PC et Destin.
+- [Combat]({{ '/docs/combat/' | relative_url }}) — initiative, actions, attaques et défenses.
+- [Équipement et aptitudes]({{ '/docs/equipement/' | relative_url }}) — armes, objets et aptitudes.
