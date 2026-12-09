@@ -13,6 +13,7 @@
   const status = document.getElementById('ev-search-status');
   if (!drawer || !handle || !close || !page || !main || !nav || !query || !results || !status) return;
   const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  const desktopLinks = Array.from(document.querySelectorAll('#ev-astral-desktop-nav a[href^="#"]'));
   const sections = links.map(link => ({link, heading: document.getElementById(link.hash.slice(1))})).filter(s => s.heading);
   let opened = false;
   function setOpen(value, restoreFocus = true) {
@@ -60,7 +61,7 @@
   function updateActive() {
     scheduled = false;
     let active = sections[0];
-    const cutoff = Math.min(140, window.innerHeight * .25);
+    const cutoff = Math.max(130, Math.min(180, window.innerHeight * .25));
     for (const section of sections) {
       if (section.heading.getBoundingClientRect().top <= cutoff) active = section;
       else break;
@@ -69,6 +70,10 @@
     for (const section of sections) {
       if (section === active) section.link.setAttribute('aria-current','location');
       else section.link.removeAttribute('aria-current');
+    }
+    for (const link of desktopLinks) {
+      if (active && link.hash === active.link.hash) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
     }
   }
   function scheduleActive() { if (!scheduled) { scheduled = true; requestAnimationFrame(updateActive); } }

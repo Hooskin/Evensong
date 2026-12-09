@@ -13,17 +13,17 @@ Polices variables WOFF2, sous-ensemble latin (français compris), hébergées lo
 
 ## Palette
 
-Fond #F3F6F8 ; surface #E5EEF4 ; brume #C5DCEB ; turquoise #91CDD2 ; primaire #31658D ; texte #30485E ; bordures #B3C9D8 ; texte secondaire #536B7E ; sélection #B4DCE9.
+Direction validée : **Les Archives astrales**, maquette HTML 01, inspirée du Lodestone. Fond #DCE4E9 ; papier #F8F9F6 ; surface #EAF1F2 ; bleu nuit #172B3B ; sommaire #223A4C ; bandeaux #20394C → #315B72 ; métal #A78C57 ; texte #293D4B ; titres #203E56 ; lien #245B79 ; bordures #A8B8C2. Ornements astraux et contrastes renforcés.
 
 ## Mise en page
 
-Espacements 4, 8, 12, 16, 24, 32, 48, 64 px ; rayons discrets ; liens identifiables ; focus visible ; aucun effet décoratif ajouté. Objectif WCAG 2.2 AA, à vérifier par tests réels (zoom, clavier, lecteur d'écran, contrastes et reflow).
+Espacements 4, 8, 12, 16, 24, 32, 48, 64 px ; rayons discrets ; liens identifiables ; focus visible ; filets, emblèmes et ornements astraux discrets. Objectif WCAG 2.2 AA, à vérifier par tests réels (zoom, clavier, lecteur d'écran, contrastes et reflow).
 
 La charte concerne le site de règles, pas l'interface Foundry VTT.
 
 ## Mode lecture
 
-Le livre de règles est assemblé sur une seule page depuis les fragments Markdown dans `_includes/chapters/`. Le sommaire s'ouvre par une languette latérale et se superpose au texte, sans modifier la largeur ni la position de lecture. Les ancres sont stables, le chapitre actif suit le défilement, et une recherche locale indexe les sections du livre. Le volet est accessible au clavier (Échap, gestion du focus et préférence de réduction des animations) ; sans JavaScript, le sommaire reste visible en haut de page. La préface est une page distincte. Les anciennes URLs de chapitres redirigent vers les ancres principales. La validation visuelle et les tests d'accessibilité sur navigateur restent nécessaires.
+Le livre de règles est assemblé sur une seule page depuis les fragments Markdown dans `_includes/chapters/`. Un sommaire permanent apparaît sur ordinateur ; le tiroir de recherche et navigation s'ouvre toujours par une languette latérale et se superpose au texte, sans modifier la largeur ni la position de lecture. Les ancres sont stables, le chapitre actif suit le défilement, et une recherche locale indexe les sections du livre. Le volet est accessible au clavier (Échap, gestion du focus et préférence de réduction des animations) ; sans JavaScript, le sommaire reste visible en haut de page. La préface est une page distincte. Les anciennes URLs de chapitres redirigent vers les ancres principales. La validation visuelle et les tests d'accessibilité sur navigateur restent nécessaires.
 
 ## Iconographie partagée avec Foundry VTT
 

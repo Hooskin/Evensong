@@ -10,9 +10,10 @@ layout: table_wrappers
   <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/rpg-awesome/css/rpg-awesome.min.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}">
   <script defer src="{{ '/assets/js/evensong-book.js' | relative_url }}"></script>
 </head>
-<body class="ev-book" id="top">
+<body class="ev-book ev-astral ev-astral-rulebook" id="top">
   <a class="skip-to-main" href="#main-content">Aller au contenu</a>
   <button type="button" class="ev-drawer-handle" id="ev-drawer-handle" aria-controls="ev-drawer" aria-expanded="false" hidden>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
@@ -33,18 +34,25 @@ layout: table_wrappers
     </div>
     <nav aria-label="Chapitres" class="ev-book-nav" id="ev-book-nav">
       <ol>
-      {% for chapter in site.data.book %}
-        <li class="ev-nav-level-{{ chapter.level }}"><a href="#{{ chapter.id }}">{{ chapter.title }}</a></li>
-      {% endfor %}
+      {% include astral-index.html %}
       </ol>
     </nav>
     <div class="ev-drawer-footer"><a href="{{ '/de-monde-en-monde/' | relative_url }}">De monde en monde — Préface</a></div>
   </aside>
   <div class="ev-book-page">
+    {% include astral-topbar.html %}
+    {% include astral-hero.html %}
+    <div class="ev-astral-shell ev-astral-layout">
+      <aside class="ev-astral-sidebar" aria-label="Sommaire permanent">
+        <p class="ev-astral-sidebar-title">Sommaire du livre</p>
+        <nav class="ev-book-nav" id="ev-astral-desktop-nav" aria-label="Chapitres du livre"><ol>{% include astral-index.html %}</ol></nav>
+        <div class="ev-astral-sidebar-foot"><a href="{{ '/simulateur/' | relative_url }}">Simulateur de création</a><a href="{{ '/de-monde-en-monde/' | relative_url }}">De monde en monde — Préface</a></div>
+      </aside>
     <main id="main-content" class="main-content ev-book-content" tabindex="-1">
       {{ content }}
       <footer class="ev-book-footer"><a href="#accueil">Retour au début du livre</a> <a class="ev-legal-link" href="{{ '/mentions-legales/' | relative_url }}">Mentions légales et conditions d’utilisation</a></footer>
     </main>
+    </div>
   </div>
 </body>
 </html>

@@ -1,6 +1,6 @@
 ---
 title: "Mentions légales et conditions d’utilisation"
-layout: default
+layout: astral-page
 nav_exclude: true
 search_exclude: true
 permalink: /mentions-legales/

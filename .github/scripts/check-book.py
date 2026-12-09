@@ -42,3 +42,9 @@ assert any(link.endswith("/#repartition-des-attributs") for link in calculator.l
 assert (root / "assets/js/evensong-creation.js").is_file()
 assert (root / "assets/css/evensong-creation.css").is_file()
 print("Calculator page and navigation verified")
+
+assert page.ids["ev-astral-desktop-nav"] == 1
+assert page.ids["bienvenue"] == 1
+assert (root / "assets/css/evensong-astral.css").is_file()
+assert any(link.endswith("/simulateur/") for link in calculator.links) or calculator.ids["creation-calculator"] == 1
+print("Astral layout assets and anchors verified")

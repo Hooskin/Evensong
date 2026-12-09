@@ -4,9 +4,9 @@ layout: book
 nav_order: 1
 ---
 
-<h1 id="accueil" class="evensong-cover-title"><img src="{{ '/assets/images/evensong-logo.webp' | relative_url }}" alt="Evensong" width="1200" height="651" class="evensong-logo"></h1>
+<p class="ev-astral-eyebrow ev-astral-intro-label">Avant-propos · Bienvenue</p>
 
-<p class="evensong-cover-motto">De monde en monde, un même refrain.</p>
+## Un monde à imaginer {#bienvenue}
 
 Evensong est un jeu de rôle qui privilégie la prise de décision et l'imagination plutôt que les mécaniques envahissantes. Bien qu'il puisse être joué sur table, je recommande l'utilisation du système dédié à Foundry VTT, à moins que vous n'appréciiez vraiment de lancer les *cling cling gobelins pierre qui brille*. Je ne vous juge pas.
 

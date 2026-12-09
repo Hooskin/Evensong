@@ -15,9 +15,11 @@ permalink: /simulateur/
   <link rel="stylesheet" href="{{ '/assets/rpg-awesome/css/rpg-awesome.min.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/evensong-creation.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}">
   <script defer src="{{ '/assets/js/evensong-creation.js' | relative_url }}"></script>
 </head>
-<body class="ev-book ev-creation">
+<body class="ev-book ev-astral ev-astral-standalone ev-creation">
+  {% include astral-topbar.html %}
   <main class="main-content ev-book-content ev-creation-main" id="main-content">
     <a class="ev-creation-back" href="{{ '/' | relative_url }}#repartition-des-attributs">← Retour aux règles de création</a>
     <h1>Répartir ses attributs</h1>

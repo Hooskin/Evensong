@@ -37,3 +37,7 @@ Statut : calculateur des attributs et des ressources initiales implémenté sur 
 ## Synchronisation ultérieure du VTT avec le livre de règles
 
 Le chapitre de création est validé pour publication. Prévoir une mise à jour distincte du système Foundry : répartition 140 points, plancher 30 %, plafond de création 80 %, plafond effectif 95 %, trois étiquettes, interdiction de PC pour la Chance, progression collective par étapes marquantes, +1 dégât par niveau acquis, repos de huit barres sur quatorze, soins de groupe de 50 % des PV maximums une fois par jour et par personnage. L'ordre de calcul des dégâts, l'arrondi des soins, le catalogue de départ et les prix restent à définir. Aucun changement du VTT effectué dans cette mise à jour éditoriale.
+
+## Refonte Archives astrales — direction validée
+
+Maquette 01 choisie : bandeau bleu nuit, couverture avec logo et motifs astraux, accès rapides, sommaire permanent sur ordinateur et tiroir existant, page nacrée et bandeaux de chapitres. Adaptation au livre complet, au simulateur, à la préface et aux mentions légales. Conservation des polices locales, des glyphes, des ancres et des règles. Vérification du rendu réel et de l'accessibilité à poursuivre.

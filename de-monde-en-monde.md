@@ -1,6 +1,6 @@
 ---
 title: "De monde en monde"
-layout: default
+layout: astral-page
 nav_exclude: true
 permalink: /de-monde-en-monde/
 ---
