@@ -21,6 +21,8 @@ permalink: /simulateur/
   <main class="main-content ev-book-content ev-creation-main" id="main-content">
     <a class="ev-creation-back" href="{{ '/' | relative_url }}#repartition-des-attributs">← Retour aux règles de création</a>
     <h1>Répartir ses attributs</h1>
+    <p class="ev-creation-warning"><strong>Les attributs ne montent pas avec les niveaux. Ces choix sont définitifs.</strong></p>
+    <p>Les équipements, étiquettes et autres effets peuvent toutefois modifier vos attributs effectifs.</p>
     <p>Un petit coup de pouce pour compter vos points. Commencez à 40 % et répartissez vos 140 points. Vous pouvez descendre jusqu'à 30 % pour récupérer des points, ou monter jusqu'à 80 %.</p>
     <noscript><p>Le calculateur interactif nécessite JavaScript. Le total à atteindre est de 380 points sur les six attributs personnalisables ; la Chance reste à 50 %.</p></noscript>
     <section id="creation-calculator" hidden aria-label="Calculateur des attributs">

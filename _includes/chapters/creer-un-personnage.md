@@ -113,6 +113,8 @@ Comme toujours, c'est votre approche qui détermine l'épreuve.
 
 #### Répartir ses attributs {#repartition-des-attributs}
 
+<p class="ev-creation-warning"><strong>Les attributs ne montent pas avec les niveaux. Ces choix sont définitifs.</strong></p>
+
 À la création de votre personnage, vos six attributs personnalisables commencent à 40 %. Vous disposez ensuite de 140 points à répartir librement.
 
 Respectez les conditions suivantes :
@@ -125,7 +127,7 @@ Diminuer votre Force de 40 % à 30 %, par exemple, vous permet de récupérer di
 
 Si vous souhaitez compter vos points plus facilement, [c'est par ici]({{ '/simulateur/' | relative_url }}).
 
-Vos attributs de base n'augmentent pas naturellement lorsque vous gagnez des niveaux. Ils pourront toutefois être modifiés par votre équipement, vos étiquettes et les différents effets rencontrés au cours de vos aventures.
+Vos choix de répartition à la création fixent vos attributs de base : vous ne recevrez aucun point d'attribut supplémentaire lors de vos montées de niveau. Votre équipement, vos étiquettes et les différents effets rencontrés au cours de vos aventures pourront toutefois modifier vos attributs effectifs.
 
 Quelle que soit l'importance de ces bonus, un attribut effectif ne peut dépasser 95 %.
 

@@ -84,3 +84,6 @@
 .ev-resolution-description span,.ev-resolution-note { color:var(--ev-text-secondary); }
 .ev-resolution-scale .ev-resolution-note { font-size:.875rem; margin:.8rem 0; }
 @media (max-width:30rem) { .ev-resolution-tiles .ev-rule-slot { width:2.25rem; height:2.25rem; } .ev-resolution-tiles .ra { font-size:1.1rem; } }
+
+/* Permanent starting attribute allocation warning. */
+.ev-book-content .ev-creation-warning, .ev-book-content .ev-creation-warning strong { color: #a32132; font-weight: 700; }
