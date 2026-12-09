@@ -1,0 +1,35 @@
+from html.parser import HTMLParser
+from pathlib import Path
+from collections import Counter
+import json
+
+root = Path("_site")
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.ids = Counter()
+        self.links = []
+        self.refresh = []
+        self.feed(path.read_text(encoding="utf-8"))
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if "id" in attrs:
+            self.ids[attrs["id"]] += 1
+        if tag == "a" and "href" in attrs:
+            self.links.append(attrs["href"])
+        if tag == "meta" and attrs.get("http-equiv") == "refresh":
+            self.refresh.append(attrs.get("content", ""))
+
+page = Page(root / "index.html")
+chapters = ["principes-du-jeu","creer-un-personnage","ressources-et-repos","combat","attaques-et-defenses","destin-et-fin-de-destinee","conditions-et-elements","equipement-et-aptitudes"]
+for anchor in ["accueil", *chapters]:
+    assert page.ids[anchor] == 1, (anchor, page.ids[anchor])
+    assert "#" + anchor in page.links, anchor
+assert all(count == 1 for count in page.ids.values()), page.ids
+assert (root / "de-monde-en-monde" / "index.html").is_file()
+for path, anchor in [["docs/principes/index.md","principes-du-jeu"],["docs/personnage/index.md","creer-un-personnage"],["docs/personnage/ressources/index.md","ressources-et-repos"],["docs/combat/index.md","combat"],["docs/combat/attaques/index.md","attaques-et-defenses"],["docs/combat/destin/index.md","destin-et-fin-de-destinee"],["docs/combat/conditions/index.md","conditions-et-elements"],["docs/equipement/index.md","equipement-et-aptitudes"]]:
+    legacy = Page(root / path.replace(".md", ".html"))
+    assert any(value.endswith("#" + anchor) for value in legacy.refresh), (path, anchor)
+assert (root / "assets/css/evensong-book.css").is_file()
+assert (root / "assets/js/evensong-book.js").is_file()
+print("One-page: anchors, legacy redirects, preface and assets verified")

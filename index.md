@@ -1,10 +1,10 @@
 ---
-title: Accueil
-layout: default
+title: "Evensong — Livre de règles"
+layout: book
 nav_order: 1
 ---
 
-<h1 class="evensong-cover-title"><img src="{{ '/assets/images/evensong-logo.webp' | relative_url }}" alt="Evensong" width="1200" height="651" class="evensong-logo"></h1>
+<h1 id="accueil" class="evensong-cover-title"><img src="{{ '/assets/images/evensong-logo.webp' | relative_url }}" alt="Evensong" width="1200" height="651" class="evensong-logo"></h1>
 
 <p class="evensong-cover-motto">De monde en monde, un même refrain.</p>
 
@@ -26,8 +26,24 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 
 ## Commencer à jouer
 
-- [Principes du jeu]({{ '/docs/principes/' | relative_url }}) — comprendre les jets et la concentration.
-- [Créer un personnage]({{ '/docs/personnage/' | relative_url }}) — attributs et création.
-- [Ressources et repos]({{ '/docs/personnage/ressources/' | relative_url }}) — PV, PC et Destin.
-- [Combat]({{ '/docs/combat/' | relative_url }}) — initiative, actions, attaques et défenses.
-- [Équipement et aptitudes]({{ '/docs/equipement/' | relative_url }}) — armes, objets et aptitudes.
+- [Principes du jeu](#principes-du-jeu) — comprendre les jets et la concentration.
+- [Créer un personnage](#creer-un-personnage) — attributs et création.
+- [Ressources et repos](#ressources-et-repos) — PV, PC et Destin.
+- [Combat](#combat) — initiative, actions, attaques et défenses.
+- [Équipement et aptitudes](#equipement-et-aptitudes) — armes, objets et aptitudes.
+
+{% include chapters/principes-du-jeu.md %}
+
+{% include chapters/creer-un-personnage.md %}
+
+{% include chapters/ressources-et-repos.md %}
+
+{% include chapters/combat.md %}
+
+{% include chapters/attaques-et-defenses.md %}
+
+{% include chapters/destin-et-fin-de-destinee.md %}
+
+{% include chapters/conditions-et-elements.md %}
+
+{% include chapters/equipement-et-aptitudes.md %}

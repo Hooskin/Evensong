@@ -1,0 +1,27 @@
+- id: accueil
+  title: "Accueil"
+  level: 1
+- id: principes-du-jeu
+  title: "Principes du jeu"
+  level: 2
+- id: creer-un-personnage
+  title: "Créer un personnage"
+  level: 2
+- id: ressources-et-repos
+  title: "Ressources et repos"
+  level: 3
+- id: combat
+  title: "Combat"
+  level: 2
+- id: attaques-et-defenses
+  title: "Attaques et défenses"
+  level: 3
+- id: destin-et-fin-de-destinee
+  title: "Destin et fin de destinée"
+  level: 3
+- id: conditions-et-elements
+  title: "Conditions et éléments"
+  level: 3
+- id: equipement-et-aptitudes
+  title: "Équipement et aptitudes"
+  level: 2
