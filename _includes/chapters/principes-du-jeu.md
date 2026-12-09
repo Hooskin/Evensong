@@ -1,15 +1,24 @@
-## Principes du jeu {#principes-du-jeu}
+## Les principes d'Evensong {#principes-du-jeu}
 
-### Résoudre une action
+### L'imagination avant la mécanique
 
-Une action est associée à un attribut exprimé en pourcentage et à un nombre de slots compris entre 1 et 6. Pour chaque slot non garanti, lancez un D100 indépendant. Si le résultat est inférieur ou égal à la valeur de l'attribut, le slot est rempli.
+Evensong est un jeu de rôle conçu autour d'une idée relativement simple : vous permettre de jouer le personnage que vous désirez, tout en restant fidèle à l'univers dans lequel il évolue.
 
-- Le nombre de slots remplis représente le degré de réussite.
-- Un échec n'interrompt pas les autres jets.
-- Un jet parfait remplit tous les slots.
-- Un point de concentration garantit un slot, sans modifier la probabilité des autres slots.
+L'improvisation occupe une place importante, aussi bien du côté des joueurs que du côté du maître du jeu (MJ). Une même situation peut être abordée de nombreuses façons et, à l'instar de certains jeux issus de l'OSR, l'approche que vous choisissez constitue probablement la mécanique la plus importante du jeu.
 
-Le MJ interprète les conséquences du nombre de slots remplis et de la perfection. Les épreuves d'attributs ne disposent plus d'un seuil de réussite prédéfini. Les règles particulières du combat conservent leurs propres conditions.
+Votre ingéniosité n'est pas seulement encouragée, elle est invitée à s'exprimer.
+
+Bien qu'Evensong ait été conçu avec un univers médiéval-fantastique relativement classique en tête, rien ne vous empêche de l'adapter à d'autres horizons.
+
+### Un système de réussite par slots {#resoudre-une-action}
+
+Evensong est un système au D100 dans lequel les actions sont résolues en remplissant des slots. Chaque épreuve possède un nombre de slots, compris entre un et six.
+
+Pour chaque slot libre, lancez un D100 indépendant. Si le résultat est inférieur ou égal au pourcentage de l'attribut sollicité, le slot est rempli. Un échec n'interrompt pas les autres jets.
+
+Vous comprendrez probablement mieux pourquoi je recommande un petit coup de pouce de l'automatisation.
+
+Pourquoi avoir choisi ce système ? Par pur caprice, à vrai dire. J'ai toujours apprécié les systèmes à réussites multiples, qui permettent de nuancer le résultat d'une action plutôt que de le limiter à un simple « j'ai réussi » ou « j'ai échoué ».
 
 <div class="ev-slot-legend" role="group" aria-label="États des slots dans Foundry VTT">
   <span class="ev-slot-key">{% include rule-slot.html state="idle" glyph="eyeball" %}<span>Libre</span></span>
@@ -19,7 +28,33 @@ Le MJ interprète les conséquences du nombre de slots remplis et de la perfecti
   <span class="ev-slot-key">{% include rule-slot.html state="locked" glyph="eyeball" %}<span>Bloqué</span></span>
 </div>
 
+### Quand lancer les dés ?
+
+Une épreuve intervient lorsqu'une action possède une issue incertaine et que son échec entraîne de véritables conséquences.
+
+Si rien ne s'oppose à la réussite d'une action, pourquoi lancer les dés ?
+
+Lorsqu'un personnage entreprend une action nécessitant un lancer de dés, il s'expose à un risque. L'échec fait partie de cette décision et doit avoir des conséquences.
+
+Autrement, il n'y avait probablement pas besoin de lancer les dés.
+
+### L'importance de l'approche
+
+Une situation ne possède pas nécessairement une seule solution, ni même un attribut qui lui est exclusivement associé.
+
+Imaginez que vous souhaitiez pénétrer dans une forteresse. Vous pourriez escalader ses murailles, crocheter une porte ou encore tenter de vous faire passer pour un garde.
+
+C'est votre approche qui déterminera l'attribut sollicité et la complexité de l'épreuve.
+
+Une idée ingénieuse peut considérablement réduire le nombre de slots nécessaires à sa réalisation, voire vous dispenser entièrement de lancer les dés.
+
+Avant de vous engager dans une épreuve, le MJ vous communiquera l'attribut sollicité ainsi que le nombre de slots qui lui est associé. Il ne vous dévoilera cependant pas les conséquences potentielles de votre échec.
+
+À vous de décider si le jeu en vaut la chandelle.
+
 ### Complexité d'une épreuve
+
+Le nombre de slots représente la complexité de l'action entreprise. Plus une action est complexe, plus il devient difficile de l'accomplir parfaitement, même si les chances de remplir au moins un slot augmentent.
 
 | Slots | Complexité |
 | ---: | --- |
@@ -30,10 +65,100 @@ Le MJ interprète les conséquences du nombre de slots remplis et de la perfecti
 | 5 | Très complexe |
 | 6 | Exceptionnelle |
 
-Trois slots constituent la référence provisoire d'une épreuve ordinaire. Augmenter leur nombre ne rend pas automatiquement l'action plus difficile.
+Trois slots constituent la référence provisoire d'une épreuve ordinaire.
 
-### Exemple
+### Interpréter le résultat
 
-Avec un attribut de 75, quatre slots indépendants et aucun PC dépensé, la probabilité de remplir tous les slots est de 31,64 %. La perfection ne doit pas être confondue avec la réussite de l'action.
+Chaque slot rempli contribue à la résolution de votre action, mais ne constitue pas nécessairement une réussite en soi.
 
-Les modalités détaillées des réussites partielles et les éventuels modificateurs restent à préciser.
+Le MJ interprète le résultat en fonction de l'action entreprise et des circonstances qui l'entourent.
+
+- **La réussite parfaite :** tous les slots sont remplis. Votre personnage accomplit l'action désirée sans encombre.
+- **Le résultat intermédiaire :** une partie des slots est remplie. Vous pourriez réussir au prix d'une complication, obtenir un résultat incomplet ou simplement atténuer les conséquences d'un échec. Parfois, il s'agira du fameux « Oui, mais… ». D'autres fois, cela signifiera simplement que les choses auraient pu bien plus mal tourner.
+- **L'échec parfait :** aucun slot n'est rempli. Votre action échoue et les conséquences peuvent se révéler particulièrement sévères.
+
+Il n'existe pas de barème universel permettant de déterminer les conséquences de chaque résultat. Cette responsabilité appartient au MJ. Les règles particulières du combat conservent leurs propres conditions.
+
+<div class="ev-resolution-scale" role="group" aria-label="Exemples de résultats pour une épreuve de quatre slots">
+  <div class="ev-resolution-row">
+    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}</div>
+    <div class="ev-resolution-description"><strong>4/4 — Réussite parfaite</strong><span>L'action est accomplie sans encombre.</span></div>
+  </div>
+  <div class="ev-resolution-row">
+    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}</div>
+    <div class="ev-resolution-description"><strong>3/4 — Résultat intermédiaire</strong><span>Le résultat dépend des circonstances.</span></div>
+  </div>
+  <div class="ev-resolution-row">
+    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}</div>
+    <div class="ev-resolution-description"><strong>2/4 — Résultat intermédiaire</strong><span>Par exemple, une réussite avec complication ou un échec atténué.</span></div>
+  </div>
+  <div class="ev-resolution-row">
+    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}</div>
+    <div class="ev-resolution-description"><strong>1/4 — Résultat intermédiaire</strong><span>Par exemple, un échec dont les conséquences sont limitées.</span></div>
+  </div>
+  <div class="ev-resolution-row">
+    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}</div>
+    <div class="ev-resolution-description"><strong>0/4 — Échec parfait</strong><span>L'échec peut entraîner des conséquences particulièrement sévères.</span></div>
+  </div>
+  <p class="ev-resolution-note">Les résultats intermédiaires sont illustratifs : ils ne constituent pas des seuils de réussite prédéfinis.</p>
+</div>
+
+#### Exemple {#exemple}
+
+Avec un attribut de 75 %, quatre slots indépendants et aucun PC dépensé, la probabilité de remplir tous les slots est de 31,64 %. La probabilité d'accomplir l'action ne se résume pas à celle d'obtenir une perfection : les résultats intermédiaires sont arbitrés par le MJ.
+
+### Prendre des risques
+
+Vos personnages ne sont pas infaillibles. Ils possèdent leurs propres forces et leurs propres lacunes.
+
+Les [Points de Concentration (PC)](#ressources-et-repos) vous permettent toutefois de garantir certains slots, indépendamment de vos chances habituelles de réussite. Chaque PC dépensé garantit un slot, sans lancer le D100 correspondant ni modifier la probabilité des autres slots.
+
+Que vous souhaitiez vous assurer d'obtenir au moins un slot rempli ou mobiliser vos ressources pour atteindre la perfection, cette décision vous appartient.
+
+La Concentration est là pour vous inviter à prendre des risques, y compris lorsque les probabilités ne jouent pas en votre faveur.
+
+Après tout, il y a quelque chose d'amusant dans l'idée de tout risquer pour le gros lot.
+
+### L'entraide
+
+Vous n'êtes pas obligés de faire face seuls à chaque obstacle.
+
+Lorsque plusieurs personnages collaborent à la réalisation d'une même action, leur contribution peut en réduire la complexité et, par conséquent, le nombre de slots de l'épreuve.
+
+Encore faut-il que leur participation soit pertinente. Être quatre à regarder quelqu'un crocheter une serrure ne devrait probablement pas l'aider à l'ouvrir.
+
+### Retenter sa chance
+
+Échouer à une épreuve ne signifie pas nécessairement que vous ne pourrez plus entreprendre cette action.
+
+Cependant, votre échec aura eu des conséquences.
+
+Si vous brisez votre crochet en essayant d'ouvrir une serrure, rien ne vous empêche d'en utiliser un autre, à condition d'en posséder un, d'avoir suffisamment de temps et que la situation vous le permette.
+
+Les circonstances peuvent avoir changé entre vos deux tentatives. Le monde ne s'arrête pas de tourner pendant que vous lancez vos dés.
+
+### Être plutôt qu'appartenir
+
+Contrairement à la plupart des jeux de rôle auxquels j'ai eu l'occasion de jouer en tant que MJ, Evensong ne possède pas de système de classes ou de races prédéfinies.
+
+Il repose plutôt sur un système d'étiquettes que vous attribuez à votre personnage en fonction de son concept.
+
+Ces étiquettes représentent ce qui fait de votre personnage celui qu'il est. Son origine, sa profession, son éducation ou même un événement suffisamment marquant de sa vie peuvent constituer une étiquette.
+
+Elles sont librement imaginées avec l'aide du MJ, sans barème d'équilibrage strict.
+
+Une étiquette représente avant tout un aspect positif de votre personnage. Elle n'a pas vocation à répertorier ses défauts, mais à mettre en valeur ce qui fait sa singularité.
+
+Leurs avantages ne sont d'ailleurs pas nécessairement numériques. Connaître quelqu'un dans une ville, savoir s'orienter dans une forêt ou posséder des connaissances particulières constituent déjà des avantages.
+
+Certains équipements et certaines bénédictions pourront également vous conférer de nouvelles étiquettes au cours de vos aventures.
+
+Les étiquettes initiales ont vocation à rester, mais leur évolution peut être envisagée avec le MJ si la fiction le justifie.
+
+### Le rôle du maître du jeu
+
+Le MJ porte plusieurs casquettes. Il est à la fois arbitre, adversaire et partenaire narratif.
+
+Il donne vie au monde, interprète les conséquences des actions et accompagne les joueurs dans les situations qu'ils entreprennent d'explorer.
+
+L'improvisation ne lui appartient cependant pas exclusivement. Les joueurs participent eux aussi à la construction de leur aventure, par leurs décisions, leurs idées et les approches qu'ils choisissent d'adopter.

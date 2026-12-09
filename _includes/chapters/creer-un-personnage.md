@@ -24,7 +24,7 @@ Configuration expérimentale actuelle :
 
 La Chance commence à 50 % et ne fait pas partie du capital à répartir. Les objets, bénédictions et autres effets peuvent augmenter cette valeur.
 
-Les valeurs de création, le plafond de progression et les éventuelles classes ne sont pas définitifs.
+Les valeurs de création et le plafond de progression ne sont pas définitifs.
 
 ### Progression
 

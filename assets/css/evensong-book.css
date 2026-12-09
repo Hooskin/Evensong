@@ -74,3 +74,13 @@
 .ev-slot-mark { position:absolute; right:0; bottom:0; font-size:.8rem; font-weight:700; background:var(--ev-background); border-radius:50%; line-height:1.25; min-width:1em; text-align:center; }
 .ev-slot-lock { width:1.15rem; height:1.15rem; }
 .ev-book-footer .ev-legal-link { margin-left:1rem; }
+
+/* Illustrations de résolution : les libellés restent lisibles sans les glyphes. */
+.ev-resolution-scale { border:1px solid var(--ev-border); border-radius:.375rem; background:var(--ev-surface); padding:.25rem 1rem; margin:1.25rem 0; }
+.ev-resolution-row { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem 1rem; padding:.85rem 0; border-bottom:1px solid var(--ev-border); break-inside:avoid; }
+.ev-resolution-tiles { display:flex; gap:.2rem; flex-wrap:wrap; }
+.ev-resolution-description { flex:1 1 13rem; min-width:0; font-size:1rem; line-height:1.5; }
+.ev-resolution-description strong,.ev-resolution-description span { display:block; }
+.ev-resolution-description span,.ev-resolution-note { color:var(--ev-text-secondary); }
+.ev-resolution-scale .ev-resolution-note { font-size:.875rem; margin:.8rem 0; }
+@media (max-width:30rem) { .ev-resolution-tiles .ev-rule-slot { width:2.25rem; height:2.25rem; } .ev-resolution-tiles .ra { font-size:1.1rem; } }
