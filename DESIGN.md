@@ -20,3 +20,7 @@ Fond #F3F6F8 ; surface #E5EEF4 ; brume #C5DCEB ; turquoise #91CDD2 ; primaire #3
 Espacements 4, 8, 12, 16, 24, 32, 48, 64 px ; rayons discrets ; liens identifiables ; focus visible ; aucun effet décoratif ajouté. Objectif WCAG 2.2 AA, à vérifier par tests réels (zoom, clavier, lecteur d'écran, contrastes et reflow).
 
 La charte concerne le site de règles, pas l'interface Foundry VTT.
+
+## Mode lecture
+
+Sommaire latéral replié à l'ouverture de chaque page sur ordinateur (à partir de 50 rem), accessible par un bouton dans l'en-tête. Le contenu est recentré quand le volet est fermé ; les lignes restent limitées à environ 72ch. Le menu mobile natif et la navigation sans JavaScript sont conservés. La couverture utilise le logo comme H1 accessible, sans titre textuel répété. Les chapitres restent des pages distinctes. Les interactions et le rendu doivent être testés sur navigateur.
