@@ -33,3 +33,12 @@ for path, anchor in [["docs/principes/index.md","principes-du-jeu"],["docs/perso
 assert (root / "assets/css/evensong-book.css").is_file()
 assert (root / "assets/js/evensong-book.js").is_file()
 print("One-page: anchors, legacy redirects, preface and assets verified")
+
+assert (root / "simulateur" / "index.html").is_file()
+assert any(link.endswith("/simulateur/") for link in page.links), "Calculator link missing"
+calculator = Page(root / "simulateur" / "index.html")
+assert calculator.ids["creation-calculator"] == 1
+assert any(link.endswith("/#repartition-des-attributs") for link in calculator.links)
+assert (root / "assets/js/evensong-creation.js").is_file()
+assert (root / "assets/css/evensong-creation.css").is_file()
+print("Calculator page and navigation verified")

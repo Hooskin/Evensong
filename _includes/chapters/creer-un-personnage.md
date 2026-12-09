@@ -123,6 +123,8 @@ Respectez les conditions suivantes :
 
 Diminuer votre Force de 40 % à 30 %, par exemple, vous permet de récupérer dix points à investir ailleurs.
 
+Si vous souhaitez compter vos points plus facilement, [c'est par ici]({{ '/simulateur/' | relative_url }}).
+
 Vos attributs de base n'augmentent pas naturellement lorsque vous gagnez des niveaux. Ils pourront toutefois être modifiés par votre équipement, vos étiquettes et les différents effets rencontrés au cours de vos aventures.
 
 Quelle que soit l'importance de ces bonus, un attribut effectif ne peut dépasser 95 %.

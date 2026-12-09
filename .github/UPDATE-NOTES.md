@@ -21,7 +21,7 @@ Statut : implémenté. Le tiroir se superpose au livre et conserve la largeur du
 
 ## À venir — simulateur de création de personnage
 
-Statut : à concevoir après la rédaction des règles de création ; aucune implémentation demandée pour l'instant.
+Statut : calculateur des attributs et des ressources initiales implémenté sur /simulateur/, lié depuis le chapitre de création. Le parcours complet (identité, étiquettes, équipement et récapitulatif) reste à réaliser après définition du catalogue.
 
 - Proposer un parcours interactif sur le site : identité et concept, trois étiquettes libres définies avec le MJ, répartition des attributs, ressources calculées, puis équipement initial.
 - Attributs personnalisables : base 40 %, minimum 30 %, maximum 80 % à la création ; capital de 140 points à répartir, avec récupération des points retirés sous 40 % (total 380). Chance initiale 50 %, hors répartition ; plafond effectif en jeu 95 %. Capital validé pour la première version des règles.

@@ -23,3 +23,6 @@ jobs:
 
       - name: Check continuous book and legacy links
         run: python3 .github/scripts/check-book.py
+
+      - name: Check character creation calculator
+        run: node .github/scripts/check-creation.cjs
