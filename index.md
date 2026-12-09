@@ -8,7 +8,19 @@ nav_order: 1
 
 <p class="evensong-cover-motto">De monde en monde, un même refrain.</p>
 
-Evensong est un jeu de rôle médiéval-fantastique dont les actions sont résolues par des slots. Ce site rassemble les règles en cours de conception.
+Evensong est un jeu de rôle qui privilégie la prise de décision et l'imagination plutôt que les mécaniques envahissantes. Bien qu'il puisse être joué sur table, je recommande l'utilisation du système dédié à Foundry VTT, à moins que vous n'appréciiez vraiment de lancer les *cling cling gobelins pierre qui brille*. Je ne vous juge pas.
+
+Si ce site a été réalisé avec l'aide de l'intelligence artificielle, tout comme le système Foundry VTT qui l'accompagne, les idées, les longues réflexions autour des règles et les douleurs à la mâchoire qui ont accompagné mes nuits de travail sont, quant à elles, bel et bien les miennes.
+
+Evensong est un projet que je souhaite avant tout partager et que chacun pourra s'approprier.
+
+Quant à la bannière qui vous accueille, elle représente Luminelle, un PNJ issu de mon reboot de Kovenwald, mon setting « bébé », comme j'aime à l'appeler.
+
+Vous pouvez dès à présent vous aventurer dans le sommaire pour découvrir le fonctionnement du jeu, ses règles et les réflexions qui ont guidé sa conception. Le système d'ancres vous y emmènera plus vite que des kobolds qui auraient vexé leur maître dragon.
+
+Si vous souhaitez toutefois en savoir davantage sur Evensong, Kovenwald, Nevrione et l'histoire de ce projet abandonné, repris, de nouveau abandonné, puis finalement arrivé jusqu'ici, vous pouvez poursuivre votre lecture **ici**.
+
+Il y a certainement beaucoup à raconter, quelques digressions à prévoir et probablement bien trop de parenthèses. Mais après tout, ce qui compte, c'est l'idée partagée.
 
 > **Règles en développement.** Les conventions expérimentales sont signalées ; elles pourront évoluer après les essais.
 
