@@ -111,7 +111,7 @@ Avec un attribut de 75 %, quatre slots indépendants et aucun PC dépensé, la p
 
 Vos personnages ne sont pas infaillibles. Ils possèdent leurs propres forces et leurs propres lacunes.
 
-Les [Points de Concentration (PC)](#ressources-et-repos) vous permettent toutefois de garantir certains slots, indépendamment de vos chances habituelles de réussite. Chaque PC dépensé garantit un slot, sans lancer le D100 correspondant ni modifier la probabilité des autres slots.
+Les [Points de Concentration (PC)](#ressources-et-repos) vous permettent toutefois de garantir certains slots, indépendamment de vos chances habituelles de réussite. Chaque PC dépensé garantit un slot, sans lancer le D100 correspondant ni modifier la probabilité des autres slots. La Concentration n'est toutefois pas utilisable lors des épreuves de Chance, des jets d'initiative ni des jets de déplacement en combat.
 
 Que vous souhaitiez vous assurer d'obtenir au moins un slot rempli ou mobiliser vos ressources pour atteindre la perfection, cette décision vous appartient.
 

@@ -24,7 +24,7 @@ Statut : implémenté. Le tiroir se superpose au livre et conserve la largeur du
 Statut : à concevoir après la rédaction des règles de création ; aucune implémentation demandée pour l'instant.
 
 - Proposer un parcours interactif sur le site : identité et concept, trois étiquettes libres définies avec le MJ, répartition des attributs, ressources calculées, puis équipement initial.
-- Attributs personnalisables : base 40 %, minimum 30 %, maximum 80 % à la création ; capital de 140 points à répartir, avec récupération des points retirés sous 40 % (total 380). Chance initiale 50 %, hors répartition ; plafond effectif en jeu 95 %. Confirmer le capital avant publication définitive des règles.
+- Attributs personnalisables : base 40 %, minimum 30 %, maximum 80 % à la création ; capital de 140 points à répartir, avec récupération des points retirés sous 40 % (total 380). Chance initiale 50 %, hors répartition ; plafond effectif en jeu 95 %. Capital validé pour la première version des règles.
 - Ressources initiales : 4 PC, 3 PD, PV selon la formule de Vitalité du VTT au niveau 1 (25 + partie entière(Vitalité / 10)).
 - Équipement : une arme initiale à choisir dans un catalogue, puis six points de préparation. Pas d'aptitude supplémentaire achetable avec ces points. Catalogue et coûts détaillés des objets à définir ; ne pas inventer de valeurs définitives.
 - Afficher les points restants, contrôler les limites et signaler les répartitions incomplètes ; reprendre les glyphes RPG Awesome, les losanges et la charte du site.
@@ -33,3 +33,7 @@ Statut : à concevoir après la rédaction des règles de création ; aucune imp
 ### Retouche graphique ultérieure
 
 - Revoir la présentation des tableaux et illustrations de règles : le concepteur n'apprécie pas leur rendu actuel. Privilégier une présentation de livre de jeu de rôle ; ne pas modifier la mise en page avant validation.
+
+## Synchronisation ultérieure du VTT avec le livre de règles
+
+Le chapitre de création est validé pour publication. Prévoir une mise à jour distincte du système Foundry : répartition 140 points, plancher 30 %, plafond de création 80 %, plafond effectif 95 %, trois étiquettes, interdiction de PC pour la Chance, progression collective par étapes marquantes, +1 dégât par niveau acquis, repos de huit barres sur quatorze, soins de groupe de 50 % des PV maximums une fois par jour et par personnage. L'ordre de calcul des dégâts, l'arrondi des soins, le catalogue de départ et les prix restent à définir. Aucun changement du VTT effectué dans cette mise à jour éditoriale.

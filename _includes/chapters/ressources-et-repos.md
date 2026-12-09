@@ -1,38 +1,65 @@
 ### Ressources et repos {#ressources-et-repos}
 
-#### Concentration (PC)
+#### {% include rule-icon.html glyph="hearts" %} Les Points de Vie (PV) {#points-de-vie-pv}
 
-Chaque personnage dispose de 4 PC de base, indépendamment de ses attributs. Dépenser 1 PC garantit un slot, sans lancer le D100 correspondant ni modifier les autres probabilités.
+Vos Points de Vie représentent la capacité de votre personnage à supporter les blessures.
 
-La dépense avant le jet et la possibilité de dépenser plusieurs PC, dans la limite de la réserve et des slots, constituent les modalités de travail.
+À la création, votre personnage possède 25 PV, auxquels s'ajoute un dixième de sa Vitalité, arrondi à l'entier inférieur.
 
-#### Points de vie (PV)
+Par exemple, un personnage possédant 65 % de Vitalité commence son aventure avec 31 PV.
 
-PV de départ = 25 + partie entière(Vitalité / 10).
+Vos Points de Vie maximums augmenteront à mesure que vous gagnerez des niveaux.
 
-PV maximum = partie entière(PV de départ + N + Vitalité × N / 10), où N est le nombre de niveaux depuis la création.
+Le calcul utilise votre Vitalité effective. Au niveau 1, vos PV maximums correspondent à 25 + la partie entière de (Vitalité / 10). À chaque niveau acquis, le calcul du maximum devient :
 
-| N | Vitalité 40 | Vitalité 60 | Vitalité 80 |
-| ---: | ---: | ---: | ---: |
-| 0 | 29 | 31 | 33 |
-| 1 | 34 | 38 | 42 |
-| 5 | 54 | 66 | 78 |
-| 10 | 79 | 101 | 123 |
+**PV maximum = 25 + partie entière(Vitalité / 10) + N + partie entière(Vitalité × N / 10)**
 
-La convention entre niveau affiché et niveaux acquis depuis la création reste à préciser.
+N représente votre niveau actuel moins 1. Par exemple, avec une Vitalité de 60 %, vous possédez 31 PV au niveau 1 et 38 PV au niveau 2.
 
-#### Points de Destin (PD)
+#### {% include rule-icon.html glyph="diamonds" %} Les Points de Concentration (PC) {#concentration-pc}
 
-Un héros dispose d'une réserve individuelle plafonnée à 3 PD. La réserve initiale de 3 est une convention de test. L'achèvement d'une aventure récompense le groupe d'un PD ; la distribution exacte reste à confirmer.
+Votre personnage dispose de quatre Points de Concentration à la création.
 
-Les conséquences de la chute à 0 PV sont décrites dans [Destin et fin de destinée](#destin-et-fin-de-destinee).
+Dépenser un PC avant une épreuve vous permet de garantir un slot, sans avoir à lancer le dé correspondant. Cela ne modifie pas les chances de remplir les autres slots.
 
-#### Repos
+Vous pouvez dépenser plusieurs PC au cours d'une même épreuve, dans la limite de votre réserve et du nombre de slots disponibles.
 
-| Action | Effet |
-| --- | --- |
-| Auberge | Restaure les PV au maximum et rend 2 PC, sans dépasser le maximum. |
-| Panser ses blessures | Restaure les PV au maximum. |
-| Méditation | Restaure les PC au maximum. |
+La Concentration ne peut toutefois pas être utilisée lors :
 
-Aucun prix, temps ou retrait de condition n'est implicitement associé à ces actions.
+- D'une épreuve de Chance.
+- D'un jet d'initiative.
+- D'un jet de déplacement en combat.
+
+#### {% include rule-icon.html glyph="crystals" %} Les Points de Destin (PD) {#points-de-destin-pd}
+
+Votre personnage commence son aventure avec trois Points de Destin, ce qui constitue également sa réserve maximale.
+
+Les Points de Destin permettent notamment à vos compagnons de vous relever lorsque vos Points de Vie atteignent zéro. Les détails sont présentés dans [Destin et fin de destinée](#destin-et-fin-de-destinee).
+
+Contrairement aux autres ressources, ils ne se récupèrent pas en prenant du repos.
+
+À l'achèvement d'une aventure, le groupe reçoit un Point de Destin. Il appartient aux joueurs de décider ensemble du personnage auquel ils souhaitent l'attribuer, dans la limite de sa réserve maximale.
+
+#### Se reposer {#repos}
+
+Un repos prolongé dure huit barres sur les quatorze que compte l'horloge d'Evensong. Lorsque vous prenez ce repos en dehors d'une auberge, vous devez choisir entre panser vos blessures et méditer. Vous ne pouvez pas bénéficier des deux effets au cours d'un même repos.
+
+**{% include rule-icon.html glyph="medical-pack" %} Panser ses blessures**
+
+Vous consacrez votre temps de repos à soigner vos blessures. Vous récupérez l'intégralité de vos Points de Vie.
+
+**{% include rule-icon.html glyph="aura" %} Méditer**
+
+Vous consacrez votre temps de repos à retrouver votre concentration. Vous récupérez l'intégralité de vos Points de Concentration.
+
+**{% include rule-icon.html glyph="beer" %} Séjourner à l'auberge**
+
+Si votre bourse vous le permet, vous pouvez profiter du confort d'une auberge.
+
+Vous récupérez l'intégralité de vos Points de Vie ainsi que deux Points de Concentration, sans dépasser votre maximum. Le prix de l'auberge reste à définir.
+
+#### La magie curative
+
+Les aptitudes de soin constituent une exception parmi les aptitudes d'Evensong. Leur utilisation est limitée à une fois par jour et par personnage.
+
+Elles restaurent à chaque membre du groupe l'équivalent de la moitié de ses Points de Vie maximums, sans dépasser ce maximum. L'arrondi des soins reste à définir.

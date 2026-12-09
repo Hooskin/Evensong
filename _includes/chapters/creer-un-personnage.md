@@ -1,31 +1,130 @@
 ## Créer un personnage {#creer-un-personnage}
 
+### Qui êtes-vous ?
+
+Avant de vous préoccuper des chiffres qui composeront votre fiche de personnage, prenez un instant pour imaginer celui que vous souhaitez incarner.
+
+D'où vient-il ? Qu'a-t-il vécu ? Qu'est-ce qui le distingue des autres ?
+
+Vous n'avez pas besoin de rédiger une autobiographie de quarante pages. Un simple paragraphe décrivant votre personnage suffit à établir les premières bases de son identité. Vous aurez tout le loisir de l'approfondir au cours de vos aventures.
+
+L'essentiel est que votre personnage trouve sa place dans l'univers que vous vous apprêtez à explorer.
+
+### Les étiquettes
+
+En l'absence de classes et de races prédéfinies, Evensong vous propose de définir les particularités de votre personnage à travers des étiquettes.
+
+À la création de votre personnage, imaginez trois étiquettes en concertation avec votre MJ.
+
+Une étiquette se compose d'un nom et d'un effet. Elle peut représenter vos origines, votre profession, votre éducation ou encore un événement suffisamment marquant de votre vie.
+
+#### Créer une étiquette
+
+Les étiquettes n'obéissent pas à un barème d'équilibrage strict. Essayez toutefois de privilégier des avantages spécifiques et cohérents avec l'identité de votre personnage.
+
+Une étiquette peut notamment :
+
+- Augmenter un attribut dans certaines circonstances.
+- Réduire le nombre de slots d'une épreuve.
+- Conférer une aptitude.
+- Vous apporter un avantage particulier au cours de vos aventures.
+
+> **{% include rule-icon.html glyph="pine-tree" %} Enfant des bois**
+>
+> Lorsque vous voyagez en milieu forestier, la navigation coûte un point de déplacement de moins, pour un minimum de 1.
+
+Le but n'est pas d'être bon partout, mais d'avoir quelque chose à apporter lorsque l'occasion se présente.
+
+#### Utiliser ses étiquettes
+
+Les effets de vos étiquettes s'appliquent naturellement lorsque leurs conditions sont remplies, sauf indication contraire. Si plusieurs étiquettes s'appliquent à une même situation, leurs effets se cumulent.
+
+Vous pourrez acquérir de nouvelles étiquettes au cours de vos aventures, notamment grâce à certains équipements ou à certaines bénédictions.
+
+Vos trois étiquettes initiales représentent ce qui a forgé votre personnage. Elles n'ont généralement pas vocation à changer, à moins que son évolution au sein de la fiction ne le justifie.
+
+### Les aptitudes {#aptitudes-du-personnage}
+
+Une étiquette représente ce qui vous caractérise, tandis qu'une aptitude représente une faculté particulière dont vous disposez.
+
+Il peut s'agir d'un sort, d'une technique de combat ou d'une autre capacité.
+
+Votre personnage ne possède pas d'aptitudes supplémentaires à sa création, en dehors de celles que pourraient lui conférer ses étiquettes et son équipement.
+
+L'utilisation d'une aptitude ne nécessite pas de réserve de mana, de points de technique ou d'une autre ressource qui lui serait exclusivement consacrée. Certaines aptitudes peuvent néanmoins disposer de restrictions d'utilisation, comme les aptitudes de soin.
+
+Il n'existe pas non plus de classe réservée à l'utilisation de la magie. Tout personnage peut y avoir accès, pourvu que cela soit cohérent avec son identité et l'univers dans lequel il évolue.
+
 ### Les attributs
 
-| Attribut | Description |
-| --- | --- |
-| {% include rule-icon.html glyph="muscle-up" %} Force | Puissance physique et capacité à exercer un effort. |
-| {% include rule-icon.html glyph="hearts" %} Vitalité | Endurance et capacité à supporter les contraintes physiques. |
-| {% include rule-icon.html glyph="book" %} Intelligence | Raisonnement, compréhension et connaissances. |
-| {% include rule-icon.html glyph="eyeball" %} Perception | Observation, vigilance et acuité sensorielle. |
-| {% include rule-icon.html glyph="hand" %} Talent | Habileté manuelle, précision et aptitude technique. |
-| {% include rule-icon.html glyph="boot-stomp" %} Vitesse | Rapidité de mouvement et de réaction. |
-| {% include rule-icon.html glyph="clover" %} Chance | Influence du hasard sur les situations que le personnage ne maîtrise pas. |
+Votre personnage possède sept attributs. Chacun représente, sous la forme d'un pourcentage, sa capacité à remplir un slot lorsqu'il entreprend une action sollicitant cet attribut.
 
-Chaque attribut représente, sans modificateur, la probabilité de réussite d'un slot.
+**{% include rule-icon.html glyph="muscle-up" %} Force**
 
-### Répartition des attributs
+La puissance physique et la capacité à exercer un effort.
 
-Configuration expérimentale actuelle :
+Soulever un objet lourd, enfoncer une porte ou maîtriser physiquement un adversaire sont autant d'actions susceptibles de solliciter votre Force.
 
-1. Commencez à 40 dans chacun des six attributs personnalisables.
-2. Répartissez 100 points entre ces six attributs.
-3. Ne dépassez pas 80 dans un attribut à la création.
+**{% include rule-icon.html glyph="hearts" %} Vitalité**
 
-La Chance commence à 50 % et ne fait pas partie du capital à répartir. Les objets, bénédictions et autres effets peuvent augmenter cette valeur.
+La constitution, l'endurance et la résistance de votre corps.
 
-Les valeurs de création et le plafond de progression ne sont pas définitifs.
+Votre Vitalité intervient notamment dans le calcul de vos Points de Vie maximums.
 
-### Progression
+**{% include rule-icon.html glyph="book" %} Intelligence**
 
-L'expérience est envisagée comme collective. Le mode d'acquisition et les paliers restent à définir.
+Les connaissances, le raisonnement et la capacité à comprendre ce qui vous entoure.
+
+Déchiffrer un manuscrit, résoudre une énigme ou convaincre quelqu'un par vos connaissances peuvent relever de votre Intelligence.
+
+**{% include rule-icon.html glyph="eyeball" %} Perception**
+
+L'observation, la vigilance et l'acuité de vos sens.
+
+Repérer un piège, remarquer un détail inhabituel ou retrouver des traces sont des exemples d'épreuves de Perception.
+
+**{% include rule-icon.html glyph="hand" %} Talent**
+
+L'habileté, la maîtrise technique et le savoir-faire.
+
+Crocheter une serrure, jouer d'un instrument, conduire une charrette ou faire preuve d'éloquence sont autant de manières d'exprimer votre Talent.
+
+**{% include rule-icon.html glyph="boot-stomp" %} Vitesse**
+
+La rapidité de mouvement et la capacité à réagir.
+
+Votre Vitesse intervient également dans l'initiative, le déplacement et l'esquive lors des combats.
+
+**{% include rule-icon.html glyph="clover" %} Chance**
+
+Il arrive que certaines situations échappent entièrement à votre contrôle. C'est alors que votre Chance peut intervenir.
+
+Contrairement aux autres attributs, votre Chance ne peut pas être personnalisée à la création.
+
+#### Quel attribut utiliser ?
+
+Vous aurez peut-être remarqué l'absence d'un attribut consacré au charisme ou à la magie.
+
+Pour convaincre quelqu'un, vous pourriez avoir recours à votre Intelligence en démontrant vos connaissances, ou à votre Talent en faisant preuve d'éloquence.
+
+De la même manière, un sort peut solliciter votre Intelligence, votre Talent ou encore votre Vitalité, selon sa nature.
+
+Comme toujours, c'est votre approche qui détermine l'épreuve.
+
+#### Répartir ses attributs {#repartition-des-attributs}
+
+À la création de votre personnage, vos six attributs personnalisables commencent à 40 %. Vous disposez ensuite de 140 points à répartir librement.
+
+Respectez les conditions suivantes :
+
+- Aucun attribut personnalisable ne peut dépasser 80 % à la création.
+- Vous pouvez diminuer un attribut sous sa valeur initiale pour récupérer des points, sans descendre sous les 30 %.
+- Votre Chance commence à 50 % et ne fait pas partie des attributs personnalisables.
+
+Diminuer votre Force de 40 % à 30 %, par exemple, vous permet de récupérer dix points à investir ailleurs.
+
+Vos attributs de base n'augmentent pas naturellement lorsque vous gagnez des niveaux. Ils pourront toutefois être modifiés par votre équipement, vos étiquettes et les différents effets rencontrés au cours de vos aventures.
+
+Quelle que soit l'importance de ces bonus, un attribut effectif ne peut dépasser 95 %.
+
+Après tout, il faut bien laisser une petite place à l'échec.

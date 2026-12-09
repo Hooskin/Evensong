@@ -8,6 +8,8 @@ Dégâts bruts = Dmin + (Dmax − Dmin) × R/N.
 
 Les activités d'arme expérimentales utilisent des dégâts maximums seuls, avec Dmin = 0. La formule définitive de répartition et les arrondis restent à valider.
 
+Les personnages bénéficient d'un bonus cumulatif de +1 dégât par niveau acquis, pour les attaques physiques comme magiques. Son intégration exacte dans le calcul des dégâts par slots reste à préciser.
+
 #### Défenses
 
 - **Points d'armure (PA)** : protection physique.

@@ -38,6 +38,8 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 
 {% include chapters/ressources-et-repos.md %}
 
+{% include chapters/preparation-et-progression.md %}
+
 {% include chapters/combat.md %}
 
 {% include chapters/attaques-et-defenses.md %}
