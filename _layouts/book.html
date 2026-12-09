@@ -8,6 +8,7 @@ layout: table_wrappers
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/rpg-awesome/css/rpg-awesome.min.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}">
   <script defer src="{{ '/assets/js/evensong-book.js' | relative_url }}"></script>
 </head>
@@ -42,7 +43,7 @@ layout: table_wrappers
   <div class="ev-book-page">
     <main id="main-content" class="main-content ev-book-content" tabindex="-1">
       {{ content }}
-      <footer class="ev-book-footer"><a href="#accueil">Retour au début du livre</a></footer>
+      <footer class="ev-book-footer"><a href="#accueil">Retour au début du livre</a> <a class="ev-legal-link" href="{{ '/mentions-legales/' | relative_url }}">Mentions légales et conditions d’utilisation</a></footer>
     </main>
   </div>
 </body>

@@ -11,6 +11,14 @@ Une action est associée à un attribut exprimé en pourcentage et à un nombre 
 
 Le MJ interprète les conséquences du nombre de slots remplis et de la perfection. Les épreuves d'attributs ne disposent plus d'un seuil de réussite prédéfini. Les règles particulières du combat conservent leurs propres conditions.
 
+<div class="ev-slot-legend" role="group" aria-label="États des slots dans Foundry VTT">
+  <span class="ev-slot-key">{% include rule-slot.html state="idle" glyph="eyeball" %}<span>Libre</span></span>
+  <span class="ev-slot-key">{% include rule-slot.html state="guaranteed" glyph="eyeball" %}<span>Garanti par un PC</span></span>
+  <span class="ev-slot-key">{% include rule-slot.html state="passed" glyph="eyeball" %}<span>Réussi</span></span>
+  <span class="ev-slot-key">{% include rule-slot.html state="failed" glyph="eyeball" %}<span>Échoué</span></span>
+  <span class="ev-slot-key">{% include rule-slot.html state="locked" glyph="eyeball" %}<span>Bloqué</span></span>
+</div>
+
 ### Complexité d'une épreuve
 
 | Slots | Complexité |

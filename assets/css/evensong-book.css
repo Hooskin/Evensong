@@ -59,3 +59,18 @@
   .ev-book-content { max-width: none; }
   .ev-book-content h2, .ev-book-content h3, .ev-book-content h4 { break-after: avoid; }
 }
+
+/* Iconography shared with Evensong VTT (light palette). */
+.ev-rule-icon { display: inline-block; width: 1.4em; text-align:center; color: var(--ev-primary); font-size: 1.15em; vertical-align: -.1em; }
+.ev-slot-legend { display: flex; flex-wrap: wrap; gap: .75rem 1rem; margin: 1.25rem 0; padding: 1rem; background:var(--ev-surface); border: 1px solid var(--ev-border); border-radius: .375rem; }
+.ev-slot-key { display: flex; align-items: center; gap: .4rem; font-size: .95rem; }
+.ev-rule-slot { --edge:#8ca8ba; --top:#eaf0f3; --bottom:#cbdbe6; --ink:#415c72; display:inline-grid; place-items:center; position:relative; isolation:isolate; width:2.75rem; height:2.75rem; flex:none; color:var(--ink); }
+.ev-rule-slot::before,.ev-rule-slot::after { content:""; position:absolute; inset:0; clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%); z-index:-2; background:var(--edge); }
+.ev-rule-slot::after { inset:2px; z-index:-1; background:linear-gradient(135deg,var(--top),var(--bottom)); }
+.ev-rule-slot .ra { font-size:1.35rem; line-height:1; }
+.ev-rule-slot.guaranteed { --edge:#af9051; --top:#faebc4; --bottom:#e1c47f; --ink:#614716; }
+.ev-rule-slot.passed { --edge:#6c9b82; --top:#d7ebdf; --bottom:#a3cbb4; --ink:#224f39; }
+.ev-rule-slot.failed,.ev-rule-slot.locked { --edge:#bc818c; --top:#f1d9dc; --bottom:#d8a1a7; --ink:#652638; }
+.ev-slot-mark { position:absolute; right:0; bottom:0; font-size:.8rem; font-weight:700; background:var(--ev-background); border-radius:50%; line-height:1.25; min-width:1em; text-align:center; }
+.ev-slot-lock { width:1.15rem; height:1.15rem; }
+.ev-book-footer .ev-legal-link { margin-left:1rem; }

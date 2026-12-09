@@ -8,13 +8,13 @@ Hors combat, durée et effets restent gérés manuellement.
 
 | Condition | Effet documenté |
 | --- | --- |
-| Électrocution | Un slot d'épreuve bloqué ; un PC peut le garantir. |
-| Entrave | Un slot de déplacement bloqué, sans PC. |
-| Barrière | Annule la prochaine perte de PV. |
-| Résilience | Laisse 1 PV une fois. |
-| Réflexion | Renvoie 50 % des PV réellement perdus, arrondis à l'inférieur, sans boucle. |
-| Purification | Retire les conditions négatives. |
-| Trempé | Neutralise les immunités. |
+| {% include rule-icon.html glyph="bottled-bolt" %} Électrocution | Un slot d'épreuve bloqué ; un PC peut le garantir. |
+| {% include rule-icon.html glyph="chain" %} Entrave | Un slot de déplacement bloqué, sans PC. |
+| {% include rule-icon.html glyph="barrier" %} Barrière | Annule la prochaine perte de PV. |
+| {% include rule-icon.html glyph="crowned-heart" %} Résilience | Laisse 1 PV une fois. |
+| {% include rule-icon.html glyph="circular-shield" %} Réflexion | Renvoie 50 % des PV réellement perdus, arrondis à l'inférieur, sans boucle. |
+| {% include rule-icon.html glyph="aura" %} Purification | Retire les conditions négatives. |
+| {% include rule-icon.html glyph="aquarius" %} Trempé | Neutralise les immunités. |
 
 Le Gel amplifie les dégâts après défense et affinités ; les intensités non définies restent configurables.
 

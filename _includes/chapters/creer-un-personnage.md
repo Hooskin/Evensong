@@ -4,13 +4,13 @@
 
 | Attribut | Description |
 | --- | --- |
-| Force | Puissance physique et capacité à exercer un effort. |
-| Vitalité | Endurance et capacité à supporter les contraintes physiques. |
-| Intelligence | Raisonnement, compréhension et connaissances. |
-| Perception | Observation, vigilance et acuité sensorielle. |
-| Talent | Habileté manuelle, précision et aptitude technique. |
-| Vitesse | Rapidité de mouvement et de réaction. |
-| Chance | Influence du hasard sur les situations que le personnage ne maîtrise pas. |
+| {% include rule-icon.html glyph="muscle-up" %} Force | Puissance physique et capacité à exercer un effort. |
+| {% include rule-icon.html glyph="hearts" %} Vitalité | Endurance et capacité à supporter les contraintes physiques. |
+| {% include rule-icon.html glyph="book" %} Intelligence | Raisonnement, compréhension et connaissances. |
+| {% include rule-icon.html glyph="eyeball" %} Perception | Observation, vigilance et acuité sensorielle. |
+| {% include rule-icon.html glyph="hand" %} Talent | Habileté manuelle, précision et aptitude technique. |
+| {% include rule-icon.html glyph="boot-stomp" %} Vitesse | Rapidité de mouvement et de réaction. |
+| {% include rule-icon.html glyph="clover" %} Chance | Influence du hasard sur les situations que le personnage ne maîtrise pas. |
 
 Chaque attribut représente, sans modificateur, la probabilité de réussite d'un slot.
 

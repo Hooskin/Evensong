@@ -24,3 +24,7 @@ La charte concerne le site de règles, pas l'interface Foundry VTT.
 ## Mode lecture
 
 Le livre de règles est assemblé sur une seule page depuis les fragments Markdown dans `_includes/chapters/`. Le sommaire s'ouvre par une languette latérale et se superpose au texte, sans modifier la largeur ni la position de lecture. Les ancres sont stables, le chapitre actif suit le défilement, et une recherche locale indexe les sections du livre. Le volet est accessible au clavier (Échap, gestion du focus et préférence de réduction des animations) ; sans JavaScript, le sommaire reste visible en haut de page. La préface est une page distincte. Les anciennes URLs de chapitres redirigent vers les ancres principales. La validation visuelle et les tests d'accessibilité sur navigateur restent nécessaires.
+
+## Iconographie partagée avec Foundry VTT
+
+RPG Awesome repris du dépôt evensong-vtt ; glyphes identiques à `scripts/hud-data.mjs` et `scripts/condition-library.mjs`. Losanges libres, garantis, réussis, échoués et bloqués, avec la palette claire de `styles/theme.css`, marques de réussite/échec et libellés accessibles. Les icônes décoratives sont masquées aux lecteurs d’écran ; les libellés textuels restent présents. Les includes `rule-icon.html` et `rule-slot.html` permettent de réutiliser les composants dans les chapitres. Les valeurs et effets des règles ne sont pas modifiés.
