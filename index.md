@@ -18,7 +18,7 @@ Quant à la bannière qui vous accueille, elle représente Luminelle, un PNJ iss
 
 Vous pouvez dès à présent vous aventurer dans le sommaire pour découvrir le fonctionnement du jeu, ses règles et les réflexions qui ont guidé sa conception. Le système d'ancres vous y emmènera plus vite que des kobolds qui auraient vexé leur maître dragon.
 
-Si vous souhaitez toutefois en savoir davantage sur Evensong, Kovenwald, Nevrione et l'histoire de ce projet abandonné, repris, de nouveau abandonné, puis finalement arrivé jusqu'ici, vous pouvez poursuivre votre lecture **ici**.
+Si vous souhaitez toutefois en savoir davantage sur Evensong, Kovenwald, Nevrione et l'histoire de ce projet abandonné, repris, de nouveau abandonné, puis finalement arrivé jusqu'ici, vous pouvez poursuivre votre lecture [**ici**]({{ '/de-monde-en-monde/' | relative_url }}).
 
 Il y a certainement beaucoup à raconter, quelques digressions à prévoir et probablement bien trop de parenthèses. Mais après tout, ce qui compte, c'est l'idée partagée.
 
