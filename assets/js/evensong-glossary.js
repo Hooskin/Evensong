@@ -48,13 +48,13 @@
     return true;
   }
   const icon=g=>{const i=document.createElement("i");i.className="ra ra-"+g;i.setAttribute("aria-hidden","true");return i;};
-  function decorate(a,r,addIcon=true){
+  function decorate(a,r){
     a.classList.add("ev-glossary-term");a.dataset.glossaryTerm=r.id;
     a.setAttribute("aria-haspopup","dialog");a.setAttribute("aria-expanded","false");a.setAttribute("aria-controls","ev-glossary-popup");
-    if(addIcon)a.prepend(icon(r.glyph));return a;
+    return a;
   }
-  function term(text,r,addIcon=true){
-    const a=document.createElement("a");a.href=r.href;a.textContent=text;return decorate(a,r,addIcon);
+  function term(text,r){
+    const a=document.createElement("a");a.href=r.href;a.textContent=text;return decorate(a,r);
   }
   const excluded="a,button,input,select,textarea,label,code,pre,script,style,svg,.ev-glossary-index,#ev-glossary-data,.ev-glossary-search,.ev-creation-warning,.ev-editorial-formula,.ev-slot-sequence,.ev-chapter-index,.ev-combat-tabs,.ev-book-footer";
   const selector="p,li,figcaption,.ev-condition-card-title strong,.ev-weapon-stat,.ev-weapon-attack .ev-editorial-kicker,.ev-weapon-damage span,.ev-editorial-card-title strong,.ev-mechanical-row strong,.ev-mechanical-row small,.ev-creation-resources span";
@@ -64,7 +64,7 @@
     const r=byId.get(a.dataset.glossaryTerm)||resolve(a.textContent.trim());
     if(r&&a.hash&&(!a.hostname||a.hostname===location.hostname)){
       if(isDefinition(r,a))a.replaceWith(...a.childNodes);
-      else decorate(a,r,!a.querySelector(".ra"));
+      else decorate(a,r);
     }
   }
   for(const block of main.querySelectorAll(selector)){
@@ -82,9 +82,7 @@
       for(const m of text.matchAll(pattern)){
         const r=resolve(m[0]);if(!r||seen.has(r.id)||!allowed(r,m[0],n))continue;
         fragment.append(text.slice(cursor,m.index));
-        const container=n.parentElement;
-        const hasIcon=!!container.querySelector(".ra")||!!container.previousElementSibling?.classList.contains("ra")||!!(block.matches(".ev-condition-card-title strong,.ev-editorial-card-title strong")&&block.parentElement.querySelector(".ra"));
-        fragment.append(term(m[0],r,!hasIcon));cursor=m.index+m[0].length;seen.add(r.id);changed=true;
+        fragment.append(term(m[0],r));cursor=m.index+m[0].length;seen.add(r.id);changed=true;
       }
       if(changed){fragment.append(text.slice(cursor));n.replaceWith(fragment);}
     }
