@@ -31,7 +31,7 @@ Vous comprendrez probablement mieux pourquoi je recommande un petit coup de pouc
 Pourquoi avoir choisi ce système ? Par pur caprice, à vrai dire. J'ai toujours apprécié les systèmes à réussites multiples, qui permettent de nuancer le résultat d'une action plutôt que de le limiter à un simple « j'ai réussi » ou « j'ai échoué ».
 
 
-### Quand lancer les dés ?
+### Quand lancer les dés ? {#quand-lancer-des}
 
 Une épreuve intervient lorsqu'une action possède une issue incertaine et que son échec entraîne de véritables conséquences.
 
@@ -41,7 +41,7 @@ Lorsqu'un personnage entreprend une action nécessitant un lancer de dés, il s'
 
 Autrement, il n'y avait probablement pas besoin de lancer les dés.
 
-### L'importance de l'approche
+### L'importance de l'approche {#importance-approche}
 
 Une situation ne possède pas nécessairement une seule solution, ni même un attribut qui lui est exclusivement associé.
 
@@ -55,7 +55,7 @@ Avant de vous engager dans une épreuve, le MJ vous communiquera l'attribut soll
 
 À vous de décider si le jeu en vaut la chandelle.
 
-### Complexité d'une épreuve
+### Complexité d'une épreuve {#complexite-epreuve}
 
 Le nombre de slots représente la complexité de l'action entreprise. Plus une action est complexe, plus il devient difficile de l'accomplir parfaitement, même si les chances de remplir au moins un slot augmentent.
 
@@ -88,7 +88,7 @@ Le nombre de slots représente la complexité de l'action entreprise. Plus une a
 
 Trois slots constituent la référence provisoire d'une épreuve ordinaire.
 
-### Interpréter le résultat
+### Interpréter le résultat {#interpreter-resultat}
 
 Chaque slot rempli contribue à la résolution de votre action, mais ne constitue pas nécessairement une réussite en soi.
 
@@ -118,7 +118,7 @@ Les règles particulières du combat conservent leurs propres conditions.
 
 Avec un attribut de 75 %, quatre slots indépendants et aucun PC dépensé, la probabilité de remplir tous les slots est de 31,64 %.
 
-### Prendre des risques
+### Prendre des risques {#prendre-risques}
 
 Vos personnages ne sont pas infaillibles. Ils possèdent leurs propres forces et leurs propres lacunes.
 
@@ -171,7 +171,7 @@ Certains équipements et certaines bénédictions pourront également vous conf�
 
 Les étiquettes initiales ont vocation à rester, mais leur évolution peut être envisagée avec le MJ si la fiction le justifie.
 
-### Le rôle du maître du jeu
+### Le rôle du maître du jeu {#role-mj}
 
 Le MJ porte plusieurs casquettes. Il est à la fois arbitre, adversaire et partenaire narratif.
 

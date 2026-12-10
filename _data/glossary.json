@@ -9,7 +9,10 @@
       "Affinités élémentaires",
       "affinité élémentaire"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "elements"
+    ]
   },
   {
     "id": "aptitude",
@@ -21,7 +24,10 @@
       "Aptitude",
       "aptitudes"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "aptitudes-du-personnage"
+    ]
   },
   {
     "id": "zone",
@@ -33,7 +39,10 @@
       "Attaque de zone",
       "attaques de zone"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "attaques-multicibles"
+    ]
   },
   {
     "id": "multicible",
@@ -45,7 +54,10 @@
       "Attaque multicible",
       "attaques multicibles"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "attaques-multicibles"
+    ]
   },
   {
     "id": "attaque-parfaite",
@@ -57,7 +69,10 @@
       "Attaque parfaite",
       "attaques parfaites"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "attaques-parfaites"
+    ]
   },
   {
     "id": "attribut",
@@ -69,7 +84,10 @@
       "Attribut",
       "attributs"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "attributs"
+    ]
   },
   {
     "id": "attribut-effectif",
@@ -81,7 +99,10 @@
       "Attribut effectif",
       "attributs effectifs"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "repartition-des-attributs"
+    ]
   },
   {
     "id": "attribut-principal",
@@ -93,7 +114,10 @@
       "Attribut principal",
       "attributs principaux"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "arsenal"
+    ]
   },
   {
     "id": "barriere",
@@ -104,7 +128,10 @@
     "aliases": [
       "Barrière"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-positives"
+    ]
   },
   {
     "id": "brulure",
@@ -115,7 +142,10 @@
     "aliases": [
       "Brûlure"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "chance",
@@ -126,7 +156,10 @@
     "aliases": [
       "Chance"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "attributs"
+    ]
   },
   {
     "id": "complexite",
@@ -139,7 +172,11 @@
       "complexité de l'épreuve",
       "complexité de l’épreuve"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "complexite-epreuve",
+      "importance-approche"
+    ]
   },
   {
     "id": "condition",
@@ -150,7 +187,11 @@
     "aliases": [
       "Condition"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "conditions",
+      "duree-conditions"
+    ]
   },
   {
     "id": "confusion",
@@ -161,7 +202,10 @@
     "aliases": [
       "Confusion"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "corrosion",
@@ -172,7 +216,10 @@
     "aliases": [
       "Corrosion"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "critique",
@@ -186,7 +233,10 @@
       "chance de critique",
       "chances de critique"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "coups-critiques"
+    ]
   },
   {
     "id": "degats-bruts",
@@ -197,7 +247,10 @@
     "aliases": [
       "Dégâts bruts"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "degats"
+    ]
   },
   {
     "id": "degats",
@@ -209,7 +262,10 @@
       "Dégâts maximums",
       "dégâts max."
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "degats"
+    ]
   },
   {
     "id": "desaccord",
@@ -220,7 +276,10 @@
     "aliases": [
       "Désaccord"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "echec-parfait",
@@ -231,7 +290,10 @@
     "aliases": [
       "Échec parfait"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "interpreter-resultat"
+    ]
   },
   {
     "id": "electrocution",
@@ -242,7 +304,10 @@
     "aliases": [
       "Électrocution"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "entrave",
@@ -253,7 +318,10 @@
     "aliases": [
       "Entrave"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "epreuve",
@@ -265,7 +333,11 @@
       "Épreuve",
       "épreuves"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "resoudre-une-action",
+      "quand-lancer-des"
+    ]
   },
   {
     "id": "epuisement",
@@ -276,7 +348,10 @@
     "aliases": [
       "Épuisement"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "esquive",
@@ -292,7 +367,10 @@
       "esquivé",
       "esquivent"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "se-defendre"
+    ]
   },
   {
     "id": "etiquette",
@@ -304,7 +382,10 @@
       "Étiquette",
       "étiquettes"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "etiquettes"
+    ]
   },
   {
     "id": "etourdissement",
@@ -315,7 +396,10 @@
     "aliases": [
       "Étourdissement"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "exaltation",
@@ -326,7 +410,10 @@
     "aliases": [
       "Exaltation"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-positives"
+    ]
   },
   {
     "id": "faiblesse",
@@ -338,7 +425,10 @@
       "Faiblesse élémentaire",
       "faiblesses élémentaires"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "elements"
+    ]
   },
   {
     "id": "force",
@@ -349,7 +439,10 @@
     "aliases": [
       "Force"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "attributs"
+    ]
   },
   {
     "id": "frappe",
@@ -361,7 +454,10 @@
       "Frappe simple",
       "frappes simples"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "arsenal"
+    ]
   },
   {
     "id": "fuite",
@@ -373,7 +469,10 @@
       "Fuite",
       "prendre la fuite"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "fuite"
+    ]
   },
   {
     "id": "gel",
@@ -384,7 +483,10 @@
     "aliases": [
       "Gel"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "harmonie",
@@ -395,7 +497,10 @@
     "aliases": [
       "Harmonie"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-positives"
+    ]
   },
   {
     "id": "immunite",
@@ -407,7 +512,10 @@
       "Immunité élémentaire",
       "immunités élémentaires"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "elements"
+    ]
   },
   {
     "id": "initiative",
@@ -418,7 +526,10 @@
     "aliases": [
       "Initiative"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "initiative"
+    ]
   },
   {
     "id": "inspiration",
@@ -429,7 +540,10 @@
     "aliases": [
       "Inspiration"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-positives"
+    ]
   },
   {
     "id": "intelligence",
@@ -440,7 +554,10 @@
     "aliases": [
       "Intelligence"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "attributs"
+    ]
   },
   {
     "id": "mj",
@@ -453,7 +570,10 @@
       "MJ",
       "maître du jeu (MJ)"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "role-mj"
+    ]
   },
   {
     "id": "malediction",
@@ -464,7 +584,10 @@
     "aliases": [
       "Malédiction"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "melee",
@@ -477,7 +600,10 @@
       "corps à corps",
       "corps-à-corps"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "portee-attaques"
+    ]
   },
   {
     "id": "perception",
@@ -488,7 +614,10 @@
     "aliases": [
       "Perception"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "attributs"
+    ]
   },
   {
     "id": "petrification",
@@ -499,7 +628,10 @@
     "aliases": [
       "Pétrification"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "pa",
@@ -513,7 +645,10 @@
       "PA",
       "Points d'Armure (PA)"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "se-defendre"
+    ]
   },
   {
     "id": "pc",
@@ -528,7 +663,11 @@
       "Concentration",
       "Points de Concentration (PC)"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "concentration-pc",
+      "prendre-risques"
+    ]
   },
   {
     "id": "deplacement",
@@ -543,7 +682,10 @@
       "jets de déplacement",
       "épreuve de déplacement"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "deplacement"
+    ]
   },
   {
     "id": "pd",
@@ -556,7 +698,10 @@
       "Point de Destin",
       "PD"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "points-de-destin-pd"
+    ]
   },
   {
     "id": "preparation",
@@ -568,7 +713,10 @@
       "Points de Préparation",
       "Point de Préparation"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "preparation"
+    ]
   },
   {
     "id": "pr",
@@ -582,7 +730,10 @@
       "PR",
       "Points de Résistance (PR)"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "se-defendre"
+    ]
   },
   {
     "id": "pv",
@@ -598,7 +749,10 @@
       "points de vie maximums",
       "PV max"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "points-de-vie-pv"
+    ]
   },
   {
     "id": "poison",
@@ -609,7 +763,10 @@
     "aliases": [
       "Poison"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "purification",
@@ -620,7 +777,10 @@
     "aliases": [
       "Purification"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-positives"
+    ]
   },
   {
     "id": "rechargement",
@@ -632,7 +792,10 @@
       "Rechargement",
       "recharger"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "rechargement"
+    ]
   },
   {
     "id": "reflexion",
@@ -643,7 +806,10 @@
     "aliases": [
       "Réflexion"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-positives"
+    ]
   },
   {
     "id": "repos",
@@ -655,7 +821,10 @@
       "Repos prolongé",
       "repos prolongés"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "repos"
+    ]
   },
   {
     "id": "resilience",
@@ -666,7 +835,10 @@
     "aliases": [
       "Résilience"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-positives"
+    ]
   },
   {
     "id": "resistance-elementaire",
@@ -678,7 +850,10 @@
       "Résistance élémentaire",
       "résistances élémentaires"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "elements"
+    ]
   },
   {
     "id": "intermediaire",
@@ -690,7 +865,10 @@
       "Résultat intermédiaire",
       "résultats intermédiaires"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "interpreter-resultat"
+    ]
   },
   {
     "id": "retraite",
@@ -701,7 +879,10 @@
     "aliases": [
       "Retraite définitive"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "fin-de-destinee"
+    ]
   },
   {
     "id": "parfait",
@@ -715,7 +896,10 @@
       "épreuves parfaites",
       "réussites parfaites"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "interpreter-resultat"
+    ]
   },
   {
     "id": "round",
@@ -727,7 +911,10 @@
       "Round",
       "rounds"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "deroulement-combat"
+    ]
   },
   {
     "id": "sacrifice",
@@ -738,7 +925,10 @@
     "aliases": [
       "Sacrifice héroïque"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "fin-de-destinee"
+    ]
   },
   {
     "id": "saignement",
@@ -749,7 +939,10 @@
     "aliases": [
       "Saignement"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "slot",
@@ -761,7 +954,12 @@
       "Slot",
       "slots"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "resoudre-une-action",
+      "complexite-epreuve",
+      "interpreter-resultat"
+    ]
   },
   {
     "id": "talent",
@@ -772,7 +970,10 @@
     "aliases": [
       "Talent"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "attributs"
+    ]
   },
   {
     "id": "terrain",
@@ -784,7 +985,10 @@
       "Terrain difficile",
       "terrains difficiles"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "environnement-combat"
+    ]
   },
   {
     "id": "terreur",
@@ -795,7 +999,10 @@
     "aliases": [
       "Terreur"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "tir",
@@ -807,7 +1014,10 @@
       "Tir rectiligne",
       "tirs rectilignes"
     ],
-    "exact": false
+    "exact": false,
+    "definitionScopes": [
+      "tir-rectiligne"
+    ]
   },
   {
     "id": "trempe",
@@ -818,7 +1028,10 @@
     "aliases": [
       "Trempé"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "conditions-negatives"
+    ]
   },
   {
     "id": "vitalite",
@@ -829,7 +1042,10 @@
     "aliases": [
       "Vitalité"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "attributs"
+    ]
   },
   {
     "id": "vitesse",
@@ -840,6 +1056,9 @@
     "aliases": [
       "Vitesse"
     ],
-    "exact": true
+    "exact": true,
+    "definitionScopes": [
+      "attributs"
+    ]
   }
 ]

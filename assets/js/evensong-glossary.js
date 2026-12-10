@@ -5,7 +5,7 @@
   const normalize=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr").replace(/[’']/g,"'").trim();
   const canonical=s=>s.replace(/[’']/g,"'");
   const records=[...data.querySelectorAll("[data-term]")].map(el=>({
-    id:el.dataset.term,glyph:el.dataset.glyph,exact:el.dataset.exact==="true",aliases:JSON.parse(el.dataset.aliases),
+    id:el.dataset.term,glyph:el.dataset.glyph,exact:el.dataset.exact==="true",aliases:JSON.parse(el.dataset.aliases),scopes:JSON.parse(el.dataset.definitionScopes||"[]"),
     name:el.querySelector(".ev-glossary-name").textContent,definition:el.querySelector(".ev-glossary-definition").textContent,
     href:el.querySelector(".ev-glossary-rule").getAttribute("href"),el
   }));
@@ -21,9 +21,29 @@
     const key=canonical(value),matches=aliases.get(key.toLocaleLowerCase("fr"))||[];
     return matches.find(x=>!x.r.exact||x.a===key)?.r;
   }
+  // Track the actual heading hierarchy, not just the destination anchor:
+  // a term is not a reference when the current passage already defines it.
+  const scopesByBlock=new WeakMap(), headingStack=[];
+  for(const block of main.children){
+    const heading=/^H([1-6])$/.exec(block.tagName);
+    if(heading){
+      const level=Number(heading[1]);
+      while(headingStack.length&&headingStack[headingStack.length-1].level>=level)headingStack.pop();
+      headingStack.push({level,id:block.id});
+    }
+    scopesByBlock.set(block,new Set(headingStack.map(h=>h.id).filter(Boolean)));
+  }
+  function isDefinition(r,element){
+    if(element.closest(".ev-result-figure figcaption,.ev-condition-card-title"))return true;
+    let block=element;
+    while(block.parentElement&&block.parentElement!==main)block=block.parentElement;
+    const scopes=scopesByBlock.get(block);
+    return !!scopes&&r.scopes.some(id=>scopes.has(id));
+  }
   // Existing icons and controls retain their original semantics. Common ambiguous
   // words are only decorated in their game-specific contexts.
   function allowed(r,value,node){
+    if(isDefinition(r,node.parentElement))return false;
     if(r.id==="condition"&&!node.parentElement.closest(".ev-condition-card")&&!/\bcondition (?:associée|déjà|permanente|négative|positive)/iu.test(node.nodeValue))return false;
     return true;
   }
@@ -42,7 +62,10 @@
   for(const a of main.querySelectorAll("a[href]")){
     if(a.closest("#ev-glossary-data,.ev-chapter-index,.ev-book-footer"))continue;
     const r=byId.get(a.dataset.glossaryTerm)||resolve(a.textContent.trim());
-    if(r&&a.hash&&(!a.hostname||a.hostname===location.hostname))decorate(a,r,!a.querySelector(".ra"));
+    if(r&&a.hash&&(!a.hostname||a.hostname===location.hostname)){
+      if(isDefinition(r,a))a.replaceWith(...a.childNodes);
+      else decorate(a,r,!a.querySelector(".ra"));
+    }
   }
   for(const block of main.querySelectorAll(selector)){
     if(block.closest(excluded))continue;

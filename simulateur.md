@@ -18,7 +18,7 @@ permalink: /simulateur/
   <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/evensong-glossary.css' | relative_url }}?v=1">
   <script defer src="{{ '/assets/js/evensong-creation.js' | relative_url }}"></script>
-  <script defer src="{{ '/assets/js/evensong-glossary.js' | relative_url }}?v=1"></script>
+  <script defer src="{{ '/assets/js/evensong-glossary.js' | relative_url }}?v=2"></script>
 </head>
 <body class="ev-book ev-astral ev-astral-standalone ev-creation">
   {% include astral-topbar.html %}

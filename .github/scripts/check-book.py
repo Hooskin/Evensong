@@ -95,3 +95,11 @@ assert calculator.ids["ev-glossary-data"] == 1
 assert (root / "assets/css/evensong-glossary.css").is_file()
 assert (root / "assets/js/evensong-glossary.js").is_file()
 print("Central glossary: definitions, rule anchors, simulator data and assets verified")
+
+# Suppress self-references in passages defining the term.
+for term in terms:
+    assert term["definitionScopes"], term
+    for scope in term["definitionScopes"]:
+        assert page.ids[scope] == 1, (term["id"], scope)
+assert 'data-definition-scopes=' in html
+print("Glossary definition scopes verified")
