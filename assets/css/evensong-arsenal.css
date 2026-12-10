@@ -10,3 +10,14 @@
 .ev-astral [data-arsenal-heading][hidden],.ev-astral [data-arsenal-panel][hidden]{display:none!important}
 @media(max-width:620px){.ev-astral .ev-arsenal-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media print{.ev-astral .ev-arsenal-tabs{display:none!important}.ev-astral [data-arsenal-heading][hidden]{display:block!important}.ev-astral [data-arsenal-panel][hidden]{display:grid!important}}
+
+/* Preparation catalogue: reuse the attribute-tab design and reading scale. */
+.ev-astral .ev-preparation-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ev-astral [data-preparation-heading][hidden],.ev-astral [data-preparation-panel][hidden]{display:none!important}
+.ev-astral .ev-preparation-card{min-width:0;background:#fff;border:1px solid var(--ev-border);border-top:2px solid var(--ev-astral-metal);padding:1rem;break-inside:avoid}
+.ev-astral .ev-preparation-card .ev-weapon-heading{min-height:0;align-items:flex-start;flex-wrap:wrap}
+.ev-astral .ev-preparation-card .ev-weapon-heading strong{min-width:0;flex:1 1 7rem}
+.ev-astral .ev-preparation-cost{font-size:var(--ev-type-detail);font-weight:600;white-space:nowrap;color:var(--ev-astral-gold-ink);padding:.15rem .4rem;border:1px solid var(--ev-astral-metal);background:var(--ev-astral-paper);margin-left:auto}
+.ev-astral .ev-preparation-card p{font-size:var(--ev-type-detail);line-height:var(--ev-leading-detail);margin:.65rem 0 0;padding-top:.65rem;border-top:1px solid #d5dfe2}
+@media(max-width:370px){.ev-astral .ev-preparation-tabs{grid-template-columns:minmax(0,1fr)}}
+@media print{.ev-astral [data-preparation-heading][hidden]{display:block!important}.ev-astral [data-preparation-panel][hidden]{display:grid!important}}

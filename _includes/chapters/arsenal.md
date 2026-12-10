@@ -29,6 +29,28 @@ Les dégâts indiqués correspondent aux dégâts maximums de base, avant le bon
 </div>
 {% endfor %}
 
-### Armures, objets et aptitudes {#autres-equipements}
+### Catalogue de préparation {#autres-equipements}
+
+Après avoir choisi votre arme de départ, vous disposez de six Points de Préparation (PP) pour compléter votre équipement parmi les objets suivants.
+
+<nav class="ev-chapter-index ev-arsenal-tabs ev-preparation-tabs" id="ev-preparation-tabs" aria-label="Catégories de préparation">
+{% for group in site.data.starting_equipment %}
+<a id="ev-preparation-tab-{{ group.id }}" href="#objets-{{ group.id }}" data-preparation-tab="{{ group.id }}">{% include rule-icon.html glyph=group.glyph %}<span>{{ group.name | escape }}</span><small>{{ group.items.size }}</small></a>
+{% endfor %}
+</nav>
+
+{% for group in site.data.starting_equipment %}
+<h4 id="objets-{{ group.id }}" data-preparation-heading="{{ group.id }}">{% include rule-icon.html glyph=group.glyph %} {{ group.name | escape }}</h4>
+<div class="ev-weapon-grid ev-preparation-grid" id="ev-preparation-panel-{{ group.id }}" data-preparation-panel="{{ group.id }}">
+{% for item in group.items %}
+<article class="ev-preparation-card">
+  <div class="ev-weapon-heading">{% include rule-icon.html glyph=item.glyph %}<strong>{{ item.name | escape }}</strong><span class="ev-preparation-cost">{{ item.cost }} PP</span></div>
+  <p>{{ item.effect | escape }}.</p>
+</article>
+{% endfor %}
+</div>
+{% endfor %}
+
+### Aptitudes {#catalogue-aptitudes}
 
 <p class="ev-chapter-writing">En cours d'écriture...</p>

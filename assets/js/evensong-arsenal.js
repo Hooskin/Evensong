@@ -1,12 +1,14 @@
 (() => {
   "use strict";
-  const nav=document.getElementById("ev-arsenal-tabs");
+  function initTabs(prefix, headingPrefix){
+  const nav=document.getElementById("ev-"+prefix+"-tabs");
   if(!nav)return;
-  const tabs=[...nav.querySelectorAll("[data-arsenal-tab]")];
+  const tabSelector="[data-"+prefix+"-tab]";
+  const tabs=[...nav.querySelectorAll(tabSelector)];
   const items=tabs.map(tab=>({
-    tab,id:tab.dataset.arsenalTab,
-    heading:document.getElementById("armes-"+tab.dataset.arsenalTab),
-    panel:document.getElementById("ev-arsenal-panel-"+tab.dataset.arsenalTab)
+    tab,id:tab.getAttribute('data-'+prefix+'-tab'),
+    heading:document.getElementById(headingPrefix+"-"+tab.getAttribute('data-'+prefix+'-tab')),
+    panel:document.getElementById("ev-"+prefix+"-panel-"+tab.getAttribute('data-'+prefix+'-tab'))
   }));
   if(!items.length||items.some(x=>!x.heading||!x.panel))return;
   nav.setAttribute("role","tablist");
@@ -38,7 +40,7 @@
   }
   select(fromHash(location.hash)||items[0]);
   nav.addEventListener("click",ev=>{
-    const tab=ev.target.closest("[data-arsenal-tab]");
+    const tab=ev.target.closest(tabSelector);
     if(!tab||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey||ev.button!==0)return;
     ev.preventDefault();select(items.find(x=>x.tab===tab),true,true);
   });
@@ -65,4 +67,7 @@
     const item=fromHash(location.hash);
     if(item&&item!==active){select(item);item.heading.scrollIntoView({block:"start"});}
   });
+  }
+  initTabs("arsenal","armes");
+  initTabs("preparation","objets");
 })();

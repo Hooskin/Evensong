@@ -122,3 +122,18 @@ for stat in ["force","vitalite","intelligence","perception","talent","vitesse"]:
 for asset in ["assets/css/evensong-arsenal.css","assets/js/evensong-arsenal.js"]:
     assert (root / asset).is_file(), asset
 print("Arsenal tabs: six categories, panels and progressive enhancement assets verified")
+
+# Preparation catalogue: approved 15 items, four independent tab panels.
+assert html.count('class="ev-preparation-card"') == 15
+assert page.ids["autres-equipements"] == 1 and "#autres-equipements" in page.links
+assert page.ids["catalogue-aptitudes"] == 1
+assert page.ids["ev-preparation-tabs"] == 1
+for group in ["protections","bijoux","consommables","materiel"]:
+    assert page.ids["objets-"+group] == 1
+    assert page.ids["ev-preparation-tab-"+group] == 1
+    assert page.ids["ev-preparation-panel-"+group] == 1
+    assert "#objets-"+group in page.links
+equipment = json.loads(Path("_data/starting_equipment.json").read_text(encoding="utf-8"))
+assert sum(len(group["items"]) for group in equipment) == 15
+assert all(item["cost"] in [1,2] for group in equipment for item in group["items"])
+print("Preparation catalogue: 15 items, four categories, original anchor and cost data verified")

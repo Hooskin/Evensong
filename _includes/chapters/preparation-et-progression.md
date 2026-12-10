@@ -10,7 +10,7 @@ Vous pourriez préférer investir dans une protection supplémentaire, des outil
 
 Les Points de Préparation sont réservés à la création de votre personnage. Ils ne constituent pas une monnaie utilisable au cours de vos aventures et ne permettent pas d'acquérir des aptitudes supplémentaires.
 
-Le catalogue des autres équipements et le nombre de Points de Préparation nécessaires pour choisir chaque objet seront définis dans le chapitre [Équipement et aptitudes](#equipement-et-aptitudes).
+Retrouvez les objets disponibles et leur coût dans le [catalogue de préparation](#autres-equipements).
 
 ### Faire évoluer son personnage {#progression}
 

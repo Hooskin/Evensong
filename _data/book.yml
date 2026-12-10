@@ -49,6 +49,12 @@
 - id: arsenal
   title: "Arsenal de départ"
   level: 3
+- id: autres-equipements
+  title: "Catalogue de préparation"
+  level: 3
+- id: catalogue-aptitudes
+  title: "Aptitudes"
+  level: 3
 - id: glossaire
   title: "Glossaire"
   level: 2
