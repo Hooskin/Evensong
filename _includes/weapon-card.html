@@ -8,5 +8,5 @@
     {% include slot-sequence.html states=slot_states label=slot_label %}
     <div class="ev-weapon-damage"><strong>{{ include.weapon.damage }}</strong> <span>dégâts max.</span></div>
   </div>
-  {% if include.weapon.reload %}<div class="ev-weapon-properties"><a href="#tir-rectiligne">Tir rectiligne</a><a href="#rechargement">Rechargement</a></div>{% endif %}
+  {% if include.weapon.reload %}<div class="ev-weapon-properties"><a href="#tir-rectiligne" data-glossary-term="tir">Tir rectiligne</a><a href="#rechargement" data-glossary-term="rechargement">Rechargement</a></div>{% endif %}
 </article>

@@ -16,7 +16,9 @@ permalink: /simulateur/
   <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/evensong-creation.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-glossary.css' | relative_url }}?v=1">
   <script defer src="{{ '/assets/js/evensong-creation.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/evensong-glossary.js' | relative_url }}?v=1"></script>
 </head>
 <body class="ev-book ev-astral ev-astral-standalone ev-creation">
   {% include astral-topbar.html %}
@@ -108,5 +110,6 @@ permalink: /simulateur/
     <p class="ev-creation-note">Les trois étiquettes et l'équipement de départ seront intégrés au simulateur complet lorsque le catalogue aura été défini.</p>
     <footer class="ev-book-footer"><a href="{{ '/' | relative_url }}#repartition-des-attributs">Retour au livre de règles</a> · <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a></footer>
   </main>
+  {% include glossary.html hidden=true %}
 </body>
 </html>

@@ -49,3 +49,6 @@
 - id: arsenal
   title: "Arsenal de départ"
   level: 3
+- id: glossaire
+  title: "Glossaire"
+  level: 2

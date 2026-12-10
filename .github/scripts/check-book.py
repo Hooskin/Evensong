@@ -81,3 +81,17 @@ for stat in ["force","vitalite","intelligence","perception","talent","vitesse"]:
     assert "#armes-"+stat in page.links
 assert page.ids["autres-equipements"] == 1
 print("Starting arsenal: 42 weapon cards, six categories and preparation link verified")
+
+# Central glossary, native rule links and definition data.
+assert page.ids["glossaire"] == 1 and "#glossaire" in page.links
+assert page.ids["ev-glossary-data"] == 1
+assert page.ids["ev-glossary-query"] == 1
+assert html.count('class="ev-glossary-entry"') == 71
+terms = json.loads(Path("_data/glossary.json").read_text(encoding="utf-8"))
+for term in terms:
+    assert page.ids["glossaire-"+term["id"]] == 1
+    assert page.ids[term["anchor"]] == 1, term
+assert calculator.ids["ev-glossary-data"] == 1
+assert (root / "assets/css/evensong-glossary.css").is_file()
+assert (root / "assets/js/evensong-glossary.js").is_file()
+print("Central glossary: definitions, rule anchors, simulator data and assets verified")

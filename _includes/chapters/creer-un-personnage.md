@@ -10,7 +10,7 @@ Vous n'avez pas besoin de rédiger une autobiographie de quarante pages. Un simp
 
 L'essentiel est que votre personnage trouve sa place dans l'univers que vous vous apprêtez à explorer.
 
-### Les étiquettes
+### Les étiquettes {#etiquettes}
 
 En l'absence de classes et de races prédéfinies, Evensong vous propose de définir les particularités de votre personnage à travers des étiquettes.
 
@@ -55,7 +55,7 @@ L'utilisation d'une aptitude ne nécessite pas de réserve de mana, de points de
 
 Il n'existe pas non plus de classe réservée à l'utilisation de la magie. Tout personnage peut y avoir accès, pourvu que cela soit cohérent avec son identité et l'univers dans lequel il évolue.
 
-### Les attributs
+### Les attributs {#attributs}
 
 Votre personnage possède sept attributs. Chacun représente, sous la forme d'un pourcentage, sa capacité à remplir un slot lorsqu'il entreprend une action sollicitant cet attribut.
 

@@ -1,4 +1,4 @@
-### Préparer son aventure
+### Préparer son aventure {#preparation}
 
 Il serait probablement judicieux de ne pas partir à l'aventure les mains vides.
 

@@ -49,3 +49,5 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 {% include chapters/destin-et-fin-de-destinee.md %}
 
 {% include chapters/arsenal.md %}
+
+{% include glossary.html %}
