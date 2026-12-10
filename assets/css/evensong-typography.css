@@ -21,7 +21,7 @@
 .ev-astral .ev-book-content h3 {font-size:var(--ev-type-section)!important;line-height:var(--ev-leading-heading)}
 .ev-astral .ev-book-content h4 {font-size:var(--ev-type-subsection)!important;line-height:var(--ev-leading-heading)}
 /* Match the ID-specific chapter selectors in book and astral CSS. */
-.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes){
+.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage){
   font-size:var(--ev-type-chapter)!important;line-height:var(--ev-leading-heading)
 }
 .ev-astral .ev-book-content h3:is(#attaques-et-defenses,#destin-et-fin-de-destinee,#conditions-et-elements){
@@ -99,7 +99,7 @@
 .ev-astral .ev-drawer-handle span {
   font-size:var(--ev-type-small);line-height:1.4
 }
-.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes)::before{
+.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage)::before{
   font-size:var(--ev-type-small);line-height:1.4
 }
 .ev-astral .ev-book-nav a,

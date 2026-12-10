@@ -1,4 +1,4 @@
-## Équipement et aptitudes {#equipement-et-aptitudes}
+## Équipement {#equipement-et-aptitudes}
 
 ### L'arsenal d'Evensong {#arsenal}
 
@@ -50,7 +50,3 @@ Après avoir choisi votre arme de départ, vous disposez de six Points de Prépa
 {% endfor %}
 </div>
 {% endfor %}
-
-### Aptitudes {#catalogue-aptitudes}
-
-<p class="ev-chapter-writing">En cours d'écriture...</p>

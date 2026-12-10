@@ -49,7 +49,9 @@ Ne pas publier de règles encore ouvertes pour combler un vide. Une section inac
 
 - Arsenal : 42 profils répartis entre Force, Vitalité, Intelligence, Perception, Talent et Vitesse. Gabarits approuvés (slots/dégâts maximums de base) : 2/6, 3/9, 4/12, 5/15 et armes à rechargement 2/12. Bonus de niveau appliqué selon le chapitre Combat. Ne pas rajouter de portée, de type de dégâts ou de propriétés mécaniques individuelles sans validation.
 - Catalogue de préparation : 15 références (7 protections, 2 bijoux, 3 consommables, 3 objets d'aventure), coûts de 1 ou 2 PP. Les effets et prix sont dans `_data/starting_equipment.json`. Les valeurs sont approuvées pour publication mais restent à éprouver en jeu.
-- Restent ouverts, entre autres : catalogue et modalités détaillées des aptitudes ; emploi des consommables en combat ; limites d'achat et de cumul d'équipement ; éventuelles règles détaillées d'emplacements et d'interactions arme/bouclier. Ne pas prendre les propositions non validées à ce sujet pour des règles établies.
+- Pas de catalogue d'aptitudes à produire : les joueurs les imaginent avec le MJ via les étiquettes. L'équipement peut également conférer des aptitudes.
+- Voyage : le franchissement des hexagones ne consomme aucun segment d'horloge. Lorsqu'une rencontre survient, le MJ détermine aléatoirement le moment de la journée. Le repos est décidé par le groupe, fait passer au jour suivant et renouvelle le jet de rencontre en voyage. Supprimer l'ancienne durée fixe de huit segments sans inventer de conversion temps/distance.
+- Restent ouverts : calcul des points de déplacement en voyage, coûts de terrain, déclenchement précis et probabilités de rencontre, emploi des consommables en combat, limites d'achat et de cumul d'équipement, emplacements et interactions arme/bouclier. Ne pas prendre les propositions non validées à ce sujet pour des règles établies.
 - Les mentions légales et le statut des droits du jeu nécessitent encore des décisions de l'auteur. Ne pas inventer d'identité, de coordonnées, de licence du jeu ou de statut juridique. La licence héritée du template ne constitue pas à elle seule une autorisation de réutiliser toutes les créations de l'auteur.
 
 Ce paragraphe d'état est un repère daté, pas un verrou : toute décision ultérieure explicitement validée prévaut. Mettre à jour ce repère quand une étape change substantiellement le projet, sans dupliquer l'intégralité du livre.
@@ -71,7 +73,8 @@ Le site utilise Jekyll, Just the Docs et GitHub Pages. Il s'agit d'un livre cont
 | `index.md` | Avant-propos et ordre des chapitres inclus |
 | `_includes/chapters/*.md` | Texte des règles publiées, selon les inclusions dans index.md |
 | `_includes/chapters/equipement-et-aptitudes.md` | Ancien brouillon non inclus ; ne pas le confondre avec le chapitre actif |
-| `_includes/chapters/arsenal.md` | Arsenal, catalogue de préparation et section Aptitudes |
+| `_includes/chapters/arsenal.md` | Arsenal et catalogue de préparation |
+| `_includes/chapters/voyage.md` | Voyage, rencontres et repos en voyage (principes validés) |
 | `_data/book.yml` | Sommaire partagé |
 | `_data/starting_arsenal.json` | Données des armes |
 | `_data/starting_equipment.json` | Données des objets de préparation |
@@ -114,7 +117,7 @@ node .github/scripts/check-creation.cjs
 ```
 
 - La CI exécute ces trois étapes. Le workflow Pages construit puis déploie le site. Contrôler les résultats des deux workflows pour le SHA effectivement publié, et non le dernier workflow d'un autre commit.
-- Adapter les tests aux modifications validées : ancres uniques, liens historiques, nombre de cartes/conditions/termes, portées de définition, nombre de sections encore en rédaction. Ne pas désactiver les assertions pour faire passer la CI. Au moment de la rédaction : 42 armes, 15 objets, 22 conditions, 71 entrées de glossaire et une section encore en rédaction.
+- Adapter les tests aux modifications validées : ancres uniques, liens historiques, nombre de cartes/conditions/termes, portées de définition, nombre de sections encore en rédaction. Ne pas désactiver les assertions pour faire passer la CI. Au moment de la rédaction : 42 armes, 15 objets, 22 conditions, 71 entrées de glossaire et aucun catalogue d'aptitudes vide. Le chapitre Voyage signale explicitement les modalités restant à préciser.
 - Si possible, tester visuellement dans un navigateur : ordinateur, mobile (notamment 320 px), zoom à 200 %, navigation clavier, textes longs, retour arrière, ancres, recherche et infobulles. Tester les onglets et le calculateur lorsqu'ils sont concernés. Les tests de structure et la syntaxe JS ne démontrent pas le bon rendu ni une conformité WCAG complète.
 - Vérifier les critères d'accessibilité pertinents et les contrastes ; ne pas annoncer une conformité globale sans audit. Ne jamais réduire la taille des textes uniquement pour masquer un problème de mise en page.
 - Distinguer clairement : commit créé, CI réussie, déploiement réussi, résultat constaté sur le site en production. En l'absence de navigateur ou de test effectif, l'indiquer. Si un workflow est encore en cours, ne pas annoncer qu'il est terminé.

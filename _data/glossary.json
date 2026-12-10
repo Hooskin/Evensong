@@ -674,7 +674,7 @@
     "name": "Points de déplacement",
     "glyph": "footprint",
     "anchor": "deplacement",
-    "definition": "Deux points garantis, plus trois slots de Vitesse ; un point garanti supplémentaire à partir de 50 % de Vitesse. Aucun PC pour ce jet.",
+    "definition": "En combat : deux points garantis, plus trois slots de Vitesse ; un point garanti supplémentaire à partir de 50 % de Vitesse. Aucun PC pour ce jet.",
     "aliases": [
       "Points de déplacement",
       "point de déplacement",
@@ -684,7 +684,8 @@
     ],
     "exact": false,
     "definitionScopes": [
-      "deplacement"
+      "deplacement",
+      "voyage"
     ]
   },
   {
@@ -816,14 +817,15 @@
     "name": "Repos prolongé",
     "glyph": "medical-pack",
     "anchor": "repos",
-    "definition": "Huit barres sur quatorze. Hors auberge, choisissez de récupérer tous vos PV ou tous vos PC.",
+    "definition": "Fait passer au jour suivant. En voyage, entraîne un nouveau jet de rencontre. Hors auberge, choisissez de récupérer tous vos PV ou tous vos PC.",
     "aliases": [
       "Repos prolongé",
       "repos prolongés"
     ],
     "exact": false,
     "definitionScopes": [
-      "repos"
+      "repos",
+      "repos-voyage"
     ]
   },
   {

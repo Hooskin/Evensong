@@ -30,7 +30,8 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 - [Créer un personnage](#creer-un-personnage) — attributs et création.
 - [Ressources et repos](#ressources-et-repos) — PV, PC et Destin.
 - [Combat](#combat) — initiative, déplacements, attaques et défenses.
-- [Équipement et aptitudes](#equipement-et-aptitudes) — arsenal de départ.
+- [Équipement](#equipement-et-aptitudes) — arsenal et catalogue de préparation.
+- [Voyager](#voyage) — exploration, rencontres et repos en voyage.
 
 {% include chapters/principes-du-jeu.md %}
 
@@ -49,5 +50,7 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 {% include chapters/destin-et-fin-de-destinee.md %}
 
 {% include chapters/arsenal.md %}
+
+{% include chapters/voyage.md %}
 
 {% include glossary.html %}

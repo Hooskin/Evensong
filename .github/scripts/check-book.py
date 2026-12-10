@@ -21,7 +21,7 @@ class Page(HTMLParser):
             self.refresh.append(attrs.get("content", ""))
 
 page = Page(root / "index.html")
-chapters = ["principes-du-jeu","creer-un-personnage","ressources-et-repos","combat","equipement-et-aptitudes"]
+chapters = ["principes-du-jeu","creer-un-personnage","ressources-et-repos","combat","equipement-et-aptitudes","voyage"]
 for anchor in ["accueil", *chapters]:
     assert page.ids[anchor] == 1, (anchor, page.ids[anchor])
     assert "#" + anchor in page.links, anchor
@@ -53,7 +53,7 @@ print("Astral layout assets and anchors verified")
 for anchor in ["attaques-et-defenses", "destin-et-fin-de-destinee", "conditions-et-elements"]:
     assert page.ids[anchor] == 1, anchor
 html = (root / "index.html").read_text(encoding="utf-8")
-assert html.count('class="ev-chapter-writing"') == 1
+assert html.count('class="ev-chapter-writing"') == 0
 assert 'class="ev-complexity-illustration"' in html
 assert html.count('class="ev-result-figure"') == 3
 assert 'Les résultats intermédiaires sont illustratifs' not in html
@@ -108,8 +108,8 @@ print("Glossary definition scopes verified")
 assert (root / "assets/css/evensong-typography.css").is_file()
 for public_page in ["index.html","simulateur/index.html","de-monde-en-monde/index.html","mentions-legales/index.html"]:
     source=(root / public_page).read_text(encoding="utf-8")
-    assert "evensong-typography.css?v=1" in source, public_page
-    assert source.index("evensong-typography.css?v=1") > source.index("evensong-astral.css"), public_page
+    assert "evensong-typography.css?v=voyage-1" in source, public_page
+    assert source.index("evensong-typography.css?v=voyage-1") > source.index("evensong-astral.css"), public_page
 print("Shared typography scale loaded on book, simulator and standalone pages")
 
 # Arsenal tabs: keep all cards and original category anchors available without JS.
@@ -142,3 +142,12 @@ print("Preparation catalogue: 15 items, four categories, original anchor and cos
 assert not (root / "AGENTS.md").exists()
 assert not (root / "AGENTS.html").exists()
 print("Contributor instructions excluded from the generated site")
+
+# Travel and rest: no fixed segment duration and no empty aptitude catalogue.
+for anchor in ["voyage","exploration-voyage","rencontres-voyage","repos-voyage"]:
+    assert page.ids[anchor] == 1 and "#"+anchor in page.links, anchor
+assert "huit barres sur les quatorze" not in html
+assert "Huit barres sur quatorze" not in html
+assert "nouveau jet de rencontre" in html
+assert "catalogue prédéfini" in html
+print("Travel chapter, revised rest, aptitude creation and glossary verified")

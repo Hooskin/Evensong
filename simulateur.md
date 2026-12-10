@@ -13,13 +13,13 @@ permalink: /simulateur/
   {% seo %}
   <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/rpg-awesome/css/rpg-awesome.min.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}?v=voyage-1">
   <link rel="stylesheet" href="{{ '/assets/css/evensong-creation.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}?v=voyage-1">
   <link rel="stylesheet" href="{{ '/assets/css/evensong-glossary.css' | relative_url }}?v=2">
   <script defer src="{{ '/assets/js/evensong-creation.js' | relative_url }}"></script>
   <script defer src="{{ '/assets/js/evensong-glossary.js' | relative_url }}?v=3"></script>
-  <link rel="stylesheet" href="{{ '/assets/css/evensong-typography.css' | relative_url }}?v=1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-typography.css' | relative_url }}?v=voyage-1">
 </head>
 <body class="ev-book ev-astral ev-astral-standalone ev-creation">
   {% include astral-topbar.html %}

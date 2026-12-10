@@ -70,7 +70,7 @@
 .ev-astral .ev-book-content .ev-astral-intro-label{color:var(--ev-text-secondary);margin:0 0 .6rem}
 .ev-astral .ev-book-content #bienvenue{margin-top:0;padding:0;border:0}
 .ev-astral #bienvenue+p::first-letter{font:600 3.5rem/.85 var(--ev-font-heading);float:left;margin:.2rem .55rem 0 0;color:var(--ev-astral-gold-ink)}
-.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes){
+.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage){
   position:relative;isolation:isolate;overflow:hidden;display:block;background:linear-gradient(100deg,#20394c,#315b72);
   color:#f3f5f1;border:1px solid #648598;padding:1.05rem 1.2rem 1.1rem 4.65rem;margin:2.6rem 0 1.55rem;font-size:clamp(1.65rem,3vw,2rem)!important;
   --chapter-label:"";--chapter-symbol:"◇";
@@ -80,8 +80,9 @@
 .ev-astral .ev-book-content #ressources-et-repos{--chapter-label:"Chapitre III";--chapter-symbol:"☽"}
 .ev-astral .ev-book-content #combat{--chapter-label:"Chapitre IV";--chapter-symbol:"⚔"}
 .ev-astral .ev-book-content #equipement-et-aptitudes{--chapter-label:"Chapitre V";--chapter-symbol:"❖"}
-.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes)::before{content:var(--chapter-label);display:block;font:700 .69rem/1.3 var(--ev-font-body);letter-spacing:.15em;text-transform:uppercase;color:#d9c18c;margin-bottom:.3rem}
-.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes)::after{content:var(--chapter-symbol);position:absolute;left:1.05rem;top:50%;transform:translateY(-50%);width:2.75rem;height:2.75rem;display:grid;place-items:center;font:1.7rem Georgia,serif;color:#d9c18c;border:1px solid #d9c18c;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.ev-astral .ev-book-content #voyage{--chapter-label:"Chapitre VI";--chapter-symbol:"✦"}
+.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage)::before{content:var(--chapter-label);display:block;font:700 .69rem/1.3 var(--ev-font-body);letter-spacing:.15em;text-transform:uppercase;color:#d9c18c;margin-bottom:.3rem}
+.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage)::after{content:var(--chapter-symbol);position:absolute;left:1.05rem;top:50%;transform:translateY(-50%);width:2.75rem;height:2.75rem;display:grid;place-items:center;font:1.7rem Georgia,serif;color:#d9c18c;border:1px solid #d9c18c;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
 .ev-astral .ev-book-content :is(h3,h4):not(#ressources-et-repos){padding-bottom:.35rem;border-bottom:1px solid var(--ev-border)}
 .ev-astral .ev-book-content blockquote,.ev-astral .ev-slot-legend,.ev-astral .ev-resolution-scale{background:var(--ev-surface);border:1px solid var(--ev-border);border-left:3px solid var(--ev-astral-metal);border-radius:0;box-shadow:none}
 .ev-astral .ev-book-content .ev-creation-warning{background:var(--ev-surface);border-left:3px solid #a32132;padding:.65rem .9rem;margin:1.1rem 0;color:#a32132}
@@ -121,17 +122,17 @@
   .ev-astral-quicknav small{font-size:.59rem}
   .ev-astral-symbol{width:20px}
   .ev-astral .ev-book-content{padding:16px}
-  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes){padding-left:3rem}
-  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes)::after{left:.45rem;width:2rem;height:2rem;font-size:1.25rem}
+  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage){padding-left:3rem}
+  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage)::after{left:.45rem;width:2rem;height:2rem;font-size:1.25rem}
 }
 @media print{
   .ev-astral-topbar,.ev-astral-quicknav,.ev-astral-sidebar,.ev-astral-orbit{display:none!important}
   .ev-astral,.ev-astral .ev-astral-hero,.ev-astral .ev-book-content{background:#fff!important;color:#000!important;box-shadow:none;border:0}
   .ev-astral .ev-astral-layout,.ev-astral-rulebook.ev-drawer-ready .ev-astral-layout{display:block;width:100%;margin:0}
   .ev-astral .ev-book-content{width:100%;max-width:none;padding:0;margin:0}
-  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes){background:none;color:#000;border:0;padding-left:0}
-  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes)::before{color:#333}
-  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes)::after{display:none}
+  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage){background:none;color:#000;border:0;padding-left:0}
+  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage)::before{color:#333}
+  .ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage)::after{display:none}
 }
 
 /* Illustrations éditoriales : les losanges reprennent les états du VTT. */

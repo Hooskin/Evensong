@@ -5,7 +5,7 @@
 .ev-book-content { max-width: 72ch; margin: 0 auto; min-width: 0; }
 .ev-book-content h2, .ev-book-content h3, .ev-book-content h4, .ev-book-content [id] { scroll-margin-top: 2rem; }
 .ev-book-content h2[id]:not(#commencer-à-jouer) { margin-top: 3.5rem; }
-.ev-book-content h2:is(#principes-du-jeu,#creer-un-personnage,#combat,#equipement-et-aptitudes) {
+.ev-book-content h2:is(#principes-du-jeu,#creer-un-personnage,#combat,#equipement-et-aptitudes,#voyage) {
   font-size: 2.5rem !important; padding-top: 1.5rem; border-top: 1px solid var(--ev-border);
 }
 .ev-book-content h3:is(#ressources-et-repos,#attaques-et-defenses,#destin-et-fin-de-destinee,#conditions-et-elements) {
@@ -47,7 +47,7 @@
 @media (max-width: 40rem) {
   .ev-book { --handle-width: 2.75rem; }
   .ev-book.ev-drawer-ready .ev-book-page { padding: 1.5rem 1rem 3rem 3.25rem; }
-  .ev-book-content h2:is(#principes-du-jeu,#creer-un-personnage,#combat,#equipement-et-aptitudes) { font-size: 2rem !important; }
+  .ev-book-content h2:is(#principes-du-jeu,#creer-un-personnage,#combat,#equipement-et-aptitudes,#voyage) { font-size: 2rem !important; }
   .ev-book-content h3:is(#ressources-et-repos,#attaques-et-defenses,#destin-et-fin-de-destinee,#conditions-et-elements) { font-size: 1.75rem !important; }
 }
 @media (prefers-reduced-motion: reduce) {

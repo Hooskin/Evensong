@@ -42,7 +42,9 @@ Contrairement aux autres ressources, ils ne se récupèrent pas en prenant du re
 
 #### Se reposer {#repos}
 
-Un repos prolongé dure huit barres sur les quatorze que compte l'horloge d'Evensong. Lorsque vous prenez ce repos en dehors d'une auberge, vous devez choisir entre panser vos blessures et méditer. Vous ne pouvez pas bénéficier des deux effets au cours d'un même repos.
+Le groupe décide du moment où il prend un repos prolongé. Ce repos marque le passage au jour suivant, sans durée fixe exprimée en segments d'horloge. En voyage, il entraîne un nouveau jet de rencontre (voir [Voyager](#voyage)).
+
+Lorsque vous prenez ce repos en dehors d'une auberge, vous devez choisir entre panser vos blessures et méditer. Vous ne pouvez pas bénéficier des deux effets au cours d'un même repos.
 
 **{% include rule-icon.html glyph="medical-pack" %} Panser ses blessures**
 

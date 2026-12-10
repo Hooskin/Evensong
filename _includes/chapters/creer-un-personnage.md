@@ -43,11 +43,13 @@ Vous pourrez acquérir de nouvelles étiquettes au cours de vos aventures, notam
 
 Vos trois étiquettes initiales représentent ce qui a forgé votre personnage. Elles n'ont généralement pas vocation à changer, à moins que son évolution au sein de la fiction ne le justifie.
 
+<span id="catalogue-aptitudes" aria-hidden="true"></span>
+
 ### Les aptitudes {#aptitudes-du-personnage}
 
 Une étiquette représente ce qui vous caractérise, tandis qu'une aptitude représente une faculté particulière dont vous disposez.
 
-Il peut s'agir d'un sort, d'une technique de combat ou d'une autre capacité.
+Il peut s'agir d'un sort, d'une technique de combat ou d'une autre capacité. À la création, vous imaginez avec votre MJ les aptitudes que vos étiquettes peuvent vous conférer. Vous n'avez pas à les choisir dans un catalogue prédéfini.
 
 Votre personnage ne possède pas d'aptitudes supplémentaires à sa création, en dehors de celles que pourraient lui conférer ses étiquettes et son équipement.
 
