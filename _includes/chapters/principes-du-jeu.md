@@ -59,32 +59,32 @@ Avant de vous engager dans une épreuve, le MJ vous communiquera l'attribut soll
 
 Le nombre de slots représente la complexité de l'action entreprise. Plus une action est complexe, plus il devient difficile de l'accomplir parfaitement, même si les chances de remplir au moins un slot augmentent.
 
-<div class="ev-complexity-illustration" aria-label="Échelle de complexité">
-  <figure class="ev-complexity-step">
-    <figcaption>Élémentaire</figcaption>
+<ul class="ev-complexity-illustration" aria-label="Échelle de complexité">
+  <li class="ev-complexity-step">
+    <span class="ev-complexity-label">Élémentaire</span>
     {% include slot-sequence.html states="idle" glyph="eyeball" label="1 slot libre" %}
-  </figure>
-  <figure class="ev-complexity-step">
-    <figcaption>Simple</figcaption>
+  </li>
+  <li class="ev-complexity-step">
+    <span class="ev-complexity-label">Simple</span>
     {% include slot-sequence.html states="idle,idle" glyph="eyeball" label="2 slots libres" %}
-  </figure>
-  <figure class="ev-complexity-step">
-    <figcaption>Standard</figcaption>
+  </li>
+  <li class="ev-complexity-step">
+    <span class="ev-complexity-label">Standard</span>
     {% include slot-sequence.html states="idle,idle,idle" glyph="eyeball" label="3 slots libres" %}
-  </figure>
-  <figure class="ev-complexity-step">
-    <figcaption>Complexe</figcaption>
+  </li>
+  <li class="ev-complexity-step">
+    <span class="ev-complexity-label">Complexe</span>
     {% include slot-sequence.html states="idle,idle,idle,idle" glyph="eyeball" label="4 slots libres" %}
-  </figure>
-  <figure class="ev-complexity-step">
-    <figcaption>Très complexe</figcaption>
+  </li>
+  <li class="ev-complexity-step">
+    <span class="ev-complexity-label">Très complexe</span>
     {% include slot-sequence.html states="idle,idle,idle,idle,idle" glyph="eyeball" label="5 slots libres" %}
-  </figure>
-  <figure class="ev-complexity-step">
-    <figcaption>Exceptionnelle</figcaption>
+  </li>
+  <li class="ev-complexity-step">
+    <span class="ev-complexity-label">Exceptionnelle</span>
     {% include slot-sequence.html states="idle,idle,idle,idle,idle,idle" glyph="eyeball" label="6 slots libres" %}
-  </figure>
-</div>
+  </li>
+</ul>
 
 Trois slots constituent la référence provisoire d'une épreuve ordinaire.
 

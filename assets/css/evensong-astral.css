@@ -138,11 +138,13 @@
 .ev-astral .ev-slot-sequence .ev-rule-slot{width:3.1rem;height:3.1rem}
 .ev-astral .ev-slot-figure{margin:1.55rem auto 1.8rem;text-align:center;break-inside:avoid}
 .ev-astral .ev-slot-figure figcaption{margin-top:.65rem;color:var(--ev-text-secondary);font-size:.875rem}
-.ev-astral .ev-complexity-illustration{margin:2rem auto;display:flex;flex-direction:column;align-items:center;gap:1.1rem}
-.ev-astral .ev-complexity-step{margin:0;text-align:center;max-width:100%;break-inside:avoid}
-.ev-astral .ev-complexity-step figcaption{font:600 1.18rem/1.3 var(--ev-font-heading);color:var(--ev-astral-heading);margin-bottom:.35rem}
-.ev-astral .ev-complexity-step .ev-rule-slot{width:2.5rem;height:2.5rem}
-.ev-astral .ev-complexity-step .ev-rule-slot .ra{font-size:1.15rem}
+.ev-astral .ev-book-content .ev-complexity-illustration{list-style:none;padding:0;margin:1.55rem 0 1.8rem;display:grid;gap:.45rem;max-width:100%}
+.ev-astral .ev-complexity-step{display:grid;grid-template-columns:minmax(8.5rem,10rem) minmax(0,1fr);align-items:center;column-gap:1rem;margin:0;padding:0;break-inside:avoid}
+.ev-astral .ev-complexity-label{font:600 1.18rem/1.3 var(--ev-font-heading);color:var(--ev-astral-heading)}
+.ev-astral .ev-complexity-step .ev-slot-sequence{justify-content:flex-start;flex-wrap:nowrap;gap:.3rem}
+.ev-astral .ev-complexity-step .ev-rule-slot{width:2.25rem;height:2.25rem}
+.ev-astral .ev-complexity-step .ev-rule-slot .ra{font-size:1.05rem}
+@media(max-width:600px){.ev-astral .ev-complexity-step{grid-template-columns:minmax(0,1fr);row-gap:.3rem}.ev-astral .ev-book-content .ev-complexity-illustration{gap:.7rem}}
 .ev-astral .ev-result-illustrations{margin:1.8rem auto 2rem;text-align:center}
 .ev-astral .ev-result-figure{position:relative;margin:0;padding:1.25rem 0 1.6rem;break-inside:avoid}
 .ev-astral .ev-result-figure + .ev-result-figure{padding-top:2rem}
