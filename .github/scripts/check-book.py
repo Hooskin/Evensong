@@ -137,3 +137,8 @@ equipment = json.loads(Path("_data/starting_equipment.json").read_text(encoding=
 assert sum(len(group["items"]) for group in equipment) == 15
 assert all(item["cost"] in [1,2] for group in equipment for item in group["items"])
 print("Preparation catalogue: 15 items, four categories, original anchor and cost data verified")
+
+# Contributor instructions must not be published as part of the rulebook.
+assert not (root / "AGENTS.md").exists()
+assert not (root / "AGENTS.html").exists()
+print("Contributor instructions excluded from the generated site")
