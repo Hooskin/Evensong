@@ -151,3 +151,9 @@ assert "Huit barres sur quatorze" not in html
 assert "nouveau jet de rencontre" in html
 assert "catalogue prédéfini" in html
 print("Travel chapter, revised rest, aptitude creation and glossary verified")
+
+# Encounter risk is based on the zone danger dice, including rest.
+assert "points de danger" in html
+assert "au moins un dé donne un 1" in html
+assert "2D6" in html
+print("Zone-based encounter dice and rest risk verified")

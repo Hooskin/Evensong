@@ -42,7 +42,7 @@ Contrairement aux autres ressources, ils ne se récupèrent pas en prenant du re
 
 #### Se reposer {#repos}
 
-Le groupe décide du moment où il prend un repos prolongé. Ce repos marque le passage au jour suivant, sans durée fixe exprimée en segments d'horloge. En voyage, il entraîne un nouveau jet de rencontre (voir [Voyager](#voyage)).
+Le groupe décide du moment où il prend un repos prolongé. Ce repos marque le passage au jour suivant, sans durée fixe exprimée en segments d'horloge. En voyage, panser vos blessures ou méditer entraîne un nouveau jet de rencontre, selon les points de danger de la zone où vous vous trouvez (voir [Les rencontres](#rencontres-voyage)).
 
 Lorsque vous prenez ce repos en dehors d'une auberge, vous devez choisir entre panser vos blessures et méditer. Vous ne pouvez pas bénéficier des deux effets au cours d'un même repos.
 
