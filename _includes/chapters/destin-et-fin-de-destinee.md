@@ -20,7 +20,12 @@ Lorsque vos Points de Vie atteignent zéro, votre personnage est hors combat.
 
 Tant qu'il vous reste au moins un Point de Destin, vos compagnons peuvent vous venir en aide. Vous n'avez pas à effectuer de jet de sauvegarde contre la mort.
 
-Un compagnon doit consacrer son action à vous relever. Cette intervention consomme l'un de vos Points de Destin et vous permet de récupérer la moitié de vos Points de Vie maximums, arrondie à l'entier supérieur.
+Un compagnon doit consacrer son action à vous relever.
+
+<div class="ev-editorial-grid ">
+<div class="ev-editorial-card"><div class="ev-editorial-card-title">{% include rule-icon.html glyph="crystals" %}<strong>1 PD</strong></div><p>Prélevé sur votre réserve de Destin.</p></div>
+<div class="ev-editorial-card"><div class="ev-editorial-card-title">{% include rule-icon.html glyph="hearts" %}<strong>½ PV max</strong></div><p>Points de Vie récupérés, arrondis à l'entier supérieur.</p></div>
+</div>
 
 Même lorsque le combat est terminé, vous devrez dépenser un Point de Destin pour être relevé.
 

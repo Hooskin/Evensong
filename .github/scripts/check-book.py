@@ -64,3 +64,11 @@ for anchor in ["deroulement-combat","deplacement","attaques-et-defenses","se-def
     assert page.ids[anchor] == 1, anchor
     assert "#" + anchor in page.links, anchor
 print("Combat chapter, condition icons, slot illustrations and navigation verified")
+
+# Combat editorial components and progressive enhancement assets.
+assert html.count('class="ev-condition-card"') == 22
+for anchor in ["ev-condition-filter","ev-condition-count","ev-combat-calculator","ev-max-damage","ev-number-slots","ev-success-slots","ev-damage-result","ev-shot-diagram","ev-shot-title","ev-shot-line","ev-shot-ally","ev-shot-target","ev-shot-caption"]:
+    assert page.ids[anchor] == 1, (anchor,page.ids[anchor])
+for asset in ["assets/css/evensong-editorial.css","assets/js/evensong-combat-guide.js"]:
+    assert (root / asset).is_file(), asset
+print("Combat editorial components, 22 condition cards and interactive anchors verified")

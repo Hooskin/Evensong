@@ -12,7 +12,7 @@ Un personnage peut naturellement disposer de plusieurs manières d'utiliser une 
 
 Les dégâts d'une attaque sont répartis proportionnellement entre ses slots, puis arrondis à l'entier le plus proche.
 
-**Dégâts bruts = Dégâts maximums × Slots remplis ÷ Nombre de slots**
+<div class="ev-editorial-formula">Dégâts bruts = Dégâts maximums × Slots remplis ÷ Nombre de slots</div>
 
 Une attaque infligeant un maximum de dix dégâts et comportant trois slots :
 
@@ -24,6 +24,8 @@ Une attaque infligeant un maximum de dix dégâts et comportant trois slots :
 </div>
 
 Chaque niveau acquis par votre personnage augmente d'un point les dégâts maximums de ses attaques physiques comme magiques, avant leur répartition entre les slots.
+
+{% include combat-calculator.html %}
 
 #### {% include rule-icon.html glyph="hand" %} Les attaques à mains nues {#mains-nues}
 
@@ -39,17 +41,11 @@ Une attaque à mains nues sollicite votre Force et comporte deux slots. Ses dég
 
 Votre personnage dispose de trois caractéristiques défensives.
 
-**{% include rule-icon.html glyph="shield" %} Les Points d'Armure (PA)**
-
-Ils réduisent les dégâts physiques que vous subissez.
-
-**{% include rule-icon.html glyph="fire-shield" %} Les Points de Résistance (PR)**
-
-Ils réduisent les dégâts magiques que vous subissez.
-
-**{% include rule-icon.html glyph="feather-wing" %} L'Esquive**
-
-Elle représente votre capacité à éviter entièrement une attaque.
+<div class="ev-editorial-grid ev-editorial-grid-three">
+<div class="ev-editorial-card"><div class="ev-editorial-card-title">{% include rule-icon.html glyph="shield" %}<strong>Armure (PA)</strong></div><p>Réduit les dégâts physiques.</p></div>
+<div class="ev-editorial-card"><div class="ev-editorial-card-title">{% include rule-icon.html glyph="fire-shield" %}<strong>Résistance (PR)</strong></div><p>Réduit les dégâts magiques.</p></div>
+<div class="ev-editorial-card"><div class="ev-editorial-card-title">{% include rule-icon.html glyph="feather-wing" %}<strong>Esquive</strong></div><p>Permet d’éviter entièrement une attaque.</p></div>
+</div>
 
 Contrairement à l'Esquive, vos Points d'Armure et de Résistance naturels sont nuls. Il vous faudra compter sur votre équipement, vos aptitudes et les différents effets dont vous pourrez bénéficier pour les augmenter.
 
@@ -57,7 +53,7 @@ Contrairement à l'Esquive, vos Points d'Armure et de Résistance naturels sont 
 
 Votre chance naturelle d'esquiver une attaque dépend de votre Vitesse.
 
-**Esquive naturelle = (Vitesse² − 1 000) ÷ 300**
+<div class="ev-editorial-formula">Esquive naturelle = (Vitesse² − 1 000) ÷ 300</div>
 
 Le résultat est arrondi à l'entier le plus proche, pour un minimum de 0 %.
 
@@ -81,10 +77,13 @@ Lorsqu'une attaque est parfaite, elle peut également devenir critique.
 
 Votre chance de critique est naturellement de 5 %. Chaque Point de Concentration dépensé lors de cette attaque augmente cette chance de cinq points de pourcentage, jusqu'à un maximum de 100 %.
 
-<figure class="ev-slot-figure">
-  {% include slot-sequence.html states="guaranteed,guaranteed,passed" label="Deux slots garantis et un slot réussi" %}
-  <figcaption>15 % de chances de critique avec deux PC dépensés.</figcaption>
-</figure>
+<div class="ev-editorial-grid ev-editorial-grid-three">
+<div class="ev-editorial-card"><div class="ev-editorial-card-title">{% include rule-icon.html glyph="on-target" %}<strong>5 %</strong></div><p>Chance de critique de base.</p></div>
+<div class="ev-editorial-card"><div class="ev-editorial-card-title">{% include rule-icon.html glyph="diamonds" %}<strong>+5 points</strong></div><p>Par PC dépensé sur l’attaque.</p></div>
+<div class="ev-editorial-card"><div class="ev-editorial-card-title">{% include rule-icon.html glyph="sword" %}<strong>×1,25</strong></div><p>Multiplicateur des dégâts bruts.</p></div>
+</div>
+
+<div class="ev-editorial-example"><span class="ev-editorial-kicker">Exemple · Attaque parfaite</span><div class="ev-mechanical-row"><strong>15 % de chances de critique avec deux PC dépensés.</strong>{% include slot-sequence.html states="guaranteed,guaranteed,passed" label="Deux slots garantis et un slot réussi" %}</div></div>
 
 Un seul D100 détermine si l'attaque parfaite devient critique. Un coup critique augmente les dégâts bruts de votre attaque de 25 %, arrondis à l'entier le plus proche.
 
@@ -119,6 +118,8 @@ Le projectile rencontre les combattants situés sur sa trajectoire, qu'il s'agis
 Lorsqu'un combattant esquive le projectile, celui-ci poursuit sa course jusqu'au prochain combattant situé sur sa trajectoire.
 
 Le projectile s'arrête dès qu'il touche un combattant, même si les dégâts sont intégralement absorbés par ses protections. Les adversaires ne peuvent pas esquiver un tir parfait.
+
+{% include combat-shot.html %}
 
 Il serait donc probablement judicieux de prévenir votre compagnon avant de lui tirer dans le dos.
 
