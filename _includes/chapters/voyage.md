@@ -2,7 +2,15 @@
 
 ### Explorer le monde {#exploration-voyage}
 
-Vous choisissez ensemble votre itinéraire sur la carte hexagonale et vous déplacez d'un hexagone à la fois. À chaque hexagone traversé, le MJ effectue un jet de rencontre en utilisant les points de danger de la zone correspondante. Le temps passé à parcourir les hexagones n'est pas comptabilisé sur l'horloge d'Evensong. Vos déplacements ne consomment donc aucun segment d'horloge.
+Vous choisissez ensemble votre itinéraire sur la carte hexagonale. Les personnages dirigent à tour de rôle le déplacement de l'ensemble du groupe.
+
+À votre tour, effectuez une épreuve de Vitesse si le groupe se déplace à pied, ou de Talent s'il utilise un véhicule. Chaque slot rempli vous accorde un point de déplacement. Le coût de chaque hexagone dépend de son terrain et est déduit de votre réserve de points de déplacement pour ce tour.
+
+À la fin de votre déplacement, le MJ effectue un seul jet de rencontre, selon les points de danger de la zone dans laquelle se trouve votre hexagone d'arrivée. Puis le personnage suivant prend le relais.
+
+Le temps passé à parcourir les hexagones n'est pas comptabilisé sur l'horloge d'Evensong. Vos déplacements ne consomment donc aucun segment d'horloge.
+
+Le nombre de slots de l'épreuve de déplacement et le coût des différents terrains restent à préciser.
 
 Vous pouvez voyager de jour comme de nuit, et décider ensemble du moment où vous souhaitez vous arrêter.
 
