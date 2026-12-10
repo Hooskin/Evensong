@@ -111,3 +111,14 @@ for public_page in ["index.html","simulateur/index.html","de-monde-en-monde/inde
     assert "evensong-typography.css?v=1" in source, public_page
     assert source.index("evensong-typography.css?v=1") > source.index("evensong-astral.css"), public_page
 print("Shared typography scale loaded on book, simulator and standalone pages")
+
+# Arsenal tabs: keep all cards and original category anchors available without JS.
+assert page.ids["ev-arsenal-tabs"] == 1
+for stat in ["force","vitalite","intelligence","perception","talent","vitesse"]:
+    assert page.ids["ev-arsenal-tab-"+stat] == 1
+    assert page.ids["ev-arsenal-panel-"+stat] == 1
+    assert 'data-arsenal-tab="'+stat+'"' in html
+    assert 'data-arsenal-panel="'+stat+'"' in html
+for asset in ["assets/css/evensong-arsenal.css","assets/js/evensong-arsenal.js"]:
+    assert (root / asset).is_file(), asset
+print("Arsenal tabs: six categories, panels and progressive enhancement assets verified")

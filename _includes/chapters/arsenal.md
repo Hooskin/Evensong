@@ -14,15 +14,15 @@ Une même famille d'armes peut apparaître dans plusieurs catégories. Ces varia
 
 Les dégâts indiqués correspondent aux dégâts maximums de base, avant le bonus de niveau décrit dans [le chapitre Combat](#degats). Les armes de départ pourront être remplacées au cours de vos aventures par des armes plus puissantes.
 
-<nav class="ev-chapter-index" aria-label="Catégories de l'arsenal">
+<nav class="ev-chapter-index ev-arsenal-tabs" id="ev-arsenal-tabs" aria-label="Catégories de l'arsenal">
 {% for group in site.data.starting_arsenal %}
-<a href="#armes-{{ group.id }}">{% include rule-icon.html glyph=group.glyph %} {{ group.name }}</a>
+<a id="ev-arsenal-tab-{{ group.id }}" href="#armes-{{ group.id }}" data-arsenal-tab="{{ group.id }}">{% include rule-icon.html glyph=group.glyph %}<span>{{ group.name }}</span><small>{{ group.weapons.size }}</small></a>
 {% endfor %}
 </nav>
 
 {% for group in site.data.starting_arsenal %}
-<h4 id="armes-{{ group.id }}">{% include rule-icon.html glyph=group.glyph %} Armes de {{ group.name }}</h4>
-<div class="ev-weapon-grid">
+<h4 id="armes-{{ group.id }}" data-arsenal-heading="{{ group.id }}">{% include rule-icon.html glyph=group.glyph %} Armes de {{ group.name }}</h4>
+<div class="ev-weapon-grid" id="ev-arsenal-panel-{{ group.id }}" data-arsenal-panel="{{ group.id }}">
 {% for weapon in group.weapons %}
 {% include weapon-card.html weapon=weapon group=group %}
 {% endfor %}
