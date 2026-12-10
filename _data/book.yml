@@ -13,6 +13,36 @@
 - id: combat
   title: "Combat"
   level: 2
+- id: deroulement-combat
+  title: "Déroulement du combat"
+  level: 3
+- id: deplacement
+  title: "Déplacement"
+  level: 3
+- id: attaques-et-defenses
+  title: "Attaques et défenses"
+  level: 3
+- id: se-defendre
+  title: "Se défendre"
+  level: 3
+- id: coups-critiques
+  title: "Coups critiques"
+  level: 3
+- id: attaques-multicibles
+  title: "Attaques multicibles"
+  level: 3
+- id: portee-attaques
+  title: "Portée des attaques"
+  level: 3
+- id: conditions-et-elements
+  title: "Conditions et éléments"
+  level: 3
+- id: fuite
+  title: "Prendre la fuite"
+  level: 3
+- id: destin-et-fin-de-destinee
+  title: "Destin et fin de destinée"
+  level: 3
 - id: equipement-et-aptitudes
   title: "Équipement et aptitudes"
   level: 2

@@ -1,25 +1,61 @@
 ## Combat {#combat}
 
-### Initiative
+### Le déroulement d'un combat {#deroulement-combat}
 
-Au début du combat, chaque combattant lance six slots de Vitesse sans Concentration. L'ordre est décroissant selon le nombre de réussites.
+#### {% include rule-icon.html glyph="boot-stomp" %} L'initiative {#initiative}
 
-En cas d'égalité, les héros sont prioritaires sur les adversaires. Au sein d'un même camp, le départage est aléatoire, déterminé une seule fois et conservé pendant le combat. Chaque combattant dispose d'un tour par round.
+Lorsque débute un combat, chaque combattant effectue une épreuve de Vitesse comportant six slots. Aucun Point de Concentration ne peut être utilisé lors de cette épreuve.
 
-### Le tour
+<figure class="ev-slot-figure">
+  {% include slot-sequence.html states="idle,idle,idle,idle,idle,idle" label="Six slots de Vitesse" %}
+</figure>
 
-Le principe d'une action principale décrite librement est une piste de conception : plusieurs gestes cohérents peuvent servir un même objectif, mais plusieurs objectifs indépendants ne deviennent pas gratuits.
+Les combattants agissent dans l'ordre décroissant du nombre de slots remplis.
 
-### Déplacement
+En cas d'égalité entre un personnage joueur et un adversaire, le personnage joueur est prioritaire. Les égalités au sein d'un même camp sont départagées aléatoirement.
 
-Au début du tour, le budget de déplacement est déterminé :
+Cet ordre est conservé tout au long du combat. Lorsque chaque combattant a joué son tour, un nouveau round commence.
 
-**2 + modificateur de déplacement + bonus de Vitesse + réussites sur 3 slots de Vitesse.**
+#### Agir durant son tour {#agir-durant-son-tour}
 
-Le bonus vaut 1 si la Vitesse est au moins égale à 50, sinon 0. Aucun PC ne peut être utilisé pour ces trois slots. Le déplacement ne consomme pas l'action principale.
+Durant son tour, votre personnage dispose d'un déplacement et d'une action.
 
-Sans modificateur, le budget est de 2 à 5 cases sous 50 de Vitesse, ou 3 à 6 cases à partir de 50. Le plancher de zéro est une convention du prototype. Les distances, diagonales et obstacles restent à préciser.
+Plutôt que de simplement annoncer « Je vais taper », décrivez ce que votre personnage entreprend. Vous pourriez chercher à désarmer votre adversaire, à le renverser ou encore à profiter du mobilier environnant pour prendre l'avantage.
 
-### Fuite
+Tout comme en dehors des combats, votre approche déterminera la manière dont le MJ résoudra votre action. Gardez à l'esprit que plus votre action est compliquée, plus les slots demandés seront nombreux !
 
-La fuite nécessite deux réussites sur deux slots de Vitesse. La Concentration est autorisée et la fuite consomme l'action.
+Une action peut être composée de plusieurs gestes, tant que ceux-ci servent une même intention. Attraper votre adversaire pour lui faire un German Suplex constitue une action. L'attraper, lui faire un German Suplex et lui demander de remplir votre déclaration d'impôts commence à faire beaucoup.
+
+Je vous invite donc à faire preuve d'imagination, mais également d'un peu de bon sens.
+
+### {% include rule-icon.html glyph="footprint" %} Se déplacer {#deplacement}
+
+Au début de votre tour, vous disposez de deux points de déplacement garantis, auxquels s'ajoutent trois slots de Vitesse. Chaque slot rempli vous rapporte un point de déplacement supplémentaire. Aucun Point de Concentration ne peut être utilisé lors de ce jet.
+
+<figure class="ev-slot-figure">
+  {% include slot-sequence.html states="guaranteed,guaranteed,idle,idle,idle" label="Deux points garantis et trois slots de Vitesse" %}
+  <figcaption>2 à 5 points de déplacement.</figcaption>
+</figure>
+
+Si votre Vitesse est supérieure ou égale à 50 %, vous bénéficiez d'un point de déplacement garanti supplémentaire.
+
+<figure class="ev-slot-figure">
+  {% include slot-sequence.html states="guaranteed,guaranteed,guaranteed,idle,idle,idle" label="Trois points garantis et trois slots de Vitesse" %}
+  <figcaption>3 à 6 points de déplacement.</figcaption>
+</figure>
+
+Ces valeurs peuvent être modifiées par votre équipement, vos aptitudes et les conditions qui vous affectent.
+
+Vous êtes libre de fractionner votre déplacement au cours de votre tour. Rien ne vous empêche donc de vous approcher d'un adversaire, de l'attaquer, puis de vous éloigner avec vos points de déplacement restants.
+
+Evensong ne possède pas de mécanique universelle d'attaque d'opportunité.
+
+#### L'environnement {#environnement-combat}
+
+Les combats se déroulent sur une grille hexagonale.
+
+Traverser un hexagone ordinaire coûte un point de déplacement. Traverser un terrain difficile en coûte deux.
+
+Certains obstacles pourront nécessiter une épreuve pour être franchis, selon leur nature et les circonstances.
+
+Ne négligez pas votre environnement. Un obstacle qui vous semble encombrant pourrait tout aussi bien constituer un avantage si vous parvenez à l'exploiter.

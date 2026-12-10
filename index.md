@@ -29,7 +29,7 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 - [Principes du jeu](#principes-du-jeu) — comprendre les jets et la concentration.
 - [Créer un personnage](#creer-un-personnage) — attributs et création.
 - [Ressources et repos](#ressources-et-repos) — PV, PC et Destin.
-- [Combat](#combat) — en cours d'écriture.
+- [Combat](#combat) — initiative, déplacements, attaques et défenses.
 - [Équipement et aptitudes](#equipement-et-aptitudes) — en cours d'écriture.
 
 {% include chapters/principes-du-jeu.md %}
@@ -40,11 +40,13 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 
 {% include chapters/preparation-et-progression.md %}
 
-## Combat {#combat}
+{% include chapters/combat.md %}
 
-<span id="attaques-et-defenses" class="ev-draft-alias" aria-hidden="true"></span><span id="destin-et-fin-de-destinee" class="ev-draft-alias" aria-hidden="true"></span><span id="conditions-et-elements" class="ev-draft-alias" aria-hidden="true"></span>
+{% include chapters/attaques-et-defenses.md %}
 
-<p class="ev-chapter-writing">En cours d'écriture...</p>
+{% include chapters/conditions-et-elements.md %}
+
+{% include chapters/destin-et-fin-de-destinee.md %}
 
 ## Équipement et aptitudes {#equipement-et-aptitudes}
 

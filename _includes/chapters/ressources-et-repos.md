@@ -34,7 +34,7 @@ La Concentration ne peut toutefois pas être utilisée lors :
 
 Votre personnage commence son aventure avec trois Points de Destin, ce qui constitue également sa réserve maximale.
 
-Les Points de Destin permettent notamment à vos compagnons de vous relever lorsque vos Points de Vie atteignent zéro. Les détails seront présentés dans le chapitre [Combat](#combat).
+Les Points de Destin permettent notamment à vos compagnons de vous relever lorsque vos Points de Vie atteignent zéro. Les détails sont présentés dans [Destin et fin de destinée](#destin-et-fin-de-destinee).
 
 Contrairement aux autres ressources, ils ne se récupèrent pas en prenant du repos.
 

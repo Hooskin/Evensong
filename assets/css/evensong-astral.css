@@ -155,3 +155,15 @@
 .ev-astral .ev-chapter-writing{color:var(--ev-text-secondary);font-style:italic;padding:.35rem 0 1rem}
 .ev-astral .ev-draft-alias{display:block;height:0;scroll-margin-top:100px}
 @media(max-width:480px){.ev-astral .ev-slot-sequence{gap:.15rem}.ev-astral .ev-slot-sequence .ev-rule-slot{width:2.55rem;height:2.55rem}.ev-astral .ev-complexity-step .ev-rule-slot{width:clamp(1.45rem,6.3vw,2.1rem);height:clamp(1.45rem,6.3vw,2.1rem)}.ev-astral .ev-complexity-step .ev-rule-slot .ra{font-size:.9rem}}
+
+/* Combat: compact illustrated damage examples and condition glossary. */
+.ev-astral .ev-combat-damage-list{display:grid;gap:.45rem;margin:1.4rem 0 1.8rem}
+.ev-astral .ev-combat-damage-row{display:flex;align-items:center;gap:1.1rem;break-inside:avoid}
+.ev-astral .ev-combat-damage-row .ev-slot-sequence{justify-content:flex-start;flex-wrap:nowrap}
+.ev-astral .ev-combat-damage-row .ev-rule-slot{width:2.5rem;height:2.5rem}
+.ev-astral .ev-book-content .ev-condition-list{list-style:none;padding:0;margin:1.25rem 0 2rem;display:grid;gap:1rem}
+.ev-astral .ev-condition-list li{display:flex;gap:.85rem;align-items:flex-start;margin:0;padding:0;break-inside:avoid}
+.ev-astral .ev-condition-list li>.ev-rule-icon{flex:0 0 2rem;width:2rem;font-size:1.5rem;color:var(--ev-astral-heading);padding-top:.25rem}
+.ev-astral .ev-condition-list strong{font:700 1.2rem/1.3 var(--ev-font-heading);color:var(--ev-astral-heading)}
+.ev-astral .ev-condition-list p{margin:0}
+@media(max-width:480px){.ev-astral .ev-combat-damage-row .ev-rule-slot{width:2rem;height:2rem}.ev-astral .ev-combat-damage-row{gap:.7rem}.ev-astral .ev-slot-figure .ev-slot-sequence:has(>.ev-rule-slot:nth-child(6))>.ev-rule-slot{width:clamp(1.45rem,6.3vw,2.1rem);height:clamp(1.45rem,6.3vw,2.1rem)}}

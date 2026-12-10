@@ -1,18 +1,45 @@
-### Destin et fin de destinée {#destin-et-fin-de-destinee}
+### {% include rule-icon.html glyph="boot-stomp" %} Prendre la fuite {#fuite}
 
-#### Tomber à zéro PV
+Il n'est pas nécessaire de remporter tous les combats auxquels vous participez.
 
-Un héros à 0 PV disposant d'au moins un PD est hors combat, sans compte à rebours ni jet de sauvegarde contre la mort.
+Prendre la fuite consomme votre action et nécessite une épreuve parfaite de Vitesse comportant deux slots.
 
-Un allié peut relever le héros en consacrant une action complète et en consommant 1 PD. Le héros relevé récupère la moitié de ses PV maximums. Le prototype prélève le PD du héros relevé et arrondit les PV vers le haut ; ces conventions restent à confirmer.
+<figure class="ev-slot-figure">
+  {% include slot-sequence.html states="passed,passed" label="Deux slots de Vitesse remplis" %}
+</figure>
 
-Un héros relevé avec son dernier PD peut continuer à agir. S'il retombe à 0 PV sans PD, sa fin de destinée est déclenchée.
+Vous pouvez utiliser vos Points de Concentration lors de cette épreuve.
 
-#### Fin de destinée
+Il n'y a pas nécessairement de honte à prendre ses jambes à son cou. Encore faut-il parvenir à convaincre ses compagnons d'en faire autant.
 
-À 0 PV et sans PD, le joueur choisit entre :
+### {% include rule-icon.html glyph="crystals" %} Destin et fin de destinée {#destin-et-fin-de-destinee}
 
-- **Sacrifice héroïque** : une dernière action réalisable au bénéfice des alliés, avec accord du MJ. Tous les slots sont automatiquement réussis, puis le héros meurt définitivement.
-- **Retraite définitive** : le héros survit si les circonstances le permettent, mais cesse définitivement d'être jouable.
+#### {% include rule-icon.html glyph="hearts" %} Tomber au combat {#tomber-au-combat}
 
-Dans les deux cas, le personnage quitte définitivement les personnages jouables.
+Lorsque vos Points de Vie atteignent zéro, votre personnage est hors combat.
+
+Tant qu'il vous reste au moins un Point de Destin, vos compagnons peuvent vous venir en aide. Vous n'avez pas à effectuer de jet de sauvegarde contre la mort.
+
+Un compagnon doit consacrer son action à vous relever. Cette intervention consomme l'un de vos Points de Destin et vous permet de récupérer la moitié de vos Points de Vie maximums, arrondie à l'entier supérieur.
+
+Même lorsque le combat est terminé, vous devrez dépenser un Point de Destin pour être relevé.
+
+#### La fin de votre destinée {#fin-de-destinee}
+
+Lorsque vos Points de Vie atteignent zéro et que vous ne disposez plus d'aucun Point de Destin, votre aventure en tant que personnage joueur touche à sa fin.
+
+Deux possibilités s'offrent alors à vous.
+
+**Le sacrifice héroïque**
+
+Votre personnage entreprend une dernière action au bénéfice de ses compagnons, avec l'accord du MJ.
+
+Tous les slots de cette action sont automatiquement remplis.
+
+Votre personnage succombe ensuite définitivement.
+
+**La retraite**
+
+Si les circonstances le permettent, votre personnage peut survivre à ses blessures. Son aventure en tant que personnage joueur prend toutefois fin définitivement.
+
+Tous les héros ne sont pas destinés à mourir sur un champ de bataille. Certains auront simplement vécu suffisamment d'aventures.

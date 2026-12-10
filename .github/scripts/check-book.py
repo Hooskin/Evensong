@@ -49,13 +49,18 @@ assert (root / "assets/css/evensong-astral.css").is_file()
 assert any(link.endswith("/simulateur/") for link in calculator.links) or calculator.ids["creation-calculator"] == 1
 print("Astral layout assets and anchors verified")
 
-# Draft combat subchapters are not published, but legacy deep links remain valid.
+# Combat subchapters are published with their original anchors.
 for anchor in ["attaques-et-defenses", "destin-et-fin-de-destinee", "conditions-et-elements"]:
     assert page.ids[anchor] == 1, anchor
 html = (root / "index.html").read_text(encoding="utf-8")
-assert html.count('class="ev-chapter-writing"') == 2
+assert html.count('class="ev-chapter-writing"') == 1
 assert 'class="ev-complexity-illustration"' in html
 assert html.count('class="ev-result-figure"') == 3
 assert 'Les résultats intermédiaires sont illustratifs' not in html
 assert 'class="ev-slot-legend"' not in html
-print("Player-facing edition: illustrations and unpublished chapters verified")
+assert html.count('class="ev-condition-list"') == 2
+assert html.count('class="ev-combat-damage-row"') == 4
+for anchor in ["deroulement-combat","deplacement","attaques-et-defenses","se-defendre","coups-critiques","attaques-multicibles","portee-attaques","conditions-et-elements","fuite","destin-et-fin-de-destinee"]:
+    assert page.ids[anchor] == 1, anchor
+    assert "#" + anchor in page.links, anchor
+print("Combat chapter, condition icons, slot illustrations and navigation verified")
