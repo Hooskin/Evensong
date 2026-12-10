@@ -103,3 +103,11 @@ for term in terms:
         assert page.ids[scope] == 1, (term["id"], scope)
 assert 'data-definition-scopes=' in html
 print("Glossary definition scopes verified")
+
+# Shared typography must load on all public page types after component CSS.
+assert (root / "assets/css/evensong-typography.css").is_file()
+for public_page in ["index.html","simulateur/index.html","de-monde-en-monde/index.html","mentions-legales/index.html"]:
+    source=(root / public_page).read_text(encoding="utf-8")
+    assert "evensong-typography.css?v=1" in source, public_page
+    assert source.index("evensong-typography.css?v=1") > source.index("evensong-astral.css"), public_page
+print("Shared typography scale loaded on book, simulator and standalone pages")
