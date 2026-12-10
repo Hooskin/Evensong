@@ -14,19 +14,22 @@ Bien qu'Evensong ait été conçu avec un univers médiéval-fantastique relativ
 
 Evensong est un système au D100 dans lequel les actions sont résolues en remplissant des slots. Chaque épreuve possède un nombre de slots, compris entre un et six.
 
+<figure class="ev-slot-figure">
+  {% include slot-sequence.html states="idle,idle,idle,idle" label="Quatre slots libres de Perception" glyph="eyeball" %}
+  <figcaption>Une épreuve de Perception.</figcaption>
+</figure>
+
 Pour chaque slot libre, lancez un D100 indépendant. Si le résultat est inférieur ou égal au pourcentage de l'attribut sollicité, le slot est rempli. Un échec n'interrompt pas les autres jets.
+
+<figure class="ev-slot-figure">
+  {% include slot-sequence.html states="passed,failed,passed,passed" label="Trois slots réussis et un échoué" glyph="eyeball" %}
+  <figcaption>Après le lancer des dés.</figcaption>
+</figure>
 
 Vous comprendrez probablement mieux pourquoi je recommande un petit coup de pouce de l'automatisation.
 
 Pourquoi avoir choisi ce système ? Par pur caprice, à vrai dire. J'ai toujours apprécié les systèmes à réussites multiples, qui permettent de nuancer le résultat d'une action plutôt que de le limiter à un simple « j'ai réussi » ou « j'ai échoué ».
 
-<div class="ev-slot-legend" role="group" aria-label="États des slots dans Foundry VTT">
-  <span class="ev-slot-key">{% include rule-slot.html state="idle" glyph="eyeball" %}<span>Libre</span></span>
-  <span class="ev-slot-key">{% include rule-slot.html state="guaranteed" glyph="eyeball" %}<span>Garanti par un PC</span></span>
-  <span class="ev-slot-key">{% include rule-slot.html state="passed" glyph="eyeball" %}<span>Réussi</span></span>
-  <span class="ev-slot-key">{% include rule-slot.html state="failed" glyph="eyeball" %}<span>Échoué</span></span>
-  <span class="ev-slot-key">{% include rule-slot.html state="locked" glyph="eyeball" %}<span>Bloqué</span></span>
-</div>
 
 ### Quand lancer les dés ?
 
@@ -56,14 +59,32 @@ Avant de vous engager dans une épreuve, le MJ vous communiquera l'attribut soll
 
 Le nombre de slots représente la complexité de l'action entreprise. Plus une action est complexe, plus il devient difficile de l'accomplir parfaitement, même si les chances de remplir au moins un slot augmentent.
 
-| Slots | Complexité |
-| ---: | --- |
-| 1 | Élémentaire |
-| 2 | Simple |
-| 3 | Standard |
-| 4 | Complexe |
-| 5 | Très complexe |
-| 6 | Exceptionnelle |
+<div class="ev-complexity-illustration" aria-label="Échelle de complexité">
+  <figure class="ev-complexity-step">
+    <figcaption>Élémentaire</figcaption>
+    {% include slot-sequence.html states="idle" glyph="eyeball" label="1 slot libre" %}
+  </figure>
+  <figure class="ev-complexity-step">
+    <figcaption>Simple</figcaption>
+    {% include slot-sequence.html states="idle,idle" glyph="eyeball" label="2 slots libres" %}
+  </figure>
+  <figure class="ev-complexity-step">
+    <figcaption>Standard</figcaption>
+    {% include slot-sequence.html states="idle,idle,idle" glyph="eyeball" label="3 slots libres" %}
+  </figure>
+  <figure class="ev-complexity-step">
+    <figcaption>Complexe</figcaption>
+    {% include slot-sequence.html states="idle,idle,idle,idle" glyph="eyeball" label="4 slots libres" %}
+  </figure>
+  <figure class="ev-complexity-step">
+    <figcaption>Très complexe</figcaption>
+    {% include slot-sequence.html states="idle,idle,idle,idle,idle" glyph="eyeball" label="5 slots libres" %}
+  </figure>
+  <figure class="ev-complexity-step">
+    <figcaption>Exceptionnelle</figcaption>
+    {% include slot-sequence.html states="idle,idle,idle,idle,idle,idle" glyph="eyeball" label="6 slots libres" %}
+  </figure>
+</div>
 
 Trois slots constituent la référence provisoire d'une épreuve ordinaire.
 
@@ -73,45 +94,40 @@ Chaque slot rempli contribue à la résolution de votre action, mais ne constitu
 
 Le MJ interprète le résultat en fonction de l'action entreprise et des circonstances qui l'entourent.
 
-- **La réussite parfaite :** tous les slots sont remplis. Votre personnage accomplit l'action désirée sans encombre.
-- **Le résultat intermédiaire :** une partie des slots est remplie. Vous pourriez réussir au prix d'une complication, obtenir un résultat incomplet ou simplement atténuer les conséquences d'un échec. Parfois, il s'agira du fameux « Oui, mais… ». D'autres fois, cela signifiera simplement que les choses auraient pu bien plus mal tourner.
-- **L'échec parfait :** aucun slot n'est rempli. Votre action échoue et les conséquences peuvent se révéler particulièrement sévères.
-
-Il n'existe pas de barème universel permettant de déterminer les conséquences de chaque résultat. Cette responsabilité appartient au MJ. Les règles particulières du combat conservent leurs propres conditions.
-
-<div class="ev-resolution-scale" role="group" aria-label="Exemples de résultats pour une épreuve de quatre slots">
-  <div class="ev-resolution-row">
-    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}</div>
-    <div class="ev-resolution-description"><strong>4/4 — Réussite parfaite</strong><span>L'action est accomplie sans encombre.</span></div>
-  </div>
-  <div class="ev-resolution-row">
-    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}</div>
-    <div class="ev-resolution-description"><strong>3/4 — Résultat intermédiaire</strong><span>Le résultat dépend des circonstances.</span></div>
-  </div>
-  <div class="ev-resolution-row">
-    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}</div>
-    <div class="ev-resolution-description"><strong>2/4 — Résultat intermédiaire</strong><span>Par exemple, une réussite avec complication ou un échec atténué.</span></div>
-  </div>
-  <div class="ev-resolution-row">
-    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="passed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}</div>
-    <div class="ev-resolution-description"><strong>1/4 — Résultat intermédiaire</strong><span>Par exemple, un échec dont les conséquences sont limitées.</span></div>
-  </div>
-  <div class="ev-resolution-row">
-    <div class="ev-resolution-tiles" aria-hidden="true">{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}{% include rule-slot.html state="failed" glyph="eyeball" %}</div>
-    <div class="ev-resolution-description"><strong>0/4 — Échec parfait</strong><span>L'échec peut entraîner des conséquences particulièrement sévères.</span></div>
-  </div>
-  <p class="ev-resolution-note">Les résultats intermédiaires sont illustratifs : ils ne constituent pas des seuils de réussite prédéfinis.</p>
+<div class="ev-result-illustrations">
+  <figure class="ev-result-figure">
+    <figcaption><strong>La réussite parfaite</strong></figcaption>
+    {% include slot-sequence.html states="passed,passed,passed,passed" label="Tous les slots sont remplis" glyph="eyeball" %}
+    <p>Tous les slots sont remplis. Votre personnage accomplit l'action désirée sans encombre.</p>
+  </figure>
+  <figure class="ev-result-figure">
+    <figcaption><strong>Le résultat intermédiaire</strong></figcaption>
+    {% include slot-sequence.html states="passed,passed,failed,failed" label="Des slots réussis et des slots échoués" glyph="eyeball" %}
+    <p>Une partie des slots est remplie. Vous pourriez réussir au prix d'une complication, obtenir un résultat incomplet ou simplement atténuer les conséquences d'un échec. Parfois, il s'agira du fameux « Oui, mais… ». D'autres fois, cela signifiera simplement que les choses auraient pu bien plus mal tourner.</p>
+  </figure>
+  <figure class="ev-result-figure">
+    <figcaption><strong>L'échec parfait</strong></figcaption>
+    {% include slot-sequence.html states="failed,failed,failed,failed" label="Tous les slots sont échoués" glyph="eyeball" %}
+    <p>Aucun slot n'est rempli. Votre action échoue et les conséquences peuvent se révéler particulièrement sévères.</p>
+  </figure>
 </div>
+
+Les règles particulières du combat conservent leurs propres conditions.
 
 #### Exemple {#exemple}
 
-Avec un attribut de 75 %, quatre slots indépendants et aucun PC dépensé, la probabilité de remplir tous les slots est de 31,64 %. La probabilité d'accomplir l'action ne se résume pas à celle d'obtenir une perfection : les résultats intermédiaires sont arbitrés par le MJ.
+Avec un attribut de 75 %, quatre slots indépendants et aucun PC dépensé, la probabilité de remplir tous les slots est de 31,64 %.
 
 ### Prendre des risques
 
 Vos personnages ne sont pas infaillibles. Ils possèdent leurs propres forces et leurs propres lacunes.
 
 Les [Points de Concentration (PC)](#ressources-et-repos) vous permettent toutefois de garantir certains slots, indépendamment de vos chances habituelles de réussite. Chaque PC dépensé garantit un slot, sans lancer le D100 correspondant ni modifier la probabilité des autres slots. La Concentration n'est toutefois pas utilisable lors des épreuves de Chance, des jets d'initiative ni des jets de déplacement en combat.
+
+<figure class="ev-slot-figure">
+  {% include slot-sequence.html states="guaranteed,idle,idle,idle" label="Un slot garanti par un PC et trois slots libres" glyph="eyeball" %}
+  <figcaption>Un PC dépensé avant le jet.</figcaption>
+</figure>
 
 Que vous souhaitiez vous assurer d'obtenir au moins un slot rempli ou mobiliser vos ressources pour atteindre la perfection, cette décision vous appartient.
 

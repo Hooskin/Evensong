@@ -41,3 +41,7 @@ Le chapitre de création est validé pour publication. Prévoir une mise à jour
 ## Refonte Archives astrales — direction validée
 
 Maquette 01 choisie : bandeau bleu nuit, couverture avec logo et motifs astraux, accès rapides, sommaire permanent sur ordinateur et tiroir existant, page nacrée et bandeaux de chapitres. Adaptation au livre complet, au simulateur, à la préface et aux mentions légales. Conservation des polices locales, des glyphes, des ancres et des règles. Vérification du rendu réel et de l'accessibilité à poursuivre.
+
+## Première version à partager aux joueurs
+
+Les principes sont illustrés avec les losanges du VTT : séquences intégrées au texte, complexité en pyramide sans tableau, trois natures de résultat sans fractions ni légendes redondantes. Les chapitres Combat (y compris attaques, Destin et conditions) et Équipement restent dans leurs fragments sources, retirés de la page publique et remplacés chacun par « En cours d'écriture... ». Les anciennes ancres de combat mènent au chapitre en cours d'écriture. Les règles de création, le simulateur et les ressources restent publiés sans changement de valeurs.

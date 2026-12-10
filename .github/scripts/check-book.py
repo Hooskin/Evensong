@@ -21,7 +21,7 @@ class Page(HTMLParser):
             self.refresh.append(attrs.get("content", ""))
 
 page = Page(root / "index.html")
-chapters = ["principes-du-jeu","creer-un-personnage","ressources-et-repos","combat","attaques-et-defenses","destin-et-fin-de-destinee","conditions-et-elements","equipement-et-aptitudes"]
+chapters = ["principes-du-jeu","creer-un-personnage","ressources-et-repos","combat","equipement-et-aptitudes"]
 for anchor in ["accueil", *chapters]:
     assert page.ids[anchor] == 1, (anchor, page.ids[anchor])
     assert "#" + anchor in page.links, anchor
@@ -48,3 +48,14 @@ assert page.ids["bienvenue"] == 1
 assert (root / "assets/css/evensong-astral.css").is_file()
 assert any(link.endswith("/simulateur/") for link in calculator.links) or calculator.ids["creation-calculator"] == 1
 print("Astral layout assets and anchors verified")
+
+# Draft combat subchapters are not published, but legacy deep links remain valid.
+for anchor in ["attaques-et-defenses", "destin-et-fin-de-destinee", "conditions-et-elements"]:
+    assert page.ids[anchor] == 1, anchor
+html = (root / "index.html").read_text(encoding="utf-8")
+assert html.count('class="ev-chapter-writing"') == 2
+assert 'class="ev-complexity-illustration"' in html
+assert html.count('class="ev-result-figure"') == 3
+assert 'Les résultats intermédiaires sont illustratifs' not in html
+assert 'class="ev-slot-legend"' not in html
+print("Player-facing edition: illustrations and unpublished chapters verified")

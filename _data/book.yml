@@ -13,15 +13,6 @@
 - id: combat
   title: "Combat"
   level: 2
-- id: attaques-et-defenses
-  title: "Attaques et défenses"
-  level: 3
-- id: destin-et-fin-de-destinee
-  title: "Destin et fin de destinée"
-  level: 3
-- id: conditions-et-elements
-  title: "Conditions et éléments"
-  level: 3
 - id: equipement-et-aptitudes
   title: "Équipement et aptitudes"
   level: 2
