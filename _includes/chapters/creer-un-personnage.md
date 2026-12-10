@@ -31,7 +31,7 @@ Une étiquette peut notamment :
 
 > **{% include rule-icon.html glyph="pine-tree" %} Enfant des bois**
 >
-> Lorsque vous voyagez en milieu forestier, la navigation coûte un point de déplacement de moins, pour un minimum de 1.
+> Votre connaissance des milieux forestiers vous aide à vous orienter et à repérer les chemins praticables.
 
 Le but n'est pas d'être bon partout, mais d'avoir quelque chose à apporter lorsque l'occasion se présente.
 

@@ -2,7 +2,7 @@
 
 ### Explorer le monde {#exploration-voyage}
 
-Vous choisissez ensemble votre itinéraire sur la carte hexagonale. Le temps passé à parcourir les hexagones n'est pas comptabilisé sur l'horloge d'Evensong. Vos déplacements ne consomment donc aucun segment d'horloge.
+Vous choisissez ensemble votre itinéraire sur la carte hexagonale et vous déplacez d'un hexagone à la fois. À chaque hexagone traversé, le MJ effectue un jet de rencontre en utilisant les points de danger de la zone correspondante. Le temps passé à parcourir les hexagones n'est pas comptabilisé sur l'horloge d'Evensong. Vos déplacements ne consomment donc aucun segment d'horloge.
 
 Vous pouvez voyager de jour comme de nuit, et décider ensemble du moment où vous souhaitez vous arrêter.
 
@@ -23,5 +23,3 @@ Le groupe est libre de décider quand il souhaite prendre un [repos prolongé](#
 Le risque de rencontre est ainsi la principale contrepartie du repos : plus la zone est dangereuse, plus il est risqué de vous y arrêter.
 
 Les règles de récupération de vos ressources restent celles décrites dans le chapitre [Ressources et repos](#ressources-et-repos).
-
-> **Règles en développement.** Les modalités des déplacements sur la carte et les autres circonstances déclenchant un jet de rencontre restent à préciser.

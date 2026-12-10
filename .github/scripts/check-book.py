@@ -157,3 +157,10 @@ assert "points de danger" in html
 assert "au moins un dé donne un 1" in html
 assert "2D6" in html
 print("Zone-based encounter dice and rest risk verified")
+
+# Travel proceeds hex by hex, without a movement-point budget.
+assert "d'un hexagone à la fois" in html or "d’un hexagone à la fois" in html
+assert "À chaque hexagone traversé" in html
+assert "Les modalités des déplacements sur la carte et les autres circonstances" not in html
+assert "plusieurs exemplaires" in html
+print("Finalized hex travel and equipment conventions verified")

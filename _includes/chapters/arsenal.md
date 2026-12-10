@@ -33,6 +33,8 @@ Les dégâts indiqués correspondent aux dégâts maximums de base, avant le bon
 
 Après avoir choisi votre arme de départ, vous disposez de six Points de Préparation (PP) pour compléter votre équipement parmi les objets suivants.
 
+Vous pouvez choisir plusieurs exemplaires d'un même objet, dans la limite de vos Points de Préparation. Les bonus des pièces d'équipement que vous portez se cumulent. Le port de ces pièces reste soumis à ce qui est cohérent avec votre personnage et son équipement.
+
 <nav class="ev-chapter-index ev-arsenal-tabs ev-preparation-tabs" id="ev-preparation-tabs" aria-label="Catégories de préparation">
 {% for group in site.data.starting_equipment %}
 <a id="ev-preparation-tab-{{ group.id }}" href="#objets-{{ group.id }}" data-preparation-tab="{{ group.id }}">{% include rule-icon.html glyph=group.glyph %}<span>{{ group.name | escape }}</span><small>{{ group.items.size }}</small></a>
