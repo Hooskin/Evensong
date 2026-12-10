@@ -38,8 +38,8 @@
 .ev-astral .ev-condition-filter span{font-size:.85rem;color:var(--ev-text-secondary);white-space:nowrap}
 .ev-astral .ev-condition-filter input,.ev-astral .ev-combat-fields input,.ev-astral .ev-combat-fields select{box-sizing:border-box;font:inherit;color:var(--ev-text);border:1px solid var(--ev-border);border-radius:0;background:#fff;padding:.5rem .65rem}
 .ev-astral .ev-combat-procedure{list-style:none;padding:0;counter-reset:ev-step;margin:1rem 0}
-.ev-astral .ev-combat-procedure li{counter-increment:ev-step;display:grid;grid-template-columns:1.8rem minmax(0,1fr);gap:.65rem;align-items:baseline;padding:.55rem 0;margin:0;border-bottom:1px solid #d2dbdf}
-.ev-astral .ev-combat-procedure li:before{content:counter(ev-step,decimal-leading-zero);font-weight:700;font-size:.8rem;color:var(--ev-astral-gold-ink)}
+.ev-astral .ev-book-content .ev-combat-procedure>li{counter-increment:ev-step;display:block;position:relative;list-style:none;padding:.55rem 0 .55rem 2.8rem;margin:0;min-width:0;border-bottom:1px solid #d2dbdf;line-height:1.45;overflow-wrap:break-word;word-break:normal}
+.ev-astral .ev-book-content .ev-combat-procedure>li::before{content:counter(ev-step,decimal-leading-zero);position:absolute;left:0;top:.65rem;width:2rem;margin:0;text-align:left;font-weight:700;font-size:.8rem;color:var(--ev-astral-gold-ink);white-space:nowrap}
 .ev-astral .ev-combat-diagram{background:#f0f4f3;border:1px solid var(--ev-border);margin:1rem 0;padding:.85rem;break-inside:avoid}
 .ev-astral .ev-combat-diagram svg{display:block;width:100%;height:auto}
 .ev-astral .ev-combat-diagram figcaption{text-align:center;font-size:.9rem;color:var(--ev-text-secondary);margin:.5rem 0 0}
