@@ -1,0 +1,34 @@
+## Équipement et aptitudes {#equipement-et-aptitudes}
+
+### L'arsenal d'Evensong {#arsenal}
+
+À la création de votre personnage, vous êtes invité à choisir une arme parmi celles présentées dans ce catalogue. Ce choix ne consomme aucun de vos six Points de Préparation.
+
+Les armes sont regroupées selon leur **attribut principal**. Chacune dispose d'une frappe simple, définie par un attribut, un nombre de slots et une valeur de dégâts maximums.
+
+Gardez toutefois à l'esprit que ces caractéristiques constituent un gabarit d'utilisation de votre arme. Selon l'action que vous entreprenez, le MJ pourra solliciter un autre attribut et adapter le nombre de slots nécessaires.
+
+Ce n'est pas parce qu'une épée figure parmi les armes de Force que vous êtes condamné à frapper comme une brute.
+
+Une même famille d'armes peut apparaître dans plusieurs catégories. Ces variantes possèdent chacune leur propre attribut principal.
+
+Les dégâts indiqués correspondent aux dégâts maximums de base, avant le bonus de niveau décrit dans [le chapitre Combat](#degats). Les armes de départ pourront être remplacées au cours de vos aventures par des armes plus puissantes.
+
+<nav class="ev-chapter-index" aria-label="Catégories de l'arsenal">
+{% for group in site.data.starting_arsenal %}
+<a href="#armes-{{ group.id }}">{% include rule-icon.html glyph=group.glyph %} {{ group.name }}</a>
+{% endfor %}
+</nav>
+
+{% for group in site.data.starting_arsenal %}
+<h4 id="armes-{{ group.id }}">{% include rule-icon.html glyph=group.glyph %} Armes de {{ group.name }}</h4>
+<div class="ev-weapon-grid">
+{% for weapon in group.weapons %}
+{% include weapon-card.html weapon=weapon group=group %}
+{% endfor %}
+</div>
+{% endfor %}
+
+### Armures, objets et aptitudes {#autres-equipements}
+
+<p class="ev-chapter-writing">En cours d'écriture...</p>

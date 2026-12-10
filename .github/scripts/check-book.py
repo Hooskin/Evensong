@@ -72,3 +72,12 @@ for anchor in ["ev-condition-filter","ev-condition-count","ev-combat-calculator"
 for asset in ["assets/css/evensong-editorial.css","assets/js/evensong-combat-guide.js"]:
     assert (root / asset).is_file(), asset
 print("Combat editorial components, 22 condition cards and interactive anchors verified")
+
+# Starting arsenal: all approved profiles and original equipment anchor.
+assert html.count('class="ev-weapon-card"') == 42
+assert page.ids["arsenal"] == 1 and "#arsenal" in page.links
+for stat in ["force","vitalite","intelligence","perception","talent","vitesse"]:
+    assert page.ids["armes-"+stat] == 1
+    assert "#armes-"+stat in page.links
+assert page.ids["autres-equipements"] == 1
+print("Starting arsenal: 42 weapon cards, six categories and preparation link verified")

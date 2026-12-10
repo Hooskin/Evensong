@@ -57,3 +57,20 @@
 @media(max-width:620px){.ev-astral .ev-editorial-grid-three,.ev-astral .ev-book-content .ev-condition-list{grid-template-columns:minmax(0,1fr)}.ev-astral .ev-combat-damage-list{grid-template-columns:repeat(2,minmax(0,1fr))}.ev-astral .ev-combat-fields{grid-template-columns:minmax(0,1fr)}.ev-astral .ev-mechanical-row .ev-rule-slot{width:clamp(1.3rem,6.2vw,2rem);height:clamp(1.3rem,6.2vw,2rem)}.ev-astral .ev-mechanical-row .ev-slot-sequence{gap:.15rem}.ev-astral .ev-editorial-card{padding:.7rem}.ev-astral .ev-editorial-card-title{font-size:1.2rem;flex-wrap:wrap}}
 @media(max-width:370px){.ev-astral .ev-editorial-grid{grid-template-columns:minmax(0,1fr)}.ev-astral .ev-combat-damage-row .ev-rule-slot{width:1.45rem;height:1.45rem}}
 @media print{.ev-astral .ev-chapter-index,.ev-astral .ev-condition-filter,.ev-astral .ev-combat-tabs,.ev-astral .ev-combat-calculator{display:none!important}.ev-astral .ev-condition-card[hidden]{display:block!important}}
+
+/* Starting arsenal: reusable compact weapon cards. */
+.ev-astral .ev-weapon-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0 1.8rem}
+.ev-astral .ev-weapon-card{min-width:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--ev-border);border-top:2px solid var(--ev-astral-metal);padding:1rem;break-inside:avoid}
+.ev-astral .ev-weapon-heading{display:flex;align-items:center;gap:.65rem;min-height:3.2rem}
+.ev-astral .ev-weapon-heading>.ev-rule-icon{flex:0 0 2.4rem;width:2.4rem;font-size:1.75rem;color:#315b72}
+.ev-astral .ev-weapon-heading strong{display:block;color:var(--ev-astral-heading);font:700 1.5rem/1.1 var(--ev-font-heading);overflow-wrap:anywhere}
+.ev-astral .ev-weapon-heading small{display:block;color:var(--ev-text-secondary);font-size:.82rem;margin-top:.25rem}
+.ev-astral .ev-weapon-attack{margin-top:.7rem;padding-top:.7rem;border-top:1px solid #d5dfe2;flex:1}
+.ev-astral .ev-weapon-stat{font-size:.88rem;color:var(--ev-text-secondary);margin:.3rem 0 .6rem}
+.ev-astral .ev-weapon-card .ev-slot-sequence{justify-content:flex-start;gap:.2rem;flex-wrap:nowrap}
+.ev-astral .ev-weapon-card .ev-rule-slot{width:clamp(1.3rem,3vw,2rem);height:clamp(1.3rem,3vw,2rem)}
+.ev-astral .ev-weapon-damage{display:flex;align-items:baseline;gap:.4rem;margin-top:.5rem;color:var(--ev-text-secondary);font-size:.9rem}
+.ev-astral .ev-weapon-damage strong{font:700 1.9rem/1.2 var(--ev-font-heading);color:var(--ev-astral-heading)}
+.ev-astral .ev-weapon-properties{display:flex;flex-wrap:wrap;gap:.3rem .8rem;font-size:.82rem;border-top:1px solid #d5dfe2;margin-top:.6rem;padding-top:.5rem}
+@media(max-width:600px){.ev-astral .ev-weapon-grid{grid-template-columns:minmax(0,1fr)}}
+@media print{.ev-astral .ev-weapon-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

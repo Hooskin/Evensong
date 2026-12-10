@@ -46,3 +46,6 @@
 - id: equipement-et-aptitudes
   title: "Équipement et aptitudes"
   level: 2
+- id: arsenal
+  title: "Arsenal de départ"
+  level: 3
