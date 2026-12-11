@@ -817,7 +817,7 @@
     "name": "Repos prolongé",
     "glyph": "medical-pack",
     "anchor": "repos",
-    "definition": "Fait passer au jour suivant. En voyage, relance le jet de rencontre selon les points de danger de la zone. Hors auberge, choisissez de récupérer tous vos PV ou tous vos PC.",
+    "definition": "Fait passer au jour suivant. En voyage, relance le jet de rencontre de la zone et restaure au choix la moitié des PV maximums ou des PC maximums. Dans un sanctuaire, restaure gratuitement tous les PV et PC.",
     "aliases": [
       "Repos prolongé",
       "repos prolongés"

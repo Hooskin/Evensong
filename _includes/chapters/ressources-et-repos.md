@@ -44,21 +44,19 @@ Contrairement aux autres ressources, ils ne se récupèrent pas en prenant du re
 
 Le groupe décide du moment où il prend un repos prolongé. Ce repos marque le passage au jour suivant, sans durée fixe exprimée en segments d'horloge. En voyage, panser vos blessures ou méditer entraîne un nouveau jet de rencontre, selon les points de danger de la zone où vous vous trouvez (voir [Les rencontres](#rencontres-voyage)).
 
-Lorsque vous prenez ce repos en dehors d'une auberge, vous devez choisir entre panser vos blessures et méditer. Vous ne pouvez pas bénéficier des deux effets au cours d'un même repos.
+Lorsque vous prenez ce repos en voyage, vous devez choisir entre panser vos blessures et méditer. Vous ne pouvez pas bénéficier des deux effets au cours d'un même repos.
 
 **{% include rule-icon.html glyph="medical-pack" %} Panser ses blessures**
 
-Vous consacrez votre temps de repos à soigner vos blessures. Vous récupérez l'intégralité de vos Points de Vie.
+Vous consacrez votre temps de repos à soigner vos blessures. Vous récupérez l'équivalent de la moitié de vos Points de Vie maximums, sans dépasser ce maximum.
 
 **{% include rule-icon.html glyph="aura" %} Méditer**
 
-Vous consacrez votre temps de repos à retrouver votre concentration. Vous récupérez l'intégralité de vos Points de Concentration.
+Vous consacrez votre temps de repos à retrouver votre concentration. Vous récupérez l'équivalent de la moitié de vos Points de Concentration maximums, sans dépasser ce maximum.
 
-**{% include rule-icon.html glyph="beer" %} Séjourner à l'auberge**
+**{% include rule-icon.html glyph="sun-symbol" %} Se reposer dans un sanctuaire**
 
-Si votre bourse vous le permet, vous pouvez profiter du confort d'une auberge.
-
-Vous récupérez l'intégralité de vos Points de Vie ainsi que deux Points de Concentration, sans dépasser votre maximum. Le prix de l'auberge reste à définir.
+Vous pouvez vous reposer gratuitement dans un sanctuaire. Vous récupérez l'intégralité de vos Points de Vie et de vos Points de Concentration. Comme pour tout repos, vos Points de Destin ne sont pas restaurés.
 
 #### La magie curative
 

@@ -30,4 +30,4 @@ Le groupe est libre de décider quand il souhaite prendre un [repos prolongé](#
 
 Le risque de rencontre est ainsi la principale contrepartie du repos : plus la zone est dangereuse, plus il est risqué de vous y arrêter.
 
-Les règles de récupération de vos ressources restent celles décrites dans le chapitre [Ressources et repos](#ressources-et-repos).
+En voyage, panser vos blessures vous rend la moitié de vos PV maximums, tandis que méditer vous rend la moitié de vos PC maximums. Un repos dans un sanctuaire est gratuit et restaure intégralement ces deux ressources. Pour le détail, consultez [Ressources et repos](#ressources-et-repos).

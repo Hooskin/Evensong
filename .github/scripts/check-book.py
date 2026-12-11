@@ -166,3 +166,11 @@ assert "hexagone d'arrivée" in html or "hexagone d’arrivée" in html
 assert "À chaque hexagone traversé, le MJ effectue un jet de rencontre" not in html
 assert "plusieurs exemplaires" in html
 print("Group travel turns, arrival encounter rolls and equipment conventions verified")
+
+# Travel recovery and free sanctuaries.
+assert "la moitié de vos Points de Vie maximums" in html
+assert "la moitié de vos Points de Concentration maximums" in html
+assert "Vous pouvez vous reposer gratuitement dans un sanctuaire" in html
+assert "Le prix de l'auberge reste à définir" not in html
+assert "vos Points de Destin ne sont pas restaurés" in html
+print("Half recovery during travel and free sanctuary recovery verified")
