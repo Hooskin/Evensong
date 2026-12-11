@@ -2,17 +2,13 @@
 
 ### Explorer le monde {#exploration-voyage}
 
-Vous choisissez ensemble votre itinéraire sur la carte hexagonale. Les personnages dirigent à tour de rôle le déplacement de l'ensemble du groupe.
+Vous choisissez ensemble votre itinéraire sur la carte et vous déplacez d'un hexagone à l'autre. Le déplacement ordinaire du groupe ne nécessite aucun jet de dé ni réserve de points de déplacement.
 
-À votre tour, effectuez une épreuve de Vitesse si le groupe se déplace à pied, ou de Talent s'il utilise un véhicule. Chaque slot rempli vous accorde un point de déplacement. Le coût de chaque hexagone dépend de son terrain et est déduit de votre réserve de points de déplacement pour ce tour.
+Le MJ comptabilise les jours de voyage en fonction du trajet effectué. Il n'est pas nécessaire de décompter chaque segment de l'horloge pour parcourir un hexagone.
 
-À la fin de votre déplacement, le MJ effectue un seul jet de rencontre, selon les points de danger de la zone dans laquelle se trouve votre hexagone d'arrivée. Puis le personnage suivant prend le relais.
+À chaque hexagone traversé, le MJ effectue un jet de rencontre selon les points de danger de la zone correspondante. Lorsqu'une rencontre survient, son heure est déterminée aléatoirement au cours de la journée de voyage concernée.
 
-Le temps passé à parcourir les hexagones n'est pas comptabilisé sur l'horloge d'Evensong. Vos déplacements ne consomment donc aucun segment d'horloge.
-
-Le nombre de slots de l'épreuve de déplacement et le coût des différents terrains restent à préciser.
-
-Vous pouvez voyager de jour comme de nuit, et décider ensemble du moment où vous souhaitez vous arrêter.
+Vous décidez ensemble du moment où vous souhaitez vous arrêter.
 
 ### Les rencontres {#rencontres-voyage}
 
@@ -22,7 +18,7 @@ Si au moins un dé donne un 1, une rencontre se déclenche. Plusieurs résultats
 
 Par exemple, dans une zone possédant deux points de danger, le MJ lance 2D6. S'il obtient un 1 et un 4, une rencontre survient. S'il obtient un 3 et un 5, aucune rencontre ne survient.
 
-Lorsqu'un jet de rencontre déclenche une rencontre, le MJ détermine aléatoirement le moment de la journée auquel elle survient, parmi les quatorze segments de l'horloge. Celle-ci situe alors la scène dans la journée ou la nuit, sans qu'il soit nécessaire de calculer le temps écoulé depuis votre départ.
+Lorsqu'un jet de rencontre déclenche une rencontre, le MJ détermine aléatoirement le moment de la journée auquel elle survient, parmi les quatorze segments de l'horloge. Celle-ci situe alors la scène dans la journée de voyage concernée, de jour comme de nuit.
 
 ### Se reposer en voyage {#repos-voyage}
 

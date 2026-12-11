@@ -674,7 +674,7 @@
     "name": "Points de déplacement",
     "glyph": "footprint",
     "anchor": "deplacement",
-    "definition": "En voyage, les slots remplis de Vitesse (à pied) ou de Talent (en véhicule) fournissent les points nécessaires à la traversée des hexagones. En combat : deux points garantis, plus trois slots de Vitesse et un point garanti supplémentaire à partir de 50 % de Vitesse. Aucun PC pour le jet de déplacement en combat.",
+    "definition": "En combat : deux points garantis, plus trois slots de Vitesse et un point garanti supplémentaire à partir de 50 % de Vitesse. Aucun PC pour le jet de déplacement en combat.",
     "aliases": [
       "Points de déplacement",
       "point de déplacement",
@@ -1054,7 +1054,7 @@
     "name": "Vitesse",
     "glyph": "boot-stomp",
     "anchor": "attributs",
-    "definition": "Rapidité et capacité à réagir. Elle intervient dans le voyage à pied, l'initiative, le déplacement en combat et l'esquive.",
+    "definition": "Rapidité et capacité à réagir. Elle intervient dans l'initiative, le déplacement en combat et l'esquive.",
     "aliases": [
       "Vitesse"
     ],

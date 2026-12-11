@@ -158,14 +158,14 @@ assert "au moins un dé donne un 1" in html
 assert "2D6" in html
 print("Zone-based encounter dice and rest risk verified")
 
-# Each character leads a group travel turn, with one encounter roll at arrival.
-assert "à tour de rôle" in html
-assert "Chaque slot rempli vous accorde un point de déplacement" in html
-assert "un seul jet de rencontre" in html
-assert "hexagone d'arrivée" in html or "hexagone d’arrivée" in html
-assert "À chaque hexagone traversé, le MJ effectue un jet de rencontre" not in html
+# Hex-by-hex travel without movement rolls, tracking travel days.
+assert "Le déplacement ordinaire du groupe ne nécessite aucun jet de dé" in html
+assert "Le MJ comptabilise les jours de voyage" in html
+assert "À chaque hexagone traversé, le MJ effectue un jet de rencontre" in html
+assert "Chaque slot rempli vous accorde un point de déplacement" not in html
+assert "Les personnages dirigent à tour de rôle le déplacement" not in html
 assert "plusieurs exemplaires" in html
-print("Group travel turns, arrival encounter rolls and equipment conventions verified")
+print("Hex travel, travel days, encounter rolls and equipment conventions verified")
 
 # Travel recovery and free sanctuaries.
 assert "la moitié de vos Points de Vie maximums" in html

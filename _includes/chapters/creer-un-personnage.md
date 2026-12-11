@@ -95,7 +95,7 @@ Crocheter une serrure, jouer d'un instrument, conduire une charrette ou faire pr
 
 La rapidité de mouvement et la capacité à réagir.
 
-Votre Vitesse intervient dans le déplacement à pied lors des voyages, ainsi que dans l'initiative, le déplacement et l'esquive lors des combats.
+Votre Vitesse intervient notamment dans l'initiative, le déplacement et l'esquive lors des combats.
 
 **{% include rule-icon.html glyph="clover" %} Chance**
 
