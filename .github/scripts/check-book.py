@@ -174,3 +174,13 @@ assert "Vous pouvez vous reposer gratuitement dans un sanctuaire" in html
 assert "Le prix de l'auberge reste à définir" not in html
 assert "vos Points de Destin ne sont pas restaurés" in html
 print("Half recovery during travel and free sanctuary recovery verified")
+
+# Public legal page: non-commercial use, third-party rights, hosting privacy.
+legal = (root / "mentions-legales/index.html").read_text(encoding="utf-8")
+assert "sans objectif commercial" in legal
+assert "Je n’autorise pas la commercialisation" in legal
+assert "aucun cookie de suivi" in legal
+assert "adresses IP" in legal
+assert "GitHub Pages" in legal
+assert "licence MIT" in legal
+print("Legal notice, use restrictions and hosting privacy verified")

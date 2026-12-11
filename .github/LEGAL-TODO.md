@@ -1,8 +1,8 @@
-# Mentions légales : points à confirmer avec l’auteur
+# Mentions légales : vérifications restant à faire
 
-- Statut de l’éditeur (particulier/non professionnel ou autre), identité et coordonnées de contact, éventuel choix d’anonymat et transmission des informations requises à l’hébergeur (LCEN art. 1-1). Vérifier l’entité d’hébergement applicable et ses coordonnées.
-- Licence distincte du texte, des univers, des illustrations et du code VTT. Le LICENSE MIT hérité du thème ne permet pas de déduire une volonté de placer l’ensemble du projet dans le domaine public.
-- Vérifier les droits sur les illustrations et les dépendances, conserver notices et textes complets des licences. Confirmer l’absence de traceurs et les traitements de données dans le site déployé.
-- La page publiée est une information provisoire, pas une validation de conformité juridique.
+- Le projet est personnel, gratuit et non commercial, selon l'auteur. Vérifier la qualification juridique de l'éditeur et les renseignements d'identification transmis à l'hébergeur si l'auteur souhaite rester anonyme (LCEN art. 1-1). Confirmer l'entité d'hébergement applicable et ses coordonnées. Ne pas publier de coordonnées privées sans autorisation.
+- La commercialisation des contenus originaux protégés d'Evensong n'est pas autorisée par les nouvelles conditions. La notice MIT héritée du template reste intacte ; le README précise sa portée sans prétendre annuler les droits éventuellement accordés antérieurement. Faire vérifier la portée historique des licences et les droits sur les illustrations et emprunts, notamment les éventuels contenus tiers. Ne pas modifier le dépôt VTT sans demande.
+- Revue du code source : aucun mécanisme de cookie, de stockage persistant, de mesure d'audience ou de collecte dans les scripts propres au site examinés. Restent à vérifier les réponses HTTP et les requêtes réseau du site effectivement déployé. GitHub Pages indique conserver les IP pour la sécurité.
+- Cette page ne constitue pas une validation complète de conformité juridique.
 
-Sources : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000801164 ; https://www.cnil.fr/fr/cnil-direct/question/les-mentions-legales-sur-un-site-web-est-ce-obligatoire ; https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+Sources : https://www.legifrance.gouv.fr/affichTexteArticle.do?idArticle=LEGIARTI000049568614 ; https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi ; https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages ; https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository
