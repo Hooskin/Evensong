@@ -24,18 +24,8 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 
 > **Règles en développement.** Les conventions expérimentales sont signalées ; elles pourront évoluer après les essais.
 
-## Commencer à jouer
-
-- [Principes du jeu](#principes-du-jeu) — comprendre les jets et la concentration.
-- [Créer un personnage](#creer-un-personnage) — attributs et création.
-- [Ressources et repos](#ressources-et-repos) — PV, PC et Destin.
-- [Combat](#combat) — initiative, déplacements, attaques et défenses.
-- [Équipement](#equipement-et-aptitudes) — arsenal et catalogue de préparation.
-- [Voyager](#voyage) — exploration, rencontres et repos en voyage.
 
 {% assign published_chapters = site.chapters | where_exp: "chapter", "chapter.published == true" | sort: "order" %}
 {% for chapter in published_chapters %}
 {{ chapter.output }}
 {% endfor %}
-
-{% include glossary.html %}
