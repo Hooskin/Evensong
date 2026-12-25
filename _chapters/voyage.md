@@ -1,3 +1,12 @@
+---
+order: 10
+published: true
+nav_title: "Voyager"
+nav_anchor: "voyage"
+nav_level: 2
+nav_number: "VI"
+---
+
 ## Voyager {#voyage}
 
 ### Explorer le monde {#exploration-voyage}

@@ -1,3 +1,11 @@
+---
+order: 4
+published: true
+nav_title: "Préparation et progression"
+nav_anchor: "preparation"
+nav_level: 3
+---
+
 ### Préparer son aventure {#preparation}
 
 Il serait probablement judicieux de ne pas partir à l'aventure les mains vides.

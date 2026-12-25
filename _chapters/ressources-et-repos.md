@@ -1,3 +1,12 @@
+---
+order: 3
+published: true
+nav_title: "Ressources et repos"
+nav_anchor: "ressources-et-repos"
+nav_level: 3
+nav_number: "III"
+---
+
 ### Ressources et repos {#ressources-et-repos}
 
 #### {% include rule-icon.html glyph="hearts" %} Les Points de Vie (PV) {#points-de-vie-pv}

@@ -1,3 +1,12 @@
+---
+order: 2
+published: true
+nav_title: "Créer un personnage"
+nav_anchor: "creer-un-personnage"
+nav_level: 2
+nav_number: "II"
+---
+
 ## Créer un personnage {#creer-un-personnage}
 
 ### Qui êtes-vous ?

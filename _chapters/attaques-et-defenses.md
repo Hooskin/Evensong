@@ -1,3 +1,11 @@
+---
+order: 6
+published: true
+nav_title: "Attaques et défenses"
+nav_anchor: "attaques-et-defenses"
+nav_level: 3
+---
+
 ### Attaques et défenses {#attaques-et-defenses}
 
 #### {% include rule-icon.html glyph="sword" %} Porter une attaque {#porter-une-attaque}

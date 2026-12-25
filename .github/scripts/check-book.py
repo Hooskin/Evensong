@@ -9,12 +9,15 @@ class Page(HTMLParser):
         super().__init__()
         self.ids = Counter()
         self.links = []
+        self.headings = []
         self.refresh = []
         self.feed(path.read_text(encoding="utf-8"))
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if "id" in attrs:
             self.ids[attrs["id"]] += 1
+            if tag in ["h2", "h3"]:
+                self.headings.append(attrs["id"])
         if tag == "a" and "href" in attrs:
             self.links.append(attrs["href"])
         if tag == "meta" and attrs.get("http-equiv") == "refresh":
@@ -62,8 +65,16 @@ assert html.count('class="ev-condition-list"') == 2
 assert html.count('class="ev-combat-damage-row"') == 4
 for anchor in ["deroulement-combat","deplacement","attaques-et-defenses","se-defendre","coups-critiques","attaques-multicibles","portee-attaques","conditions-et-elements","fuite","destin-et-fin-de-destinee"]:
     assert page.ids[anchor] == 1, anchor
+    assert anchor in page.headings, anchor
+book_script = (root / "assets/js/evensong-book.js").read_text(encoding="utf-8")
+assert "main.querySelectorAll('h2[id], h3[id]')" in book_script
+assert "createNavigationItem(" in book_script
+chapter_starts = ["principes-du-jeu","creer-un-personnage","ressources-et-repos","preparation","combat","attaques-et-defenses","conditions-et-elements","fuite","equipement-et-aptitudes","voyage"]
+chapter_positions = [page.headings.index(anchor) for anchor in chapter_starts]
+assert chapter_positions == sorted(chapter_positions), chapter_positions
+for anchor in chapter_starts:
     assert "#" + anchor in page.links, anchor
-print("Combat chapter, condition icons, slot illustrations and navigation verified")
+print("Combat chapter, condition icons, slot illustrations and generated navigation verified")
 
 # Combat editorial components and progressive enhancement assets.
 assert html.count('class="ev-condition-card"') == 22
@@ -145,7 +156,7 @@ print("Contributor instructions excluded from the generated site")
 
 # Travel and rest: no fixed segment duration and no empty aptitude catalogue.
 for anchor in ["voyage","exploration-voyage","rencontres-voyage","repos-voyage"]:
-    assert page.ids[anchor] == 1 and "#"+anchor in page.links, anchor
+    assert page.ids[anchor] == 1 and anchor in page.headings, anchor
 assert "huit barres sur les quatorze" not in html
 assert "Huit barres sur quatorze" not in html
 assert "nouveau jet de rencontre" in html

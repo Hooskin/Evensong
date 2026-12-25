@@ -1,3 +1,11 @@
+---
+order: 7
+published: true
+nav_title: "Conditions et éléments"
+nav_anchor: "conditions-et-elements"
+nav_level: 3
+---
+
 ### Conditions et éléments {#conditions-et-elements}
 
 #### Les conditions {#conditions}

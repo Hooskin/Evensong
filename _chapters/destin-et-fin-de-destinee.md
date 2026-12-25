@@ -1,3 +1,11 @@
+---
+order: 8
+published: true
+nav_title: "Prendre la fuite"
+nav_anchor: "fuite"
+nav_level: 3
+---
+
 ### {% include rule-icon.html glyph="boot-stomp" %} Prendre la fuite {#fuite}
 
 Il n'est pas nécessaire de remporter tous les combats auxquels vous participez.

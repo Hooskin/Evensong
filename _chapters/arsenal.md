@@ -1,3 +1,12 @@
+---
+order: 9
+published: true
+nav_title: "Équipement"
+nav_anchor: "equipement-et-aptitudes"
+nav_level: 2
+nav_number: "V"
+---
+
 ## Équipement {#equipement-et-aptitudes}
 
 ### L'arsenal d'Evensong {#arsenal}

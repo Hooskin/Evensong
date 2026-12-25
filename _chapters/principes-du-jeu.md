@@ -1,3 +1,12 @@
+---
+order: 1
+published: true
+nav_title: "Principes du jeu"
+nav_anchor: "principes-du-jeu"
+nav_level: 2
+nav_number: "I"
+---
+
 ## Les principes d'Evensong {#principes-du-jeu}
 
 ### L'imagination avant la mécanique

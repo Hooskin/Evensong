@@ -12,9 +12,55 @@
   const results = document.getElementById('ev-search-results');
   const status = document.getElementById('ev-search-status');
   if (!drawer || !handle || !close || !page || !main || !nav || !query || !results || !status) return;
+  const navList = nav.querySelector('ol');
+  const desktopNavList = document.querySelector('#ev-astral-desktop-nav ol');
+  if (!navList || !desktopNavList) return;
+  const navNumbers = new Map();
+  let welcomeLink = null;
+  for (const link of navList.querySelectorAll('a[href^="#"]')) {
+    const id = decodeURIComponent(link.hash.slice(1));
+    if (link.dataset.bookPinned === 'welcome') welcomeLink = link;
+    if (link.dataset.bookNumber) navNumbers.set(id, link.dataset.bookNumber);
+  }
+  const headings = Array.from(main.querySelectorAll('h2[id], h3[id]'))
+    .filter(heading => heading.id !== 'bienvenue' && heading.id !== 'accueil');
+  function createNavigationItem(id, title, level, number) {
+    const item = document.createElement('li');
+    item.className = 'ev-nav-level-' + level;
+    const link = document.createElement('a');
+    link.href = '#' + encodeURIComponent(id);
+    const numeral = document.createElement('span');
+    numeral.className = 'ev-astral-index-number';
+    numeral.setAttribute('aria-hidden', 'true');
+    numeral.textContent = number || '·';
+    const label = document.createElement('span');
+    label.textContent = title;
+    link.append(numeral, label);
+    item.append(link);
+    return item;
+  }
+  function populateNavigation(list) {
+    list.replaceChildren();
+    if (welcomeLink) {
+      list.append(createNavigationItem('accueil', 'Accueil', 1, '00'));
+    }
+    for (const heading of headings) {
+      const copy = heading.cloneNode(true);
+      copy.querySelectorAll('[aria-hidden="true"]').forEach(element => element.remove());
+      const level = heading.tagName === 'H2' ? 2 : 3;
+      list.append(createNavigationItem(
+        heading.id,
+        copy.textContent.trim().replace(/\s+/g, ' '),
+        level,
+        navNumbers.get(heading.id)
+      ));
+    }
+  }
+  populateNavigation(navList);
+  populateNavigation(desktopNavList);
   const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
   const desktopLinks = Array.from(document.querySelectorAll('#ev-astral-desktop-nav a[href^="#"]'));
-  const sections = links.map(link => ({link, heading: document.getElementById(link.hash.slice(1))})).filter(s => s.heading);
+  const sections = links.map(link => ({link, heading: document.getElementById(decodeURIComponent(link.hash.slice(1)))})).filter(s => s.heading);
   let opened = false;
   function setOpen(value, restoreFocus = true) {
     opened = value;

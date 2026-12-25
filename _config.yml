@@ -17,9 +17,12 @@ search:
 heading_anchors: true
 
 nav_enabled: true
-
 back_to_top: true
 back_to_top_text: "Retour en haut"
+
+collections:
+  chapters:
+    output: false
 
 # Contributor instructions are not part of the player-facing rulebook.
 exclude:

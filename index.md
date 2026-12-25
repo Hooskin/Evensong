@@ -33,24 +33,9 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 - [Équipement](#equipement-et-aptitudes) — arsenal et catalogue de préparation.
 - [Voyager](#voyage) — exploration, rencontres et repos en voyage.
 
-{% include chapters/principes-du-jeu.md %}
-
-{% include chapters/creer-un-personnage.md %}
-
-{% include chapters/ressources-et-repos.md %}
-
-{% include chapters/preparation-et-progression.md %}
-
-{% include chapters/combat.md %}
-
-{% include chapters/attaques-et-defenses.md %}
-
-{% include chapters/conditions-et-elements.md %}
-
-{% include chapters/destin-et-fin-de-destinee.md %}
-
-{% include chapters/arsenal.md %}
-
-{% include chapters/voyage.md %}
+{% assign published_chapters = site.chapters | where_exp: "chapter", "chapter.published == true" | sort: "order" %}
+{% for chapter in published_chapters %}
+{{ chapter.output }}
+{% endfor %}
 
 {% include glossary.html %}

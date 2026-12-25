@@ -70,12 +70,9 @@ Le site utilise Jekyll, Just the Docs et GitHub Pages. Il s'agit d'un livre cont
 
 | Fichier / dossier | Rôle |
 | --- | --- |
-| `index.md` | Avant-propos et ordre des chapitres inclus |
-| `_includes/chapters/*.md` | Texte des règles publiées, selon les inclusions dans index.md |
-| `_includes/chapters/equipement-et-aptitudes.md` | Ancien brouillon non inclus ; ne pas le confondre avec le chapitre actif |
-| `_includes/chapters/arsenal.md` | Arsenal et catalogue de préparation |
-| `_includes/chapters/voyage.md` | Voyage, rencontres et repos en voyage (principes validés) |
-| `_data/book.yml` | Sommaire partagé |
+| `index.md` | Avant-propos et assemblage automatique des chapitres |
+| `_chapters/*.md` | Collection des chapitres publiés, assemblée automatiquement selon les métadonnées |
+| `_includes/chapters/equipement-et-aptitudes.md` | Ancien brouillon hors collection, non publié |
 | `_data/starting_arsenal.json` | Données des armes |
 | `_data/starting_equipment.json` | Données des objets de préparation |
 | `_data/glossary.json`, `_includes/glossary.html` | Source et rendu du glossaire |
@@ -85,6 +82,22 @@ Le site utilise Jekyll, Just the Docs et GitHub Pages. Il s'agit d'un livre cont
 | `assets/css/evensong-editorial.css` | Composants éditoriaux |
 | `assets/css/evensong-typography.css` | Échelle typographique commune |
 | `assets/css/evensong-arsenal.css`, `assets/js/evensong-arsenal.js` | Onglets de l'arsenal et de la préparation |
+
+### Ajouter un chapitre
+
+Créer un fichier Markdown dans `_chapters/` avec des métadonnées de collection, par exemple :
+
+```yaml
+---
+order: 11
+published: true
+nav_title: "Titre du chapitre"
+nav_anchor: "titre-du-chapitre"
+nav_level: 2
+---
+```
+
+Choisir un `order` unique, puis écrire le contenu normalement avec des titres H2 et H3 : le sommaire JavaScript récupère automatiquement leurs libellés et leurs ancres. `nav_title`, `nav_anchor` et `nav_level` fournissent le lien principal de secours sans JavaScript ; l’ancre doit correspondre à celle du premier titre du chapitre. `nav_number` est facultatif pour conserver un numéro romain. Pour garder un brouillon hors du site, ne le placez pas dans `_chapters/` ou marquez-le `published: false`. Il n'est pas nécessaire d'ajouter un include ni une entrée dans un fichier de sommaire.
 
 ### Style à préserver
 

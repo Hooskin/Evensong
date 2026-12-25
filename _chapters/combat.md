@@ -1,3 +1,12 @@
+---
+order: 5
+published: true
+nav_title: "Combat"
+nav_anchor: "combat"
+nav_level: 2
+nav_number: "IV"
+---
+
 ## Combat {#combat}
 
 <nav class="ev-chapter-index" aria-label="Dans ce chapitre">
