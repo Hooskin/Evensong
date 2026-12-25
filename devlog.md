@@ -6,7 +6,7 @@ nav_exclude: true
 search_exclude: true
 ---
 
-# DEVLOG
+# Journal de bord
 
 Ce journal rassemble les petits travaux réalisés sur Evensong au fil du temps. Il complète le livre de règles sans en faire partie : les règles de référence restent dans le [livre de règles]({{ '/' | relative_url }}).
 
