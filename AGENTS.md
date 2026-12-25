@@ -73,6 +73,8 @@ Le site utilise Jekyll, Just the Docs et GitHub Pages. Il s'agit d'un livre cont
 | `index.md` | Avant-propos et assemblage automatique des chapitres |
 | `_chapters/*.md` | Collection des chapitres publiés, assemblée automatiquement selon les métadonnées |
 | `_includes/chapters/equipement-et-aptitudes.md` | Ancien brouillon hors collection, non publié |
+| `devlog.md` | Page du journal de développement, distinct du livre de règles |
+| `_devlog/*.md` | Notes du journal, triées par date et publiées sur `/devlog/` |
 | `_data/starting_arsenal.json` | Données des armes |
 | `_data/starting_equipment.json` | Données des objets de préparation |
 | `_data/glossary.json`, `_includes/glossary.html` | Source et rendu du glossaire |
@@ -98,6 +100,20 @@ nav_level: 2
 ```
 
 Choisir un `order` unique, puis écrire le contenu normalement avec des titres H2 et H3 : le sommaire JavaScript récupère automatiquement leurs libellés et leurs ancres. `nav_title`, `nav_anchor` et `nav_level` fournissent le lien principal de secours sans JavaScript ; l’ancre doit correspondre à celle du premier titre du chapitre. `nav_number` est facultatif pour conserver un numéro romain. Pour garder un brouillon hors du site, ne le placez pas dans `_chapters/` ou marquez-le `published: false`. Il n'est pas nécessaire d'ajouter un include ni une entrée dans un fichier de sommaire.
+
+### Ajouter une note au DEVLOG
+
+Créer un fichier Markdown dans `_devlog/`, par exemple `2026-12-25-ajustement.md`, avec les métadonnées suivantes :
+
+```yaml
+---
+title: "Titre de la note"
+date: "2026-12-25 21:57:00 +0100"
+published: true
+---
+```
+
+Rédiger ensuite la note sous les métadonnées. La page `devlog.md` affiche automatiquement les notes publiées de la plus récente à la plus ancienne ; aucune modification de cette page n'est nécessaire. Utiliser `published: false` pour garder une note en brouillon.
 
 ### Style à préserver
 

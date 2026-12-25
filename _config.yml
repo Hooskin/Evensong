@@ -23,6 +23,8 @@ back_to_top_text: "Retour en haut"
 collections:
   chapters:
     output: false
+  devlog:
+    output: false
 
 # Contributor instructions are not part of the player-facing rulebook.
 exclude:

@@ -37,6 +37,14 @@ assert (root / "assets/css/evensong-book.css").is_file()
 assert (root / "assets/js/evensong-book.js").is_file()
 print("One-page: anchors, legacy redirects, preface and assets verified")
 
+assert any(link.endswith("/devlog/") for link in page.links), "DEVLOG link missing from the book"
+devlog_path = root / "devlog" / "index.html"
+assert devlog_path.is_file(), "DEVLOG page missing"
+devlog_html = devlog_path.read_text(encoding="utf-8")
+assert '<h1 id="devlog">DEVLOG</h1>' in devlog_html
+assert "les règles de référence restent dans le" in devlog_html
+print("DEVLOG: separate page, book link and rules distinction verified")
+
 assert (root / "simulateur" / "index.html").is_file()
 assert any(link.endswith("/simulateur/") for link in page.links), "Calculator link missing"
 calculator = Page(root / "simulateur" / "index.html")

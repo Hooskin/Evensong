@@ -24,6 +24,7 @@ Il y a certainement beaucoup à raconter, quelques digressions à prévoir et pr
 
 > **Règles en développement.** Les conventions expérimentales sont signalées ; elles pourront évoluer après les essais.
 
+Pour suivre les petits travaux et l'évolution du système, consultez le [DEVLOG]({{ '/devlog/' | relative_url }}). Il est distinct du livre de règles.
 
 {% assign published_chapters = site.chapters | where_exp: "chapter", "chapter.published == true" | sort: "order" %}
 {% for chapter in published_chapters %}
