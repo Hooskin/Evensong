@@ -1,0 +1,55 @@
+---
+layout: table_wrappers
+---
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}?v=voyage-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}?v=voyage-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-typography.css' | relative_url }}?v=voyage-1">
+  <script defer src="{{ '/assets/js/evensong-book.js' | relative_url }}?v=devlog-01"></script>
+</head>
+<body class="ev-book ev-astral ev-astral-rulebook ev-astral-devlog" id="top">
+  <a class="skip-to-main" href="#main-content">Aller au contenu</a>
+  <button type="button" class="ev-drawer-handle" id="ev-drawer-handle" aria-controls="ev-drawer" aria-expanded="false" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    <span>Sommaire</span>
+  </button>
+  <div class="ev-drawer-shade" aria-hidden="true"></div>
+  <aside class="ev-drawer" id="ev-drawer" aria-label="Sommaire du DEVLOG">
+    <div class="ev-drawer-top">
+      <p class="ev-drawer-brand">Evensong</p>
+      <p class="ev-drawer-label">Journal de bord</p>
+      <button class="ev-drawer-close" id="ev-drawer-close" type="button" hidden aria-label="Fermer le sommaire">×</button>
+    </div>
+    <div class="ev-book-search" hidden>
+      <label for="ev-book-query">Rechercher dans le DEVLOG</label>
+      <input id="ev-book-query" type="search" placeholder="Titre ou travail…" autocomplete="off">
+      <p id="ev-search-status" class="ev-search-status" role="status"></p>
+      <ul id="ev-search-results" class="ev-search-results"></ul>
+    </div>
+    <nav aria-label="Notes" class="ev-book-nav" id="ev-book-nav">
+      <ol>{% include devlog-index.html %}</ol>
+    </nav>
+    <div class="ev-drawer-footer"><a href="{{ '/' | relative_url }}#accueil">Retour au livre de règles</a></div>
+  </aside>
+  <div class="ev-book-page">
+    {% include astral-topbar.html %}
+    <div class="ev-astral-shell ev-astral-layout">
+      <aside class="ev-astral-sidebar" aria-label="Sommaire permanent du DEVLOG">
+        <p class="ev-astral-sidebar-title">Notes du journal de bord</p>
+        <nav class="ev-book-nav" id="ev-astral-desktop-nav" aria-label="Notes du DEVLOG"><ol>{% include devlog-index.html %}</ol></nav>
+        <div class="ev-astral-sidebar-foot"><a href="{{ '/' | relative_url }}#accueil">Livre de règles</a></div>
+      </aside>
+      <main id="main-content" class="main-content ev-book-content" tabindex="-1">
+        {{ content }}
+        <footer class="ev-book-footer"><a href="{{ '/' | relative_url }}#accueil">Retour au livre de règles</a> · <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a></footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

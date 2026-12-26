@@ -41,7 +41,10 @@ assert any(link.endswith("/devlog/") for link in page.links), "DEVLOG link missi
 devlog_path = root / "devlog" / "index.html"
 assert devlog_path.is_file(), "DEVLOG page missing"
 devlog_html = devlog_path.read_text(encoding="utf-8")
-assert '<h1 id="devlog">DEVLOG</h1>' in devlog_html
+devlog_page = Page(devlog_path)
+assert devlog_page.ids["journal-de-bord"] == 1
+assert devlog_page.ids["ev-astral-desktop-nav"] == 1
+assert "evensong-book.js?v=devlog-01" in devlog_html
 assert "les règles de référence restent dans le" in devlog_html
 print("DEVLOG: separate page, book link and rules distinction verified")
 

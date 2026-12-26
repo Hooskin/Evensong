@@ -113,7 +113,7 @@ published: true
 ---
 ```
 
-Rédiger ensuite la note sous les métadonnées. La page `devlog.md` affiche automatiquement les notes publiées de la plus récente à la plus ancienne ; aucune modification de cette page n'est nécessaire. Utiliser `published: false` pour garder une note en brouillon.
+Rédiger ensuite la note sous les métadonnées. La page `devlog.md` affiche automatiquement les notes publiées de la plus récente à la plus ancienne, avec un sommaire latéral et une pagination de dix notes par page ; aucune modification de cette page n'est nécessaire. Utiliser `published: false` pour garder une note en brouillon.
 
 ### Style à préserver
 

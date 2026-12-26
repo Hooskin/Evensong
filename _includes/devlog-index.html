@@ -1,0 +1,3 @@
+{% for entry in page.devlog_entries %}
+  <li class="ev-nav-level-2"><a href="#{{ entry.devlog_anchor }}" data-book-number="{{ forloop.index }}"><span class="ev-astral-index-number" aria-hidden="true">{{ forloop.index }}</span><span>{{ entry.title | escape }}</span></a></li>
+{% endfor %}

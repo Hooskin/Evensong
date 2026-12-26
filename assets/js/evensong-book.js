@@ -22,7 +22,8 @@
     if (link.dataset.bookPinned === 'welcome') welcomeLink = link;
     if (link.dataset.bookNumber) navNumbers.set(id, link.dataset.bookNumber);
   }
-  const headings = Array.from(main.querySelectorAll('h2[id], h3[id]'))
+  const indexedHeadings = Array.from(main.querySelectorAll('h2[data-book-index]'));
+  const headings = indexedHeadings.length ? indexedHeadings : Array.from(main.querySelectorAll('h2[id], h3[id]'))
     .filter(heading => heading.id !== 'bienvenue' && heading.id !== 'accueil');
   function createNavigationItem(id, title, level, number) {
     const item = document.createElement('li');
@@ -130,8 +131,14 @@
   const index = [];
   let record = null;
   for (const element of main.children) {
+    if (element.matches('article[data-devlog-entry]')) {
+      const heading = element.querySelector('h2[data-book-index]');
+      record = null;
+      if (heading) index.push({id:heading.id, title:heading.textContent.trim(), text:element.textContent});
+      continue;
+    }
     if (/^H[1-6]$/.test(element.tagName) && element.id) {
-      if (element.id === 'accueil') { record = null; continue; }
+      if (element.id === 'accueil' || body.classList.contains('ev-astral-devlog')) { record = null; continue; }
       record = {id:element.id, title:element.textContent.trim(), text:''};
       index.push(record);
     } else if (record && element.tagName !== 'FOOTER') record.text += ' ' + element.textContent;
